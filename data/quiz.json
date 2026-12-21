@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "variant-a",
+    "variant": "a",
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What brought you here tonight?",
+        "type": "single",
+        "options": [
+          {
+            "id": "at-home-in-body",
+            "label": "Feel more at home in my body",
+            "weights": {
+              "paths": {
+                "co": 3,
+                "sm": 2
+              }
+            }
+          },
+          {
+            "id": "routine-for-someone",
+            "label": "Learn a routine for someone",
+            "weights": {
+              "paths": {
+                "pp": 3,
+                "st": 2
+              }
+            }
+          },
+          {
+            "id": "learn-properly",
+            "label": "Learn to dance, properly",
+            "weights": {
+              "paths": {
+                "sm": 2,
+                "cf": 1,
+                "he": 1
+              }
+            }
+          },
+          {
+            "id": "curious-pole",
+            "label": "Curious about pole",
+            "weights": {
+              "paths": {
+                "po": 3
+              }
+            }
+          },
+          {
+            "id": "art-theatre",
+            "label": "The art and theatre of it",
+            "weights": {
+              "paths": {
+                "bu": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "prompt": "Have you danced before?",
+        "type": "single",
+        "options": [
+          {
+            "id": "never",
+            "label": "Never",
+            "weights": {
+              "paths": {
+                "co": 1
+              },
+              "level": "beginner"
+            }
+          },
+          {
+            "id": "a-little",
+            "label": "A little (classes years ago, parties)",
+            "weights": {
+              "paths": {},
+              "level": "beginner"
+            }
+          },
+          {
+            "id": "regularly",
+            "label": "Regularly",
+            "weights": {
+              "paths": {},
+              "level": "intermediate"
+            }
+          },
+          {
+            "id": "perform-or-teach",
+            "label": "I perform or teach",
+            "weights": {
+              "paths": {
+                "bu": 1,
+                "po": 1
+              },
+              "level": "intermediate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "prompt": "What do you have at home?",
+        "type": "multi",
+        "options": [
+          {
+            "id": "sturdy-chair",
+            "label": "A sturdy chair",
+            "weights": {
+              "paths": {
+                "cf": 2
+              },
+              "equipment": [
+                "chair"
+              ]
+            }
+          },
+          {
+            "id": "heels-stand",
+            "label": "Heels I can stand in",
+            "weights": {
+              "paths": {
+                "he": 2
+              },
+              "equipment": [
+                "heels"
+              ]
+            }
+          },
+          {
+            "id": "a-pole",
+            "label": "A pole",
+            "weights": {
+              "paths": {
+                "po": 3
+              },
+              "equipment": [
+                "pole"
+              ]
+            }
+          },
+          {
+            "id": "floor-space-mat",
+            "label": "Floor space and a mat",
+            "weights": {
+              "paths": {
+                "cf": 1
+              },
+              "equipment": [
+                "floor-mat"
+              ]
+            }
+          },
+          {
+            "id": "just-me",
+            "label": "Just me",
+            "weights": {
+              "paths": {
+                "sm": 1,
+                "co": 1
+              },
+              "equipment": [
+                "none"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "prompt": "How long can you practise at a time?",
+        "type": "single",
+        "options": [
+          {
+            "id": "min-10",
+            "label": "5–10 min",
+            "weights": {
+              "paths": {
+                "co": 1
+              },
+              "minutes": 10
+            }
+          },
+          {
+            "id": "min-15",
+            "label": "15 min",
+            "weights": {
+              "paths": {},
+              "minutes": 15
+            }
+          },
+          {
+            "id": "min-20",
+            "label": "20–30 min",
+            "weights": {
+              "paths": {},
+              "minutes": 20
+            }
+          },
+          {
+            "id": "min-30",
+            "label": "Longer",
+            "weights": {
+              "paths": {},
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "prompt": "Who is this for?",
+        "type": "single",
+        "options": [
+          {
+            "id": "only-me",
+            "label": "Only me",
+            "weights": {
+              "paths": {
+                "co": 2,
+                "sm": 1
+              }
+            }
+          },
+          {
+            "id": "a-partner",
+            "label": "A partner",
+            "weights": {
+              "paths": {
+                "pp": 3
+              }
+            }
+          },
+          {
+            "id": "audience-one-day",
+            "label": "An audience one day",
+            "weights": {
+              "paths": {
+                "bu": 2,
+                "he": 1
+              }
+            }
+          },
+          {
+            "id": "not-sure-yet",
+            "label": "Not sure yet",
+            "weights": {
+              "paths": {
+                "sm": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "prompt": "Pick the word that fits the dancer you want to be",
+        "type": "single",
+        "options": [
+          {
+            "id": "elegant",
+            "label": "Elegant",
+            "weights": {
+              "paths": {
+                "he": 1
+              },
+              "aesthetic": "elegant"
+            }
+          },
+          {
+            "id": "playful",
+            "label": "Playful",
+            "weights": {
+              "paths": {
+                "bu": 1
+              },
+              "aesthetic": "playful"
+            }
+          },
+          {
+            "id": "mysterious",
+            "label": "Mysterious",
+            "weights": {
+              "paths": {
+                "st": 1
+              },
+              "aesthetic": "mysterious"
+            }
+          },
+          {
+            "id": "athletic",
+            "label": "Athletic",
+            "weights": {
+              "paths": {
+                "po": 1
+              },
+              "aesthetic": "athletic"
+            }
+          },
+          {
+            "id": "theatrical",
+            "label": "Theatrical",
+            "weights": {
+              "paths": {
+                "bu": 2
+              },
+              "aesthetic": "theatrical"
+            }
+          },
+          {
+            "id": "confident",
+            "label": "Confident",
+            "weights": {
+              "paths": {
+                "co": 2
+              },
+              "aesthetic": "confident"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "prompt": "Which sounds most like you?",
+        "type": "single",
+        "options": [
+          {
+            "id": "never-walk-into-class",
+            "label": "\"I'd never walk into a class\"",
+            "weights": {
+              "paths": {
+                "co": 2,
+                "sm": 1
+              }
+            }
+          },
+          {
+            "id": "want-a-plan",
+            "label": "\"I want a plan, not a pile of videos\"",
+            "weights": {
+              "paths": {
+                "sm": 1,
+                "cf": 1
+              }
+            }
+          },
+          {
+            "id": "want-to-perform",
+            "label": "\"I want something I can perform\"",
+            "weights": {
+              "paths": {
+                "pp": 2,
+                "st": 1
+              }
+            }
+          },
+          {
+            "id": "strong-and-skilled",
+            "label": "\"I want to get strong and skilled\"",
+            "weights": {
+              "paths": {
+                "po": 2,
+                "he": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "prompt": "How do you feel about slow music?",
+        "type": "single",
+        "options": [
+          {
+            "id": "love-slow",
+            "label": "Love it",
+            "weights": {
+              "paths": {
+                "sm": 1,
+                "st": 1
+              }
+            }
+          },
+          {
+            "id": "prefer-a-beat",
+            "label": "Prefer a beat",
+            "weights": {
+              "paths": {
+                "he": 1,
+                "bu": 1
+              }
+            }
+          },
+          {
+            "id": "either",
+            "label": "Either",
+            "weights": {
+              "paths": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "prompt": "Floor work (kneeling, lying, rolling) —",
+        "type": "single",
+        "options": [
+          {
+            "id": "floor-yes-please",
+            "label": "Yes please",
+            "weights": {
+              "paths": {
+                "cf": 2
+              }
+            }
+          },
+          {
+            "id": "floor-maybe-later",
+            "label": "Maybe later",
+            "weights": {
+              "paths": {}
+            }
+          },
+          {
+            "id": "floor-rather-not",
+            "label": "Rather not (knees/comfort)",
+            "weights": {
+              "paths": {
+                "he": 1,
+                "sm": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q10",
+        "prompt": "Heels —",
+        "type": "single",
+        "options": [
+          {
+            "id": "heels-comfortable",
+            "label": "Already comfortable",
+            "weights": {
+              "paths": {
+                "he": 2
+              }
+            }
+          },
+          {
+            "id": "heels-want-to-learn",
+            "label": "Want to learn",
+            "weights": {
+              "paths": {
+                "he": 2
+              }
+            }
+          },
+          {
+            "id": "heels-not-for-me",
+            "label": "Not for me",
+            "weights": {
+              "paths": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "q11",
+        "prompt": "What would make week one a win?",
+        "type": "single",
+        "options": [
+          {
+            "id": "win-less-awkward",
+            "label": "Feeling less awkward moving",
+            "weights": {
+              "paths": {
+                "co": 2
+              }
+            }
+          },
+          {
+            "id": "win-finished-routine",
+            "label": "One finished routine",
+            "weights": {
+              "paths": {
+                "cf": 1,
+                "st": 1,
+                "pp": 1
+              }
+            }
+          },
+          {
+            "id": "win-what-next",
+            "label": "Knowing what to learn next",
+            "weights": {
+              "paths": {
+                "sm": 2
+              }
+            }
+          },
+          {
+            "id": "win-teacher-class",
+            "label": "A teacher or class near me",
+            "weights": {
+              "paths": {
+                "po": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q12",
+        "prompt": "Privacy matters to me because…",
+        "type": "single",
+        "options": [
+          {
+            "id": "stay-mine",
+            "label": "I want this to stay mine",
+            "weights": {
+              "paths": {
+                "co": 1
+              }
+            }
+          },
+          {
+            "id": "skip",
+            "label": "(Skip)",
+            "weights": {
+              "paths": {}
+            }
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "path": "sm",
+        "programmeRef": "7-days-sensual-movement",
+        "firstSession": {
+          "programmeId": "7-days-sensual-movement",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "sensual-movement",
+          "difficulty": "quiz-level"
+        },
+        "headline": "Start slow. Start tonight.",
+        "body": "Seven gentle days of slow movement — breath, rhythm, posture, hips, hands — building to a short routine of your own. You need nothing but a bit of floor and one song you like."
+      },
+      {
+        "path": "co",
+        "programmeRef": "dance-with-confidence",
+        "firstSession": {
+          "programmeId": "dance-with-confidence",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "sensual-movement",
+          "equipment": "none"
+        },
+        "headline": "Move like yourself, only braver.",
+        "body": "Ten to fifteen minutes a day, no equipment, no mirror required. Each session starts from where you are, and day seven ends with a dance that is entirely yours."
+      },
+      {
+        "path": "cf",
+        "programmeRef": "first-chair-dance",
+        "firstSession": {
+          "programmeId": "first-chair-dance",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "chair-floor"
+        },
+        "headline": "A whole dance, one chair.",
+        "body": "One sturdy chair becomes a full routine over seven days — entrances, seated isolations, leg lines, transitions and a counted combo. On day seven you run the whole dance."
+      },
+      {
+        "path": "he",
+        "programmeRef": "heels-for-beginners",
+        "firstSession": {
+          "programmeId": "heels-for-beginners",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "heels"
+        },
+        "headline": "Walk, turn, pose — beautifully.",
+        "body": "From your first safe stand to walks, turns, poses and a short routine, in fifteen-minute days. A barefoot alternative is stated every day, and you stop if anything hurts."
+      },
+      {
+        "path": "pp",
+        "programmeRef": "introduction-to-striptease",
+        "firstSession": {
+          "programmeId": "introduction-to-striptease",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "striptease"
+        },
+        "headline": "A routine for a night that matters.",
+        "body": "A seven-day routine built for a night that matters — the walk, the glance, the hands, one slow layer — practised in outerwear only. You learn it section by section, then run it whole."
+      },
+      {
+        "path": "st",
+        "programmeRef": "introduction-to-striptease",
+        "firstSession": {
+          "programmeId": "introduction-to-striptease",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "striptease"
+        },
+        "headline": "Learn the whole routine, not just the moves.",
+        "body": "Seven days that build the routine as one piece — enter, glance, hands, layer, hold, exit. You finish with the whole thing mapped to your song."
+      },
+      {
+        "path": "bu",
+        "programmeRef": "dance-with-confidence",
+        "firstSession": {},
+        "discoveryFilter": {
+          "category": "burlesque"
+        },
+        "headline": "Theatre, glitter, and your own timing.",
+        "body": "Your first session is the concept tutorial on what burlesque actually is, with the ten-minute timer preset. Your programme builds daily confidence while burlesque discovery holds the shimmies, glove peels and stage presence."
+      },
+      {
+        "path": "po",
+        "programmeRef": null,
+        "firstSession": "PO-01",
+        "discoveryFilter": {
+          "category": "pole"
+        },
+        "headline": "Explore pole from your sofa first.",
+        "body": "No programme here yet — pole starts in discovery, with safety, grip and your first spins from your sofa. When you want hands-on teaching, the directory lists pole studios and instructors."
+      }
+    ]
+  },
+  {
+    "id": "variant-b",
+    "variant": "b",
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What do you want from tonight?",
+        "type": "single",
+        "options": [
+          {
+            "id": "at-home-in-body",
+            "label": "Feel more at home in my body",
+            "weights": {
+              "paths": {
+                "co": 3,
+                "sm": 2
+              }
+            }
+          },
+          {
+            "id": "routine-for-someone",
+            "label": "Learn a routine for someone",
+            "weights": {
+              "paths": {
+                "pp": 3,
+                "st": 2
+              }
+            }
+          },
+          {
+            "id": "learn-properly",
+            "label": "Learn to dance, properly",
+            "weights": {
+              "paths": {
+                "sm": 2,
+                "cf": 1,
+                "he": 1
+              }
+            }
+          },
+          {
+            "id": "curious-pole",
+            "label": "Curious about pole",
+            "weights": {
+              "paths": {
+                "po": 3
+              }
+            }
+          },
+          {
+            "id": "art-theatre",
+            "label": "The art and theatre of it",
+            "weights": {
+              "paths": {
+                "bu": 3
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "prompt": "Where are you starting from?",
+        "type": "single",
+        "options": [
+          {
+            "id": "never",
+            "label": "Never",
+            "weights": {
+              "paths": {
+                "co": 1
+              },
+              "level": "beginner"
+            }
+          },
+          {
+            "id": "a-little",
+            "label": "A little (classes years ago, parties)",
+            "weights": {
+              "paths": {},
+              "level": "beginner"
+            }
+          },
+          {
+            "id": "regularly",
+            "label": "Regularly",
+            "weights": {
+              "paths": {},
+              "level": "intermediate"
+            }
+          },
+          {
+            "id": "perform-or-teach",
+            "label": "I perform or teach",
+            "weights": {
+              "paths": {
+                "bu": 1,
+                "po": 1
+              },
+              "level": "intermediate"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "prompt": "What could you dance with at home?",
+        "type": "multi",
+        "options": [
+          {
+            "id": "sturdy-chair",
+            "label": "A sturdy chair",
+            "weights": {
+              "paths": {
+                "cf": 2
+              },
+              "equipment": [
+                "chair"
+              ]
+            }
+          },
+          {
+            "id": "heels-stand",
+            "label": "Heels I can stand in",
+            "weights": {
+              "paths": {
+                "he": 2
+              },
+              "equipment": [
+                "heels"
+              ]
+            }
+          },
+          {
+            "id": "a-pole",
+            "label": "A pole",
+            "weights": {
+              "paths": {
+                "po": 3
+              },
+              "equipment": [
+                "pole"
+              ]
+            }
+          },
+          {
+            "id": "floor-space-mat",
+            "label": "Floor space and a mat",
+            "weights": {
+              "paths": {
+                "cf": 1
+              },
+              "equipment": [
+                "floor-mat"
+              ]
+            }
+          },
+          {
+            "id": "just-me",
+            "label": "Just me",
+            "weights": {
+              "paths": {
+                "sm": 1,
+                "co": 1
+              },
+              "equipment": [
+                "none"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "prompt": "How much time do you want to give each session?",
+        "type": "single",
+        "options": [
+          {
+            "id": "min-10",
+            "label": "5–10 min",
+            "weights": {
+              "paths": {
+                "co": 1
+              },
+              "minutes": 10
+            }
+          },
+          {
+            "id": "min-15",
+            "label": "15 min",
+            "weights": {
+              "paths": {},
+              "minutes": 15
+            }
+          },
+          {
+            "id": "min-20",
+            "label": "20–30 min",
+            "weights": {
+              "paths": {},
+              "minutes": 20
+            }
+          },
+          {
+            "id": "min-30",
+            "label": "Longer",
+            "weights": {
+              "paths": {},
+              "minutes": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "prompt": "Who are you dancing for?",
+        "type": "single",
+        "options": [
+          {
+            "id": "only-me",
+            "label": "Only me",
+            "weights": {
+              "paths": {
+                "co": 2,
+                "sm": 1
+              }
+            }
+          },
+          {
+            "id": "a-partner",
+            "label": "A partner",
+            "weights": {
+              "paths": {
+                "pp": 3
+              }
+            }
+          },
+          {
+            "id": "audience-one-day",
+            "label": "An audience one day",
+            "weights": {
+              "paths": {
+                "bu": 2,
+                "he": 1
+              }
+            }
+          },
+          {
+            "id": "not-sure-yet",
+            "label": "Not sure yet",
+            "weights": {
+              "paths": {
+                "sm": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "prompt": "The dancer you want to be is…",
+        "type": "single",
+        "options": [
+          {
+            "id": "elegant",
+            "label": "Elegant",
+            "weights": {
+              "paths": {
+                "he": 1
+              },
+              "aesthetic": "elegant"
+            }
+          },
+          {
+            "id": "playful",
+            "label": "Playful",
+            "weights": {
+              "paths": {
+                "bu": 1
+              },
+              "aesthetic": "playful"
+            }
+          },
+          {
+            "id": "mysterious",
+            "label": "Mysterious",
+            "weights": {
+              "paths": {
+                "st": 1
+              },
+              "aesthetic": "mysterious"
+            }
+          },
+          {
+            "id": "athletic",
+            "label": "Athletic",
+            "weights": {
+              "paths": {
+                "po": 1
+              },
+              "aesthetic": "athletic"
+            }
+          },
+          {
+            "id": "theatrical",
+            "label": "Theatrical",
+            "weights": {
+              "paths": {
+                "bu": 2
+              },
+              "aesthetic": "theatrical"
+            }
+          },
+          {
+            "id": "confident",
+            "label": "Confident",
+            "weights": {
+              "paths": {
+                "co": 2
+              },
+              "aesthetic": "confident"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "prompt": "Which line sounds most like you?",
+        "type": "single",
+        "options": [
+          {
+            "id": "never-walk-into-class",
+            "label": "\"I'd never walk into a class\"",
+            "weights": {
+              "paths": {
+                "co": 2,
+                "sm": 1
+              }
+            }
+          },
+          {
+            "id": "want-a-plan",
+            "label": "\"I want a plan, not a pile of videos\"",
+            "weights": {
+              "paths": {
+                "sm": 1,
+                "cf": 1
+              }
+            }
+          },
+          {
+            "id": "want-to-perform",
+            "label": "\"I want something I can perform\"",
+            "weights": {
+              "paths": {
+                "pp": 2,
+                "st": 1
+              }
+            }
+          },
+          {
+            "id": "strong-and-skilled",
+            "label": "\"I want to get strong and skilled\"",
+            "weights": {
+              "paths": {
+                "po": 2,
+                "he": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q9",
+        "prompt": "How do you feel about floor work (kneeling, lying, rolling)?",
+        "type": "single",
+        "options": [
+          {
+            "id": "floor-yes-please",
+            "label": "Yes please",
+            "weights": {
+              "paths": {
+                "cf": 2
+              }
+            }
+          },
+          {
+            "id": "floor-maybe-later",
+            "label": "Maybe later",
+            "weights": {
+              "paths": {}
+            }
+          },
+          {
+            "id": "floor-rather-not",
+            "label": "Rather not (knees/comfort)",
+            "weights": {
+              "paths": {
+                "he": 1,
+                "sm": 1
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "q10",
+        "prompt": "Where do you stand on heels?",
+        "type": "single",
+        "options": [
+          {
+            "id": "heels-comfortable",
+            "label": "Already comfortable",
+            "weights": {
+              "paths": {
+                "he": 2
+              }
+            }
+          },
+          {
+            "id": "heels-want-to-learn",
+            "label": "Want to learn",
+            "weights": {
+              "paths": {
+                "he": 2
+              }
+            }
+          },
+          {
+            "id": "heels-not-for-me",
+            "label": "Not for me",
+            "weights": {
+              "paths": {}
+            }
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "path": "sm",
+        "programmeRef": "7-days-sensual-movement",
+        "firstSession": {
+          "programmeId": "7-days-sensual-movement",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "sensual-movement",
+          "difficulty": "quiz-level"
+        },
+        "headline": "Start slow. Start tonight.",
+        "body": "Seven gentle days of slow movement — breath, rhythm, posture, hips, hands — building to a short routine of your own. You need nothing but a bit of floor and one song you like."
+      },
+      {
+        "path": "co",
+        "programmeRef": "dance-with-confidence",
+        "firstSession": {
+          "programmeId": "dance-with-confidence",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "sensual-movement",
+          "equipment": "none"
+        },
+        "headline": "Move like yourself, only braver.",
+        "body": "Ten to fifteen minutes a day, no equipment, no mirror required. Each session starts from where you are, and day seven ends with a dance that is entirely yours."
+      },
+      {
+        "path": "cf",
+        "programmeRef": "first-chair-dance",
+        "firstSession": {
+          "programmeId": "first-chair-dance",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "chair-floor"
+        },
+        "headline": "A whole dance, one chair.",
+        "body": "One sturdy chair becomes a full routine over seven days — entrances, seated isolations, leg lines, transitions and a counted combo. On day seven you run the whole dance."
+      },
+      {
+        "path": "he",
+        "programmeRef": "heels-for-beginners",
+        "firstSession": {
+          "programmeId": "heels-for-beginners",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "heels"
+        },
+        "headline": "Walk, turn, pose — beautifully.",
+        "body": "From your first safe stand to walks, turns, poses and a short routine, in fifteen-minute days. A barefoot alternative is stated every day, and you stop if anything hurts."
+      },
+      {
+        "path": "pp",
+        "programmeRef": "introduction-to-striptease",
+        "firstSession": {
+          "programmeId": "introduction-to-striptease",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "striptease"
+        },
+        "headline": "A routine for a night that matters.",
+        "body": "A seven-day routine built for a night that matters — the walk, the glance, the hands, one slow layer — practised in outerwear only. You learn it section by section, then run it whole."
+      },
+      {
+        "path": "st",
+        "programmeRef": "introduction-to-striptease",
+        "firstSession": {
+          "programmeId": "introduction-to-striptease",
+          "day": 1
+        },
+        "discoveryFilter": {
+          "category": "striptease"
+        },
+        "headline": "Learn the whole routine, not just the moves.",
+        "body": "Seven days that build the routine as one piece — enter, glance, hands, layer, hold, exit. You finish with the whole thing mapped to your song."
+      },
+      {
+        "path": "bu",
+        "programmeRef": "dance-with-confidence",
+        "firstSession": {},
+        "discoveryFilter": {
+          "category": "burlesque"
+        },
+        "headline": "Theatre, glitter, and your own timing.",
+        "body": "Your first session is the concept tutorial on what burlesque actually is, with the ten-minute timer preset. Your programme builds daily confidence while burlesque discovery holds the shimmies, glove peels and stage presence."
+      },
+      {
+        "path": "po",
+        "programmeRef": null,
+        "firstSession": "PO-01",
+        "discoveryFilter": {
+          "category": "pole"
+        },
+        "headline": "Explore pole from your sofa first.",
+        "body": "No programme here yet — pole starts in discovery, with safety, grip and your first spins from your sofa. When you want hands-on teaching, the directory lists pole studios and instructors."
+      }
+    ]
+  }
+]

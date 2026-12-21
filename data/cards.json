@@ -1,0 +1,397 @@
+[
+  {
+    "id": "card-back-to-audience",
+    "name": "Back-to-audience start",
+    "category": "opening",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Turn the head slowly, not the neck alone",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-body-roll",
+    "name": "Body roll",
+    "category": "standing",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Lead from chest; don't crunch the lower back",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-chair-back-lean",
+    "name": "Chair-back lean",
+    "category": "chair",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Hands on the back, not the seat edge",
+    "equipment": [
+      "chair"
+    ]
+  },
+  {
+    "id": "card-chair-circle",
+    "name": "Circle the chair",
+    "category": "chair",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Clear floor space",
+    "equipment": [
+      "chair",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-chair-sit-entry",
+    "name": "Chair sit entry",
+    "category": "chair",
+    "counts": 1,
+    "level": "seated",
+    "difficulty": "beginner",
+    "safetyNote": "Chair stable, no wheels, no arms",
+    "equipment": [
+      "chair"
+    ]
+  },
+  {
+    "id": "card-chair-straddle",
+    "name": "Chair straddle",
+    "category": "chair",
+    "counts": 2,
+    "level": "seated",
+    "difficulty": "intermediate",
+    "safetyNote": "Check chair width; lower with control",
+    "equipment": [
+      "chair"
+    ]
+  },
+  {
+    "id": "card-chest-circle",
+    "name": "Chest circle",
+    "category": "standing",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Shoulders stay down",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-closing-pose",
+    "name": "Closing pose",
+    "category": "closing",
+    "counts": 1,
+    "level": "any",
+    "difficulty": "beginner",
+    "safetyNote": "Hold 4 counts, exhale",
+    "equipment": [
+      "none",
+      "heels",
+      "chair"
+    ]
+  },
+  {
+    "id": "card-figure-8",
+    "name": "Figure-8 hips",
+    "category": "standing",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Keep feet grounded",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-floor-cat-arch",
+    "name": "Floor cat/arch wave",
+    "category": "floor",
+    "counts": 2,
+    "level": "floor",
+    "difficulty": "beginner",
+    "safetyNote": "Wrists under shoulders; pad knees",
+    "equipment": [
+      "floor-mat"
+    ]
+  },
+  {
+    "id": "card-floor-hip-lift",
+    "name": "Floor hip lift",
+    "category": "floor",
+    "counts": 1,
+    "level": "floor",
+    "difficulty": "intermediate",
+    "safetyNote": "Neck relaxed; no bridge",
+    "equipment": [
+      "floor-mat"
+    ]
+  },
+  {
+    "id": "card-floor-leg-line",
+    "name": "Floor leg line",
+    "category": "floor",
+    "counts": 2,
+    "level": "floor",
+    "difficulty": "beginner",
+    "safetyNote": "Lower the leg with control",
+    "equipment": [
+      "floor-mat"
+    ]
+  },
+  {
+    "id": "card-freeze-pose",
+    "name": "Freeze and breathe",
+    "category": "expressive",
+    "counts": 1,
+    "level": "any",
+    "difficulty": "beginner",
+    "safetyNote": "Unlock knees",
+    "equipment": [
+      "none",
+      "heels",
+      "chair"
+    ]
+  },
+  {
+    "id": "card-glance-hold",
+    "name": "The glance (hold)",
+    "category": "expressive",
+    "counts": 1,
+    "level": "any",
+    "difficulty": "beginner",
+    "safetyNote": "Breathe through the hold",
+    "equipment": [
+      "none",
+      "heels",
+      "chair"
+    ]
+  },
+  {
+    "id": "card-hair-sweep",
+    "name": "Hair/neck hand pathway",
+    "category": "standing",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "No fast hair flips (neck)",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-hands-trace",
+    "name": "Hands trace",
+    "category": "expressive",
+    "counts": 2,
+    "level": "any",
+    "difficulty": "beginner",
+    "safetyNote": "Slow; stop at the hips",
+    "equipment": [
+      "none",
+      "heels",
+      "chair"
+    ]
+  },
+  {
+    "id": "card-hip-circle",
+    "name": "Hip circle",
+    "category": "standing",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Knees soft; small range first",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-kneel-to-stand",
+    "name": "Kneel to stand",
+    "category": "transition",
+    "counts": 1,
+    "level": "floor",
+    "difficulty": "beginner",
+    "safetyNote": "Push from the back leg",
+    "equipment": [
+      "none",
+      "floor-mat",
+      "heels"
+    ],
+    "transitionTo": [
+      "standing"
+    ]
+  },
+  {
+    "id": "card-layer-remove",
+    "name": "Layer removal (outerwear)",
+    "category": "expressive",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Outerwear only; watch jewellery catching",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-leg-extension",
+    "name": "Leg extension and cross",
+    "category": "chair",
+    "counts": 2,
+    "level": "seated",
+    "difficulty": "beginner",
+    "safetyNote": "Knee tracks over toes",
+    "equipment": [
+      "chair",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-opening-pose",
+    "name": "Opening pose",
+    "category": "opening",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Soft knees; weight even",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-pivot-turn",
+    "name": "Pivot turn",
+    "category": "standing",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Spot; in heels turn on the ball",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-seated-hip-roll",
+    "name": "Seated hip roll",
+    "category": "chair",
+    "counts": 1,
+    "level": "seated",
+    "difficulty": "beginner",
+    "safetyNote": "Sit bones on the edge",
+    "equipment": [
+      "chair"
+    ]
+  },
+  {
+    "id": "card-shimmy",
+    "name": "Shimmy",
+    "category": "standing",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Relaxed shoulders, not neck",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-sit-to-stand",
+    "name": "Chair sit to stand",
+    "category": "transition",
+    "counts": 1,
+    "level": "seated",
+    "difficulty": "beginner",
+    "safetyNote": "Weight forward over feet",
+    "equipment": [
+      "chair"
+    ],
+    "transitionTo": [
+      "standing"
+    ]
+  },
+  {
+    "id": "card-slow-entrance",
+    "name": "Slow entrance walk",
+    "category": "opening",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Eyes up; heel-to-toe",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-slow-walk",
+    "name": "Slow walk",
+    "category": "standing",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Pause before each step",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-stand-to-kneel",
+    "name": "Stand to kneel",
+    "category": "transition",
+    "counts": 1,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Hands down first; one knee at a time",
+    "equipment": [
+      "none",
+      "floor-mat"
+    ],
+    "transitionTo": [
+      "floor"
+    ]
+  },
+  {
+    "id": "card-walk-off",
+    "name": "Walk-off exit",
+    "category": "closing",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Look back once, slowly",
+    "equipment": [
+      "none",
+      "heels"
+    ]
+  },
+  {
+    "id": "card-wall-lean-open",
+    "name": "Wall-lean opening",
+    "category": "opening",
+    "counts": 2,
+    "level": "standing",
+    "difficulty": "beginner",
+    "safetyNote": "Check the wall is clear",
+    "equipment": [
+      "none"
+    ]
+  }
+]

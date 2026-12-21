@@ -1,0 +1,171 @@
+{
+  "categories": [
+    {
+      "slug": "sensual-movement",
+      "label": "Sensual Movement",
+      "styles": [
+        "sensual-movement",
+        "musicality",
+        "flexibility"
+      ],
+      "equipmentDefault": [
+        "none"
+      ]
+    },
+    {
+      "slug": "chair-floor",
+      "label": "Floorwork & Chair Dance",
+      "styles": [
+        "chair-dance",
+        "floorwork",
+        "lap-dance"
+      ],
+      "equipmentDefault": [
+        "chair",
+        "floor-mat"
+      ]
+    },
+    {
+      "slug": "striptease",
+      "label": "Striptease Essentials / Private Performance",
+      "styles": [
+        "striptease"
+      ],
+      "equipmentDefault": [
+        "none"
+      ]
+    },
+    {
+      "slug": "heels",
+      "label": "Heels Academy",
+      "styles": [
+        "heels"
+      ],
+      "equipmentDefault": [
+        "heels"
+      ]
+    },
+    {
+      "slug": "burlesque",
+      "label": "Modern Burlesque",
+      "styles": [
+        "burlesque",
+        "stage-presence"
+      ],
+      "equipmentDefault": [
+        "none"
+      ]
+    },
+    {
+      "slug": "pole",
+      "label": "Pole Studio",
+      "styles": [
+        "exotic-pole",
+        "pole-fitness"
+      ],
+      "equipmentDefault": [
+        "pole"
+      ]
+    }
+  ],
+  "vocabularies": {
+    "difficulty": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "equipment": [
+      "none",
+      "chair",
+      "heels",
+      "pole",
+      "floor-mat",
+      "wall"
+    ],
+    "durationBucket": [
+      "≤5",
+      "6–10",
+      "11–20",
+      "21–40",
+      "40+"
+    ],
+    "aesthetic": [
+      "elegant",
+      "playful",
+      "mysterious",
+      "athletic",
+      "theatrical",
+      "glamorous",
+      "confident",
+      "provocative"
+    ],
+    "kind": [
+      "drill",
+      "combo",
+      "routine",
+      "concept",
+      "conditioning"
+    ],
+    "directory": {
+      "format": [
+        "online",
+        "in-person",
+        "both"
+      ],
+      "type": [
+        "studio",
+        "independent-instructor",
+        "online-school"
+      ]
+    },
+    "programme": {
+      "tier": [
+        "free",
+        "paid"
+      ]
+    },
+    "language": [
+      "en"
+    ]
+  },
+  "timerPresets": [
+    {
+      "minutes": 5,
+      "countdownSeconds": 5
+    },
+    {
+      "minutes": 10,
+      "countdownSeconds": 5
+    },
+    {
+      "minutes": 15,
+      "countdownSeconds": 5
+    },
+    {
+      "minutes": 20,
+      "countdownSeconds": 5
+    },
+    {
+      "minutes": 30,
+      "countdownSeconds": 5
+    }
+  ],
+  "quotas": {
+    "v0.1": {
+      "total": 20,
+      "perCategory": 2
+    },
+    "v0.2": {
+      "total": 44,
+      "equipmentFreePerCategory": 8,
+      "burlesque": 6,
+      "pole": 6,
+      "target": 60
+    },
+    "v1.0": {
+      "total": 60,
+      "perCategory": 8,
+      "perStyle": 3
+    }
+  }
+}

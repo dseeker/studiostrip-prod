@@ -1,0 +1,491 @@
+[
+  {
+    "id": "7-days-sensual-movement",
+    "title": "7 Days of Sensual Movement",
+    "category": "sensual-movement",
+    "audienceIntent": "A private first step into sensual dance — fifteen minutes a day, no equipment, no one watching — to feel at home in your own movement.",
+    "tier": "free",
+    "register": "B",
+    "equipment": [
+      "none"
+    ],
+    "minutesPerDay": 15,
+    "reviewer": {
+      "name": "Pending qualified review",
+      "credentials": "required before v1.0 release tag",
+      "date": "2026-12-21"
+    },
+    "days": [
+      {
+        "n": 1,
+        "focus": "Becoming comfortable moving",
+        "slots": [
+          "SM-01"
+        ],
+        "guidanceTopic": "Why slow is the skill; closing the door; breath before movement",
+        "exercise": "Stand, sway to one song eyes closed, hands on ribs",
+        "timerPreset": 10,
+        "doneWhen": "Timer complete"
+      },
+      {
+        "n": 2,
+        "focus": "Rhythm and the slow count",
+        "slots": [
+          "SM-08"
+        ],
+        "guidanceTopic": "Hearing 8-counts; half-time; letting the music lead",
+        "exercise": "Clap/step the 8-count to 2 songs, then move on \"1\" only",
+        "timerPreset": 10,
+        "doneWhen": "2 songs done"
+      },
+      {
+        "n": 3,
+        "focus": "Posture and weight",
+        "slots": [
+          "SM-04"
+        ],
+        "guidanceTopic": "Spine long, knees soft, weight shifts; the walk as the first move",
+        "exercise": "8 slow walks across the room, pause at each wall",
+        "timerPreset": 15,
+        "doneWhen": "8 walks"
+      },
+      {
+        "n": 4,
+        "focus": "Hands and arms",
+        "slots": [
+          "SM-05"
+        ],
+        "guidanceTopic": "Arm pathways; hands finish the movement",
+        "exercise": "Trace 3 pathways (hair → neck → hip) at 3 speeds",
+        "timerPreset": 10,
+        "doneWhen": "3×3"
+      },
+      {
+        "n": 5,
+        "focus": "Body rolls and hips",
+        "slots": [
+          "SM-02",
+          "SM-03"
+        ],
+        "guidanceTopic": "Isolations before waves; what \"sensual\" means mechanically",
+        "exercise": "5 rolls up, 5 down; 8 hip circles each direction",
+        "timerPreset": 15,
+        "doneWhen": "Sets done"
+      },
+      {
+        "n": 6,
+        "focus": "Transitions",
+        "slots": [
+          "SM-07"
+        ],
+        "guidanceTopic": "Linking moves: walk→roll→kneel; levels",
+        "exercise": "Chain 3 moves, repeat 4×, change order",
+        "timerPreset": 15,
+        "doneWhen": "4 chains"
+      },
+      {
+        "n": 7,
+        "focus": "Your routine",
+        "slots": [
+          "SM-10"
+        ],
+        "guidanceTopic": "Structure: enter · build · hold · exit; your song",
+        "exercise": "Dance the 4-part routine twice; optional local recording",
+        "timerPreset": 20,
+        "doneWhen": "2 runs"
+      }
+    ],
+    "bodyLength": 10498
+  },
+  {
+    "id": "dance-with-confidence",
+    "title": "Dance With Confidence",
+    "category": "sensual-movement",
+    "audienceIntent": "You want to feel at home moving in your own body — to dance without embarrassment, judgment or an audience you didn't choose.",
+    "tier": "free",
+    "register": "B",
+    "equipment": [
+      "none"
+    ],
+    "minutesPerDay": 15,
+    "reviewer": {
+      "name": "Pending qualified review",
+      "credentials": "required before v1.0 release tag",
+      "date": "2026-12-21"
+    },
+    "days": [
+      {
+        "n": 1,
+        "focus": "Grounding",
+        "slots": [
+          "SM-01"
+        ],
+        "guidanceTopic": "The body you have today is the body that dances; breath",
+        "exercise": "3 min breath + sway",
+        "timerPreset": 5,
+        "doneWhen": "Timer"
+      },
+      {
+        "n": 2,
+        "focus": "Eyes closed",
+        "slots": [
+          "SM-11"
+        ],
+        "guidanceTopic": "Moving without watching yourself",
+        "exercise": "One song, eyes closed, hands lead",
+        "timerPreset": 10,
+        "doneWhen": "1 song"
+      },
+      {
+        "n": 3,
+        "focus": "Taking space",
+        "slots": [
+          "SM-04"
+        ],
+        "guidanceTopic": "Big and small; walking into the room",
+        "exercise": "Cross the room 6 ways",
+        "timerPreset": 10,
+        "doneWhen": "6 crosses"
+      },
+      {
+        "n": 4,
+        "focus": "Levels",
+        "slots": [
+          "SM-07"
+        ],
+        "guidanceTopic": "Standing, kneeling, floor; getting down kindly",
+        "exercise": "4 level changes per song",
+        "timerPreset": 10,
+        "doneWhen": "1 song"
+      },
+      {
+        "n": 5,
+        "focus": "Expression",
+        "slots": [
+          "SM-05"
+        ],
+        "guidanceTopic": "Hands and face; the glance is optional",
+        "exercise": "Mirror practice 5 min (mirror optional)",
+        "timerPreset": 10,
+        "doneWhen": "Timer"
+      },
+      {
+        "n": 6,
+        "focus": "Freestyle with prompts",
+        "slots": [
+          "SM-11"
+        ],
+        "guidanceTopic": "Prompt cards (3 cards from the library)",
+        "exercise": "Freestyle on 3 prompts",
+        "timerPreset": 15,
+        "doneWhen": "3 prompts"
+      },
+      {
+        "n": 7,
+        "focus": "Your dance",
+        "slots": [
+          "SM-09"
+        ],
+        "guidanceTopic": "Dance for no one; optional recording for yourself only",
+        "exercise": "2 songs; write one sentence in notes",
+        "timerPreset": 15,
+        "doneWhen": "Note saved"
+      }
+    ],
+    "bodyLength": 11037
+  },
+  {
+    "id": "first-chair-dance",
+    "title": "Your First Chair Dance",
+    "category": "chair-floor",
+    "audienceIntent": "Build a complete chair dance in seven days — a sturdy chair, fifteen to twenty minutes a day, and a door you can close.",
+    "tier": "free",
+    "register": "B",
+    "equipment": [
+      "chair"
+    ],
+    "minutesPerDay": 20,
+    "reviewer": {
+      "name": "Pending qualified review",
+      "credentials": "required before v1.0 release tag",
+      "date": "2026-12-21"
+    },
+    "days": [
+      {
+        "n": 1,
+        "focus": "The chair, safely",
+        "slots": [
+          "CF-01"
+        ],
+        "guidanceTopic": "Chair choice (no wheels, no arms, stable), floor, space; the entrance walk",
+        "exercise": "Walk to the chair and sit 6 ways (slow/fast/turned)",
+        "timerPreset": 10,
+        "doneWhen": "6 entrances"
+      },
+      {
+        "n": 2,
+        "focus": "Seated isolations",
+        "slots": [
+          "CF-02"
+        ],
+        "guidanceTopic": "Hips and chest while seated; edge of seat",
+        "exercise": "8 hip circles, 8 chest circles, 4 rolls seated",
+        "timerPreset": 15,
+        "doneWhen": "Sets done"
+      },
+      {
+        "n": 3,
+        "focus": "Legs",
+        "slots": [
+          "CF-03"
+        ],
+        "guidanceTopic": "Leg lines, crosses, hooks on chair legs; knee care",
+        "exercise": "4 extensions each leg, 4 crosses, 4 hooks",
+        "timerPreset": 15,
+        "doneWhen": "Sets done"
+      },
+      {
+        "n": 4,
+        "focus": "Standing with the chair",
+        "slots": [
+          "CF-04"
+        ],
+        "guidanceTopic": "Chair back as partner: lean, circle, lunge",
+        "exercise": "Circle the chair 4× slowly with 2 poses",
+        "timerPreset": 15,
+        "doneWhen": "4 circles"
+      },
+      {
+        "n": 5,
+        "focus": "Transitions",
+        "slots": [
+          "CF-05"
+        ],
+        "guidanceTopic": "Sit→stand→straddle→sit without rushing",
+        "exercise": "6 transition chains",
+        "timerPreset": 15,
+        "doneWhen": "6 chains"
+      },
+      {
+        "n": 6,
+        "focus": "The combo",
+        "slots": [
+          "CF-06"
+        ],
+        "guidanceTopic": "Counting a 32-count combo; cue words",
+        "exercise": "Combo 4× half-time, 4× tempo",
+        "timerPreset": 20,
+        "doneWhen": "8 runs"
+      },
+      {
+        "n": 7,
+        "focus": "Your first chair dance",
+        "slots": [
+          "CF-07"
+        ],
+        "guidanceTopic": "Routine map (enter, seated, standing, exit); your song",
+        "exercise": "Full routine 2×; optional recording",
+        "timerPreset": 20,
+        "doneWhen": "2 runs"
+      }
+    ],
+    "bodyLength": 10952
+  },
+  {
+    "id": "heels-for-beginners",
+    "title": "Heels for Beginners",
+    "category": "heels",
+    "audienceIntent": "You want to move beautifully in heels — to walk, turn and pose with confidence, starting from your very first pair.",
+    "tier": "free",
+    "register": "B",
+    "equipment": [
+      "heels"
+    ],
+    "minutesPerDay": 15,
+    "reviewer": {
+      "name": "Pending qualified review",
+      "credentials": "required before v1.0 release tag",
+      "date": "2026-12-21"
+    },
+    "days": [
+      {
+        "n": 1,
+        "focus": "Standing in heels",
+        "slots": [
+          "HE-01",
+          "HE-06"
+        ],
+        "guidanceTopic": "First heel: 5–7 cm, ankle strap; surface; stop if pain",
+        "exercise": "Stand/weight shifts 2 min ×3; calf raises",
+        "timerPreset": 10,
+        "doneWhen": "3 sets"
+      },
+      {
+        "n": 2,
+        "focus": "Walking",
+        "slots": [
+          "HE-02"
+        ],
+        "guidanceTopic": "Heel-to-toe, hips follow, eyes up",
+        "exercise": "10 walks, 2 with a pause",
+        "timerPreset": 15,
+        "doneWhen": "10 walks"
+      },
+      {
+        "n": 3,
+        "focus": "Turns",
+        "slots": [
+          "HE-03"
+        ],
+        "guidanceTopic": "Pivot on the ball; spot",
+        "exercise": "8 quarter turns, 8 half turns",
+        "timerPreset": 15,
+        "doneWhen": "16 turns"
+      },
+      {
+        "n": 4,
+        "focus": "Poses and accents",
+        "slots": [
+          "HE-04"
+        ],
+        "guidanceTopic": "Hip pops, weight on one leg, hand placement",
+        "exercise": "6 poses held 8 counts",
+        "timerPreset": 10,
+        "doneWhen": "6 poses"
+      },
+      {
+        "n": 5,
+        "focus": "Down and up",
+        "slots": [
+          "HE-05"
+        ],
+        "guidanceTopic": "Kneeling safely: hands first; rising from the back leg",
+        "exercise": "6 slow kneels/rises",
+        "timerPreset": 15,
+        "doneWhen": "6 reps"
+      },
+      {
+        "n": 6,
+        "focus": "The combo",
+        "slots": [
+          "HE-07"
+        ],
+        "guidanceTopic": "Walk→turn→pose→kneel on 32 counts",
+        "exercise": "Combo 6×",
+        "timerPreset": 15,
+        "doneWhen": "6 runs"
+      },
+      {
+        "n": 7,
+        "focus": "Your heels routine",
+        "slots": [
+          "HE-08"
+        ],
+        "guidanceTopic": "Routine map; shoes-off cool-down",
+        "exercise": "Routine 2×; foot stretch",
+        "timerPreset": 20,
+        "doneWhen": "2 runs"
+      }
+    ],
+    "bodyLength": 10926
+  },
+  {
+    "id": "introduction-to-striptease",
+    "title": "Introduction to Striptease",
+    "category": "striptease",
+    "audienceIntent": "You want to learn the art of the tease — a slow, deliberate routine built for one person: the one watching you.",
+    "tier": "free",
+    "register": "A",
+    "equipment": [
+      "none",
+      "chair"
+    ],
+    "minutesPerDay": 20,
+    "reviewer": {
+      "name": "Pending qualified review",
+      "credentials": "required before v1.0 release tag",
+      "date": "2026-12-21"
+    },
+    "days": [
+      {
+        "n": 1,
+        "focus": "Slow is the point",
+        "slots": [
+          "ST-01"
+        ],
+        "guidanceTopic": "The tease is time, not skin; posture; the walk",
+        "exercise": "8 slow walks ending in a stop",
+        "timerPreset": 10,
+        "doneWhen": "8 walks"
+      },
+      {
+        "n": 2,
+        "focus": "The glance",
+        "slots": [
+          "ST-02"
+        ],
+        "guidanceTopic": "Eye contact, looking away, looking back; consent-forward framing",
+        "exercise": "6 entrances with a glance",
+        "timerPreset": 10,
+        "doneWhen": "6 reps"
+      },
+      {
+        "n": 3,
+        "focus": "Hands",
+        "slots": [
+          "ST-03"
+        ],
+        "guidanceTopic": "Hands tell the audience where to look",
+        "exercise": "3 pathways × 3 speeds",
+        "timerPreset": 15,
+        "doneWhen": "9 reps"
+      },
+      {
+        "n": 4,
+        "focus": "The layer",
+        "slots": [
+          "ST-04"
+        ],
+        "guidanceTopic": "One garment (jacket, gloves, scarf): slow removal technique, timing on the music",
+        "exercise": "6 removals, 3 re-dress",
+        "timerPreset": 15,
+        "doneWhen": "6 reps"
+      },
+      {
+        "n": 5,
+        "focus": "The partner that doesn't move",
+        "slots": [
+          "ST-05",
+          "ST-06"
+        ],
+        "guidanceTopic": "Wall or chair as the second body",
+        "exercise": "4 wall phrases, 4 chair phrases",
+        "timerPreset": 15,
+        "doneWhen": "8 phrases"
+      },
+      {
+        "n": 6,
+        "focus": "Building to a reveal",
+        "slots": [
+          "ST-07"
+        ],
+        "guidanceTopic": "Musical structure: tension → release; the hold",
+        "exercise": "Map one song into 4 sections; dance each",
+        "timerPreset": 20,
+        "doneWhen": "4 sections"
+      },
+      {
+        "n": 7,
+        "focus": "Your routine",
+        "slots": [
+          "ST-08"
+        ],
+        "guidanceTopic": "Enter · glance · hands · layer · hold · exit",
+        "exercise": "Full routine 2×",
+        "timerPreset": 20,
+        "doneWhen": "2 runs"
+      }
+    ],
+    "bodyLength": 11790
+  }
+]

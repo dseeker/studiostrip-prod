@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sensual-movement",
+    "label": "Sensual Movement",
+    "category": "sensual-movement",
+    "programmeRef": "7-days-sensual-movement",
+    "firstSessionRef": "7-days-sensual-movement/day-1",
+    "discoveryFilter": {
+      "category": "sensual-movement",
+      "difficulty": "beginner"
+    },
+    "register": "B"
+  },
+  {
+    "id": "confidence",
+    "label": "Confidence",
+    "category": "sensual-movement",
+    "programmeRef": "dance-with-confidence",
+    "firstSessionRef": "dance-with-confidence/day-1",
+    "discoveryFilter": {
+      "category": "sensual-movement",
+      "equipment": "none"
+    },
+    "register": "B"
+  },
+  {
+    "id": "private-performance",
+    "label": "Private Performance",
+    "category": "striptease",
+    "programmeRef": "introduction-to-striptease",
+    "firstSessionRef": "introduction-to-striptease/day-1",
+    "discoveryFilter": {
+      "category": "striptease"
+    },
+    "register": "A"
+  },
+  {
+    "id": "striptease-essentials",
+    "label": "Striptease Essentials",
+    "category": "striptease",
+    "programmeRef": "introduction-to-striptease",
+    "firstSessionRef": "introduction-to-striptease/day-1",
+    "discoveryFilter": {
+      "category": "striptease"
+    },
+    "register": "A"
+  },
+  {
+    "id": "chair-floor",
+    "label": "Chair Dance & Floorwork",
+    "category": "chair-floor",
+    "programmeRef": "first-chair-dance",
+    "firstSessionRef": "first-chair-dance/day-1",
+    "discoveryFilter": {
+      "category": "chair-floor"
+    },
+    "register": "B"
+  },
+  {
+    "id": "heels",
+    "label": "Heels",
+    "category": "heels",
+    "programmeRef": "heels-for-beginners",
+    "firstSessionRef": "heels-for-beginners/day-1",
+    "discoveryFilter": {
+      "category": "heels"
+    },
+    "register": "B"
+  },
+  {
+    "id": "burlesque",
+    "label": "Burlesque",
+    "category": "burlesque",
+    "programmeRef": "dance-with-confidence",
+    "firstSessionRef": "BU-01",
+    "discoveryFilter": {
+      "category": "burlesque"
+    },
+    "register": "B"
+  },
+  {
+    "id": "pole-discovery",
+    "label": "Pole Discovery",
+    "category": "pole",
+    "programmeRef": null,
+    "firstSessionRef": "PO-01",
+    "discoveryFilter": {
+      "category": "pole"
+    },
+    "register": "B"
+  }
+]

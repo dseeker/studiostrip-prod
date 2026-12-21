@@ -1,0 +1,95 @@
+[
+  {
+    "id": "first-chair-routine",
+    "label": "First Chair Routine",
+    "equipment": [
+      "chair"
+    ],
+    "register": "B",
+    "cards": [
+      "card-slow-entrance",
+      "card-chair-circle",
+      "card-chair-sit-entry",
+      "card-seated-hip-roll",
+      "card-leg-extension",
+      "card-glance-hold",
+      "card-sit-to-stand",
+      "card-chair-back-lean",
+      "card-hands-trace",
+      "card-closing-pose"
+    ]
+  },
+  {
+    "id": "slow-room",
+    "label": "Slow Room",
+    "equipment": [
+      "none"
+    ],
+    "register": "B",
+    "cards": [
+      "card-back-to-audience",
+      "card-slow-walk",
+      "card-body-roll",
+      "card-hip-circle",
+      "card-hair-sweep",
+      "card-figure-8",
+      "card-freeze-pose",
+      "card-pivot-turn",
+      "card-walk-off"
+    ]
+  },
+  {
+    "id": "heels-walk",
+    "label": "Heels Walk",
+    "equipment": [
+      "heels"
+    ],
+    "register": "B",
+    "cards": [
+      "card-opening-pose",
+      "card-slow-walk",
+      "card-pivot-turn",
+      "card-hip-circle",
+      "card-chest-circle",
+      "card-glance-hold",
+      "card-slow-walk",
+      "card-closing-pose"
+    ]
+  },
+  {
+    "id": "down-and-up",
+    "label": "Down and Up",
+    "equipment": [
+      "floor-mat"
+    ],
+    "register": "B",
+    "cards": [
+      "card-wall-lean-open",
+      "card-body-roll",
+      "card-stand-to-kneel",
+      "card-floor-cat-arch",
+      "card-floor-leg-line",
+      "card-kneel-to-stand",
+      "card-hands-trace",
+      "card-closing-pose"
+    ]
+  },
+  {
+    "id": "layer-routine",
+    "label": "Layer routine",
+    "equipment": [
+      "none"
+    ],
+    "register": "B",
+    "cards": [
+      "card-slow-entrance",
+      "card-glance-hold",
+      "card-hands-trace",
+      "card-body-roll",
+      "card-layer-remove",
+      "card-freeze-pose",
+      "card-slow-walk",
+      "card-walk-off"
+    ]
+  }
+]

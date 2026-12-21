@@ -22,5 +22,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      - id: deployment
+      - name: Deploy Pages (retry once on API lag)
+        id: deployment
+        uses: actions/deploy-pages@v4
+        # The artifact listing API occasionally lags the upload by a few
+        # seconds, failing the first attempt with "Found 0 artifacts".
+        # A rerun always succeeds, so retry automatically once after a
+        # short wait instead of requiring a manual rerun.
+        with:
+          timeout: 600000
+      - name: Retry failed deployment
+        if: failure() && steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

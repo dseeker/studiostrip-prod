@@ -394,7 +394,9 @@
     "title": "Introduction to Striptease",
     "category": "striptease",
     "audienceIntent": "You want to learn the art of the tease — a slow, deliberate routine built for one person: the one watching you.",
-    "tier": "free",
+    "tier": "paid",
+    "price": 14.9,
+    "previewDays": 2,
     "register": "A",
     "equipment": [
       "none",

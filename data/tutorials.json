@@ -1,5 +1,28 @@
 [
   {
+    "id": "tut-burlesque-history-delisted",
+    "slot": "BU-01",
+    "title": "HISTORY of BURLESQUE Part 1 (withdrawn)",
+    "instructor": "Burlesque Academy Malta",
+    "platform": "youtube",
+    "styles": [
+      "burlesque"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 5,
+    "kind": "concept",
+    "language": "en",
+    "attribution": "Public tutorial by Burlesque Academy Malta, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-21",
+    "status": "delisted",
+    "notes": "A school-produced history lesson narrated by Undine LaVerve, covering the art's centuries-deep roots and why the form looks the way it does today. A grounding, no-movement watch before the practical slots."
+  },
+  {
     "id": "tut-burlesque-history",
     "slot": "BU-01",
     "title": "HISTORY of BURLESQUE Part 1",

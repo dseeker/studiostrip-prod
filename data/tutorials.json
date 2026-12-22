@@ -224,6 +224,58 @@
     "notes": "Framework for structuring your own burlesque act from scratch — framing it as creative guidance rather than strict rules. Unlocks what the movement slots are for: turning drills into a performance with a beginning, middle and reveal."
   },
   {
+    "id": "tut-bu-09",
+    "slot": "BU-09",
+    "title": "How To Use Your Face In Dance | Back To Basics",
+    "instructor": "STEEZY",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=WbpUAu67a0I",
+    "youtubeId": "WbpUAu67a0I",
+    "styles": [
+      "burlesque",
+      "stage-presence"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 7,
+    "kind": "concept",
+    "language": "en",
+    "attribution": "Public tutorial by STEEZY, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "Facial expression as choreography — eyes, focus and the deliberate pause that make a performance read from across a room."
+  },
+  {
+    "id": "tut-bu-10",
+    "slot": "BU-10",
+    "title": "DANCE TIPS | INSTANTLY Look More CONFIDENT When You Dance: Stop Looking Awkward + Stand Out",
+    "instructor": "Gaylyn Lareese",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=Gky1QeM7Eqs",
+    "youtubeId": "Gky1QeM7Eqs",
+    "styles": [
+      "burlesque",
+      "stage-presence"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 14,
+    "kind": "concept",
+    "language": "en",
+    "attribution": "Public tutorial by Gaylyn Lareese, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "Practical presence fixes: posture, gaze and owning stillness — the difference between doing steps and performing them."
+  },
+  {
     "id": "tut-chair-dance-basics",
     "slot": "CF-01",
     "title": "Chair Dance Basics How To - Tutorials by ElizabethBfit",
@@ -523,6 +575,60 @@
     "lastVerified": "2026-12-21",
     "status": "listed",
     "notes": "Step-by-step foundation moves for a seated, music-led dance, taught with the emphasis on movement quality and personal style rather than explicit framing. A widely viewed, confidence-first starting point for this style."
+  },
+  {
+    "id": "tut-cf-13",
+    "slot": "CF-13",
+    "title": "How to Give a Lap Dance | Like a Feminine Goddess",
+    "instructor": "My Divine Movement with Brielle",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=zLd5AGvxtZI",
+    "youtubeId": "zLd5AGvxtZI",
+    "styles": [
+      "chair-floor",
+      "chair-dance",
+      "lap-dance"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 4,
+    "kind": "concept",
+    "language": "en",
+    "attribution": "Public tutorial by My Divine Movement with Brielle, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "A short, tasteful primer on lap-dance posture, pacing and confidence — seated closeness and slow control, nothing explicit."
+  },
+  {
+    "id": "tut-cf-14",
+    "slot": "CF-14",
+    "title": "Lap Dance Lessons Online!",
+    "instructor": "OnlinePoleLessons",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=XZsbCyi1UWw",
+    "youtubeId": "XZsbCyi1UWw",
+    "styles": [
+      "chair-floor",
+      "chair-dance",
+      "lap-dance"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 5,
+    "kind": "concept",
+    "language": "en",
+    "attribution": "Public tutorial by OnlinePoleLessons, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "Studio-channel breakdown of the lap-dance basics: chair placement, entry and the slow sit. Companion to the chair-dance programme."
   },
   {
     "id": "tut-choosing-your-first-heels",
@@ -1329,6 +1435,110 @@
     "lastVerified": "2026-12-21",
     "status": "listed",
     "notes": "Dancer-focused follow-along flexibility routine with emphasis on open hips, plus back and chest. Made by a dance educator for dancers rather than generic gym mobility work: exactly the conditioning slot's brief."
+  },
+  {
+    "id": "tut-sm-13",
+    "slot": "SM-13",
+    "title": "How To Find the Beat and Dance on Rhythm (Follow Along!)",
+    "instructor": "STEEZY",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=eHqiwNCSKEE",
+    "youtubeId": "eHqiwNCSKEE",
+    "styles": [
+      "sensual-movement",
+      "musicality"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 5,
+    "kind": "concept",
+    "language": "en",
+    "attribution": "Public tutorial by STEEZY, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "Counts music by ear, then drills moving on the beat with follow-along combos — the timing skill every routine is built on."
+  },
+  {
+    "id": "tut-sm-14",
+    "slot": "SM-14",
+    "title": "Feel the SALSA BEAT | Learn to FIND the 1 in Salsa Music [Full Musicality Class]",
+    "instructor": "Dancing with Gali",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=DOGZiZg0_js",
+    "youtubeId": "DOGZiZg0_js",
+    "styles": [
+      "sensual-movement",
+      "musicality"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 22,
+    "kind": "concept",
+    "language": "en",
+    "attribution": "Public tutorial by Dancing with Gali, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "A full class on finding the one in music — hearing phrase starts transfers directly to dancing routines on time."
+  },
+  {
+    "id": "tut-sm-15",
+    "slot": "SM-15",
+    "title": "Leg Stretches for the Inflexible! Beginner Flexibility Routine",
+    "instructor": "Anna McNulty",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=rEVKuUp0FUg",
+    "youtubeId": "rEVKuUp0FUg",
+    "styles": [
+      "sensual-movement",
+      "flexibility"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 12,
+    "kind": "conditioning",
+    "language": "en",
+    "attribution": "Public tutorial by Anna McNulty, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "A gentle follow-along leg stretch routine built for stiff beginners — the warm-down after practice or a standalone mobility session."
+  },
+  {
+    "id": "tut-sm-16",
+    "slot": "SM-16",
+    "title": "Front and Middle Splits FOLLOW ALONG routine |Based on Science |No Equipment |Beginner to Advanced",
+    "instructor": "StretchAndTrain",
+    "platform": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=gGZbiEdoLg4",
+    "youtubeId": "gGZbiEdoLg4",
+    "styles": [
+      "sensual-movement",
+      "flexibility"
+    ],
+    "difficulty": "beginner",
+    "equipment": [
+      "none"
+    ],
+    "duration": 28,
+    "kind": "conditioning",
+    "language": "en",
+    "attribution": "Public tutorial by StretchAndTrain, embedded via YouTube.",
+    "rightsNote": "Public YouTube video with embedding enabled by the uploader; standard YouTube embed terms; no modification; outbound link to source.",
+    "thumbnail": "placeholder",
+    "lastVerified": "2026-12-22",
+    "status": "listed",
+    "notes": "Science-based splits progression with no equipment; scale each stretch to your level. Leg lines for floorwork come from this work."
   },
   {
     "id": "tut-stripper-strut-walk",

@@ -1,0 +1,1 @@
+function e(e){return e?`note-${e}`:`note-practice`}export{e as t};

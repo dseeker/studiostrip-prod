@@ -2,10 +2,24 @@
   "name": "StudioStrip — Private Dance Studio",
   "short_name": "StudioStrip",
   "description": "Learn and practise sensual dance at home. Adults only.",
+  "id": "/",
+  "scope": "/",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#EFE4DC",
   "theme_color": "#EFE4DC",
+  "shortcuts": [
+    {
+      "name": "Practice timer",
+      "url": "/practice",
+      "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Routine builder",
+      "url": "/create",
+      "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
   "icons": [
     { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },

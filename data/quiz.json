@@ -623,7 +623,10 @@
       {
         "path": "bu",
         "programmeRef": "dance-with-confidence",
-        "firstSession": {},
+        "firstSession": {
+          "tutorialSlot": "BU-01",
+          "timerPreset": 10
+        },
         "discoveryFilter": {
           "category": "burlesque"
         },
@@ -1164,7 +1167,10 @@
       {
         "path": "bu",
         "programmeRef": "dance-with-confidence",
-        "firstSession": {},
+        "firstSession": {
+          "tutorialSlot": "BU-01",
+          "timerPreset": 10
+        },
         "discoveryFilter": {
           "category": "burlesque"
         },

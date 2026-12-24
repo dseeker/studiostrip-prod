@@ -55,11 +55,14 @@
     "name": "Chair sit entry",
     "category": "chair",
     "counts": 1,
-    "level": "seated",
+    "level": "standing",
     "difficulty": "beginner",
     "safetyNote": "Chair stable, no wheels, no arms",
     "equipment": [
       "chair"
+    ],
+    "transitionTo": [
+      "seated"
     ]
   },
   {

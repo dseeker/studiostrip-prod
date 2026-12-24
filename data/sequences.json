@@ -84,11 +84,12 @@
     "cards": [
       "card-slow-entrance",
       "card-glance-hold",
-      "card-hands-trace",
       "card-body-roll",
-      "card-layer-remove",
-      "card-freeze-pose",
       "card-slow-walk",
+      "card-layer-remove",
+      "card-hip-circle",
+      "card-chest-circle",
+      "card-hands-trace",
       "card-walk-off"
     ]
   }

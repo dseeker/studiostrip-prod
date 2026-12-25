@@ -1,0 +1,2715 @@
+{
+ "v": 1,
+ "voices": [
+  {
+   "id": "warm",
+   "model": "colab-kokoro-tts",
+   "kokoroVoice": "af_heart",
+   "speed": 1,
+   "licence": "Apache-2.0",
+   "clips": {
+    "run.ready": {
+     "file": "voice/warm/run.ready.812bc6e9.mp3",
+     "bytes": 4413,
+     "ms": 696,
+     "key": "8bdcb89524cf39ca54bd57e4992987ad6880d5973790e0abd7c3f8c2bfb262ee"
+    },
+    "run.ready.2": {
+     "file": "voice/warm/run.ready.2.50894d19.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "a477598de2f856c2ecc171e5e7a7c5291c00dfda52e2c209a7582e86a5498f8c"
+    },
+    "run.ready.3": {
+     "file": "voice/warm/run.ready.3.5fb7a947.mp3",
+     "bytes": 10461,
+     "ms": 1704,
+     "key": "b99c5f162fac76ac7fa4a8221ab35860f8bc11d803b5e3236aa9fd77d77b2975"
+    },
+    "run.ready.4": {
+     "file": "voice/warm/run.ready.4.4154ee46.mp3",
+     "bytes": 9885,
+     "ms": 1608,
+     "key": "25f105474a9dde2cc692058770b17d5c5137da6428a4c0b2bd32dc15aa3264ed"
+    },
+    "run.ready.5": {
+     "file": "voice/warm/run.ready.5.10fac1f3.mp3",
+     "bytes": 9741,
+     "ms": 1584,
+     "key": "37f55f01e1b1531b2655b84550c9d4da29add56915241ca26609ff5300ad32df"
+    },
+    "run.first": {
+     "file": "voice/warm/run.first.5de30293.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "e243edbcf629b521f012a04abd6684a0fd1a70baf411c5d21e403a7878f27be3"
+    },
+    "run.yours": {
+     "file": "voice/warm/run.yours.71da372d.mp3",
+     "bytes": 11325,
+     "ms": 1848,
+     "key": "7c658a25baf2c94ca0aa7b51c5030785650d64bab443a85489e078e43f8f3efe"
+    },
+    "run.halfway": {
+     "file": "voice/warm/run.halfway.9264fb80.mp3",
+     "bytes": 4557,
+     "ms": 720,
+     "key": "242d3c7468cfba358619b4255a4a88f0a61cdfd2fb81c1ee10ed0f05187232da"
+    },
+    "run.halfway.2": {
+     "file": "voice/warm/run.halfway.2.4e7e388f.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "8c7908c306f091421676d6afa5ccf2a1b2d818f8104f3679a16e72aa38ab447b"
+    },
+    "run.halfway.3": {
+     "file": "voice/warm/run.halfway.3.5ef31b9c.mp3",
+     "bytes": 11613,
+     "ms": 1896,
+     "key": "508a8f0d2e320c3c63bd00cea47a2a7d3087711c09e1f3cd44fcf29b8665a616"
+    },
+    "run.last-eight": {
+     "file": "voice/warm/run.last-eight.ebac3f42.mp3",
+     "bytes": 4845,
+     "ms": 768,
+     "key": "ba5c1fb34ddb60e2205dd38fe2f30b22e0651e60938f1d08384fb4e80d96dd48"
+    },
+    "run.last-eight.2": {
+     "file": "voice/warm/run.last-eight.2.98c7b25d.mp3",
+     "bytes": 4701,
+     "ms": 744,
+     "key": "93f4c4c80b13fbef7e6dee410f97d817f31d7f7776a4c342b6aa78c90f831b63"
+    },
+    "run.last-eight.3": {
+     "file": "voice/warm/run.last-eight.3.52b4eb8f.mp3",
+     "bytes": 5277,
+     "ms": 840,
+     "key": "28022f7d8b6de524fcdf4f1d62a33a9bb2958fb70c318992a108268f45d2aea0"
+    },
+    "run.next": {
+     "file": "voice/warm/run.next.58d6c405.mp3",
+     "bytes": 4845,
+     "ms": 768,
+     "key": "f00eb3c4dcd266a6aa22829277c347162bee72e5b6f8116587ba55faa1fafe7b"
+    },
+    "run.next.2": {
+     "file": "voice/warm/run.next.2.e99546ab.mp3",
+     "bytes": 4701,
+     "ms": 744,
+     "key": "835a7ee8c275cf36ec3bcac18a19985c200d3409d39297faddc427686566f053"
+    },
+    "run.next.3": {
+     "file": "voice/warm/run.next.3.59d11d14.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "b9a497a07db0628022e5f1275b0787e367e6244be05ecbe7da98b66c4eaf5e6b"
+    },
+    "run.last": {
+     "file": "voice/warm/run.last.5ec4a918.mp3",
+     "bytes": 5277,
+     "ms": 840,
+     "key": "afc90d59ec6599aac362c907a10576c6c8748f4120c9d77bb9c44e7010289839"
+    },
+    "run.finish": {
+     "file": "voice/warm/run.finish.7a1ac916.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "68bb1661722a9a974c7cd339a10ddac72ef23cddf0177610ca318dfdd630873e"
+    },
+    "run.finish.2": {
+     "file": "voice/warm/run.finish.2.d3828ceb.mp3",
+     "bytes": 8733,
+     "ms": 1416,
+     "key": "465831abc44ee25bc00057cf15846ee160dc04f5d0315f31a0e92248badc0786"
+    },
+    "run.resume": {
+     "file": "voice/warm/run.resume.2a328a49.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "31253dee7e70b83f3b1bd82f875bff217e0c714ad1e135c2ab0188b25af4f053"
+    },
+    "run.resume.2": {
+     "file": "voice/warm/run.resume.2.a77d60b6.mp3",
+     "bytes": 8877,
+     "ms": 1440,
+     "key": "b1ff59b5a21f791f1a59a8256e3839e7a349f7b8d3f2995446081ecab6cced67"
+    },
+    "run.done": {
+     "file": "voice/warm/run.done.7ef28ee3.mp3",
+     "bytes": 7581,
+     "ms": 1224,
+     "key": "3558dc4b396644cf9ee3e9e0974c0ad73c8abfd7b7b04fcaaa459e4d545322c1"
+    },
+    "run.done.2": {
+     "file": "voice/warm/run.done.2.57a0baab.mp3",
+     "bytes": 12621,
+     "ms": 2064,
+     "key": "27e05ed42497bda0f6199ed34170d0ccd0a0b8758e74abcbdec00758eb851973"
+    },
+    "run.done.3": {
+     "file": "voice/warm/run.done.3.1ed87566.mp3",
+     "bytes": 10173,
+     "ms": 1656,
+     "key": "c16d184a77b105795c7df3eb46c0f3426bbcdc723bdbe8659b6b445694e41afb"
+    },
+    "run.done.4": {
+     "file": "voice/warm/run.done.4.d27ab3bd.mp3",
+     "bytes": 7869,
+     "ms": 1272,
+     "key": "f27aff257a097adfa8faf98ae02493e74fe85c2ee5a3e53add832e188abf9903"
+    },
+    "run.done.5": {
+     "file": "voice/warm/run.done.5.5559d50d.mp3",
+     "bytes": 9885,
+     "ms": 1608,
+     "key": "cce6fd165f6b0e7a6ae905d794731bc35d776377ec5c1eef71e8a5667a179e89"
+    },
+    "run.again": {
+     "file": "voice/warm/run.again.e36097fb.mp3",
+     "bytes": 11181,
+     "ms": 1824,
+     "key": "4331add289d5f791613c98d8123d7a16a8da4a781f5035a806be43ff4bcee4bf"
+    },
+    "run.again.start": {
+     "file": "voice/warm/run.again.start.69467ec1.mp3",
+     "bytes": 8301,
+     "ms": 1344,
+     "key": "c882ce1b04e658f4a3bd56bf7524c284a5e40fa3d4bd3951a452fa88eb006f50"
+    },
+    "n.1": {
+     "file": "voice/warm/n.1.641fcaf3.mp3",
+     "bytes": 3405,
+     "ms": 528,
+     "key": "59e90af096500a8bac15ce87da883c909aa90130490c0784d03082bd415a01a0"
+    },
+    "n.2": {
+     "file": "voice/warm/n.2.8aae33d6.mp3",
+     "bytes": 3261,
+     "ms": 504,
+     "key": "6e7232cccd8d1084689ea984c76b63db4b45b919a43916e29eeaf3b9da144559"
+    },
+    "n.3": {
+     "file": "voice/warm/n.3.a8097a9a.mp3",
+     "bytes": 3693,
+     "ms": 576,
+     "key": "1491862c20a3416a2249299424ff48a4c2aa2d5bee9fd748c6d7abf84cdc2911"
+    },
+    "n.4": {
+     "file": "voice/warm/n.4.f61575d1.mp3",
+     "bytes": 3549,
+     "ms": 552,
+     "key": "e103e55c79fc93adad648c6b2a88d32f9146ad1f7ac9be10474ba69c3b206709"
+    },
+    "n.5": {
+     "file": "voice/warm/n.5.ee428fbd.mp3",
+     "bytes": 3837,
+     "ms": 600,
+     "key": "edc4be00658ba4f8320f787327f0db514b9007a19bd8b298ea9267ad8afec34b"
+    },
+    "n.6": {
+     "file": "voice/warm/n.6.70cf37c0.mp3",
+     "bytes": 3981,
+     "ms": 624,
+     "key": "fcc2d9ccb9a5b41adb4c4d3791862f80da40f596bbe969705fad46e9c677d936"
+    },
+    "n.7": {
+     "file": "voice/warm/n.7.fa8f9b54.mp3",
+     "bytes": 3981,
+     "ms": 624,
+     "key": "e062d368a50af6e5d40e2de8e04a971e7646c47ceba9c20002deaa6f830ad3fe"
+    },
+    "n.8": {
+     "file": "voice/warm/n.8.68f95cb4.mp3",
+     "bytes": 3405,
+     "ms": 528,
+     "key": "4fe05e906bf4883921faed089933ac0fa670e1449885140d781f5e561e5c3592"
+    },
+    "rep.again": {
+     "file": "voice/warm/rep.again.e5070dcb.mp3",
+     "bytes": 4701,
+     "ms": 744,
+     "key": "e1d99cc2d241d5ceceb2af4b9a715fe5e3b682e73c474fe1857d022edc570b42"
+    },
+    "rep.again.2": {
+     "file": "voice/warm/rep.again.2.8336b350.mp3",
+     "bytes": 4845,
+     "ms": 768,
+     "key": "fdf0a7ea8a7843e67998d3b5dff09ca929bec70af86d7c850547477062e87624"
+    },
+    "rep.again.3": {
+     "file": "voice/warm/rep.again.3.defbd3d5.mp3",
+     "bytes": 4413,
+     "ms": 696,
+     "key": "62d9f4232957dac9b1b80b06f0421e5d177041ee8877f18b605c574d5c9f6078"
+    },
+    "rep.back": {
+     "file": "voice/warm/rep.back.7bcf2304.mp3",
+     "bytes": 6141,
+     "ms": 984,
+     "key": "1b820477b80313cf3ab4532d804941a5df8efaa7ea752c413977fe6a9624c1e9"
+    },
+    "rep.softer": {
+     "file": "voice/warm/rep.softer.5307af4e.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "5ca2a666c15d0df2825c996d472dcc836d0edfb6a42f43b245674e5b41360ab9"
+    },
+    "rep.smaller": {
+     "file": "voice/warm/rep.smaller.e62e7783.mp3",
+     "bytes": 5997,
+     "ms": 960,
+     "key": "41629ab45ce6b1dbb6737d7757888e380ac7a87576a8693488755e476cd12efc"
+    },
+    "rep.breath": {
+     "file": "voice/warm/rep.breath.40544a68.mp3",
+     "bytes": 8013,
+     "ms": 1296,
+     "key": "2bcd6eebecc3b6f3f9e223680d24e86ce25930cc10c2d3225b3ef00adf237c97"
+    },
+    "side.other": {
+     "file": "voice/warm/side.other.6bb3fd77.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "85720cad28bda3d58a9b3b7c4524c68e7a6361307ef143db2a13f6f9ec137785"
+    },
+    "side.direction": {
+     "file": "voice/warm/side.direction.0caffd10.mp3",
+     "bytes": 7725,
+     "ms": 1248,
+     "key": "3151a0aa319e38d38f1a1eed7a3f5bd21a401251c42e4d67db006f266977d634"
+    },
+    "side.leg": {
+     "file": "voice/warm/side.leg.d099a16d.mp3",
+     "bytes": 4701,
+     "ms": 744,
+     "key": "806fd0d94aced7d375e4bd92da98c3f0a805629c9a691856d7ae081960f69c7f"
+    },
+    "side.hand": {
+     "file": "voice/warm/side.hand.fb593c29.mp3",
+     "bytes": 4989,
+     "ms": 792,
+     "key": "1f859904133f0ed8d77143fef94084f4f9188535a6eaa50a71d41888a508c708"
+    },
+    "side.even": {
+     "file": "voice/warm/side.even.3314b1fc.mp3",
+     "bytes": 10317,
+     "ms": 1680,
+     "key": "b52289cd75e8a043f86af2e84ed17197bc7b982308e31cd5bc022d0268fee8c5"
+    },
+    "to.standing": {
+     "file": "voice/warm/to.standing.0f3fb2ea.mp3",
+     "bytes": 9021,
+     "ms": 1464,
+     "key": "9cf174741b4b2f769420504e388b90503035b55dc5dc5c4b8d869e023f2828ec"
+    },
+    "to.seated": {
+     "file": "voice/warm/to.seated.76bf439a.mp3",
+     "bytes": 11469,
+     "ms": 1872,
+     "key": "e62def1716c143104f1fdc001ed613f114f17d91caf89bd1db2ac19c12a5c3ab"
+    },
+    "to.floor": {
+     "file": "voice/warm/to.floor.7b827a8d.mp3",
+     "bytes": 10461,
+     "ms": 1704,
+     "key": "586b654abc4eccd8e3a60b1668d48e36454fe858310b9f82793b4da969ce0360"
+    },
+    "to.kneeling": {
+     "file": "voice/warm/to.kneeling.c5ec50d5.mp3",
+     "bytes": 12333,
+     "ms": 2016,
+     "key": "2aa4f32b4b3ce40e873fefed23862d99fbb8564d836016c8d6090bfef50263e1"
+    },
+    "to.walk": {
+     "file": "voice/warm/to.walk.0d14adcb.mp3",
+     "bytes": 5709,
+     "ms": 912,
+     "key": "9ae67a2a3ded3e14e9c9834c9d4e9ce05ab7205316d476a29fa8a77edcf740ef"
+    },
+    "to.behind-chair": {
+     "file": "voice/warm/to.behind-chair.76905f96.mp3",
+     "bytes": 6861,
+     "ms": 1104,
+     "key": "95e4951ebbcb0270b96f27382011f5d88b482fd2da847b6aba26a6c77b6d8de5"
+    },
+    "to.close": {
+     "file": "voice/warm/to.close.34ec06c3.mp3",
+     "bytes": 8301,
+     "ms": 1344,
+     "key": "ef9980715adac486f41f47bce6289919447086c3b70c8661913fffa7161f3e7e"
+    },
+    "to.link": {
+     "file": "voice/warm/to.link.7de09cfa.mp3",
+     "bytes": 11181,
+     "ms": 1824,
+     "key": "9ce12b54fb749ce7f0a97edeef482657260afe029a664da172099c01a8db201e"
+    },
+    "to.link.2": {
+     "file": "voice/warm/to.link.2.3821dd66.mp3",
+     "bytes": 8733,
+     "ms": 1416,
+     "key": "6805be041800f7a3ed2814670b16f36bf98e25059dddee13dab0c9a8686fadea"
+    },
+    "to.link.3": {
+     "file": "voice/warm/to.link.3.29d62628.mp3",
+     "bytes": 11757,
+     "ms": 1920,
+     "key": "c627ca04e365fe005fc88402d2671cd238093c26220d029508110bb34d427f91"
+    },
+    "hold.keep": {
+     "file": "voice/warm/hold.keep.8eaef119.mp3",
+     "bytes": 8301,
+     "ms": 1344,
+     "key": "da1fc4c1a2ec9498c45ccbb535d2dfd2beba8bc0003cdd93feaed0bf6c83d970"
+    },
+    "hold.keep.2": {
+     "file": "voice/warm/hold.keep.2.a3379ee2.mp3",
+     "bytes": 8013,
+     "ms": 1296,
+     "key": "eda30925d46b92e09aaad1ab38f73127d53177fec8c03074749e181cc7d96e2a"
+    },
+    "hold.end": {
+     "file": "voice/warm/hold.end.0d79944a.mp3",
+     "bytes": 5277,
+     "ms": 840,
+     "key": "776933b62dc1b7f52c92198158fadf4b615a51f50d9919527e338f4ce5ddfcf8"
+    },
+    "setup.none": {
+     "file": "voice/warm/setup.none.de5282f4.mp3",
+     "bytes": 9165,
+     "ms": 1488,
+     "key": "7e16e2975495045fa1d70604cb7e2cda37cd985bd0e1be04fdf4fdf0c1797a21"
+    },
+    "setup.chair": {
+     "file": "voice/warm/setup.chair.fc92156c.mp3",
+     "bytes": 16653,
+     "ms": 2736,
+     "key": "ac6692a5746539ee2a7a9a09b54b5db7f4e05e404e415636da0c9fd56575c721"
+    },
+    "setup.heels": {
+     "file": "voice/warm/setup.heels.a94f1088.mp3",
+     "bytes": 17373,
+     "ms": 2856,
+     "key": "538eabafee38cfab66d8dc599bc050da47af2f2814cc44b1b31843af84dcdd90"
+    },
+    "setup.floor": {
+     "file": "voice/warm/setup.floor.2fb57816.mp3",
+     "bytes": 12189,
+     "ms": 1992,
+     "key": "2c646349d3043bc749e52ed4bb47bec1ffea85f71f59e50ad10e7c35070dfb86"
+    },
+    "setup.knees": {
+     "file": "voice/warm/setup.knees.eea078ba.mp3",
+     "bytes": 11325,
+     "ms": 1848,
+     "key": "76dd18ebe784fc08493f07b0410deea9b857d13460879ab2a0e1af98fb605a8d"
+    },
+    "setup.layer": {
+     "file": "voice/warm/setup.layer.7bbb67a0.mp3",
+     "bytes": 14061,
+     "ms": 2304,
+     "key": "c4ccd21c2c063080be238d2896f1d0b3d071953f6e62e848980bded645d1a6e8"
+    },
+    "setup.eyes-closed": {
+     "file": "voice/warm/setup.eyes-closed.7842376e.mp3",
+     "bytes": 16509,
+     "ms": 2712,
+     "key": "7f7ee45323fa17c590ac17e38225d79bb66656b0b34dfd5da997c0754da3dff6"
+    },
+    "coach.breathe": {
+     "file": "voice/warm/coach.breathe.6d2f7fa4.mp3",
+     "bytes": 3981,
+     "ms": 624,
+     "key": "7151df1c101d7eec8775c115b49030dba46e896ba386c38862b7cd789fd517df"
+    },
+    "coach.slow": {
+     "file": "voice/warm/coach.slow.7ed04771.mp3",
+     "bytes": 6141,
+     "ms": 984,
+     "key": "bb2626bc7b6d85421a6769c805c8cc3e3ac4b645808e6a340d75657984aef626"
+    },
+    "coach.time": {
+     "file": "voice/warm/coach.time.0fefcb80.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "e441c1f41659744032e3d76bd1b8eeecfe560960b530ba02daa5e77b6bc5cb08"
+    },
+    "coach.knees": {
+     "file": "voice/warm/coach.knees.00dc6660.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "660a20866b61048ecb93c45f6aad30a8cc1b46ebf099d6557036a51b3d8d1f96"
+    },
+    "coach.shoulders": {
+     "file": "voice/warm/coach.shoulders.09265960.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "892484860c8f8b8a95eafc836e75302faac481d2aff517dead3bc093a928f502"
+    },
+    "coach.eyes": {
+     "file": "voice/warm/coach.eyes.680a3211.mp3",
+     "bytes": 4269,
+     "ms": 672,
+     "key": "e36445a2c57b549735495619562f8a0ec69e22755356003f15efc1f99a3d3bc4"
+    },
+    "coach.small": {
+     "file": "voice/warm/coach.small.d17fd902.mp3",
+     "bytes": 5709,
+     "ms": 912,
+     "key": "d0fbe0a7121d13d4fc479f5f7329e03c39f3d1c1500960b67c1857368f81d2aa"
+    },
+    "coach.stop": {
+     "file": "voice/warm/coach.stop.54d0b052.mp3",
+     "bytes": 8445,
+     "ms": 1368,
+     "key": "63a7cfe79090fcb7c85967829c7e02387720ff08696c24ee537b745184efef18"
+    },
+    "coach.stop.2": {
+     "file": "voice/warm/coach.stop.2.af2bc3a4.mp3",
+     "bytes": 12045,
+     "ms": 1968,
+     "key": "eeba7e4297ae3b1ae78be8c8c4e652bcb80f66edaea32be2ed9a94498153600a"
+    },
+    "coach.stop.3": {
+     "file": "voice/warm/coach.stop.3.7989e073.mp3",
+     "bytes": 12909,
+     "ms": 2112,
+     "key": "a97dd14bfc39a203cadd928b9a59b646ce46a643ee34e802ddedb38d944de1a5"
+    },
+    "coach.breathe.2": {
+     "file": "voice/warm/coach.breathe.2.2a90ab9d.mp3",
+     "bytes": 8013,
+     "ms": 1296,
+     "key": "fb71ce0cb76603336e89b4925f1ab2ba36a365d713ffdf3a579680aa2368d8c4"
+    },
+    "coach.breathe.3": {
+     "file": "voice/warm/coach.breathe.3.b5e9a9ba.mp3",
+     "bytes": 7005,
+     "ms": 1128,
+     "key": "b902e7b35569eb59906d712be707b8e0ec2bce3553c4718fb8f8e62f7268494d"
+    },
+    "coach.slow.2": {
+     "file": "voice/warm/coach.slow.2.5ce39548.mp3",
+     "bytes": 7005,
+     "ms": 1128,
+     "key": "1a6b817b8a03cb3fb492553a3285cdb64b4440904d24140f61e6cd295ceb1d8a"
+    },
+    "coach.slow.3": {
+     "file": "voice/warm/coach.slow.3.4184aa95.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "2089d8858a1b34c5f473863f1d37abed062b5009cab9f778618d198dd876a7ef"
+    },
+    "coach.jaw": {
+     "file": "voice/warm/coach.jaw.0e4a0e7e.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "80f6be077040b6a9853849a8045f1597175cde20a20c11650144653060c46c45"
+    },
+    "coach.spine": {
+     "file": "voice/warm/coach.spine.966f19c9.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "9c6a4e5d9ec57f6c622fcefc07b04a3da96a4cb1cd0e2c33020d7c447b981503"
+    },
+    "coach.hands": {
+     "file": "voice/warm/coach.hands.822f357e.mp3",
+     "bytes": 9165,
+     "ms": 1488,
+     "key": "ce017e3599d1057c1732f60cdf40cd057ca3a75e88b1f7da58707722db9995ef"
+    },
+    "coach.fingers": {
+     "file": "voice/warm/coach.fingers.3c2597ef.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "4468da30c8509fae924e619bd39c8ee32232a59ab591fa5e812072296a09f04e"
+    },
+    "coach.weight": {
+     "file": "voice/warm/coach.weight.d2578677.mp3",
+     "bytes": 7005,
+     "ms": 1128,
+     "key": "68b681ceb058073e699c11c0ea2ae706e0269840506b66617fd70fa5fd4f2af2"
+    },
+    "coach.floor": {
+     "file": "voice/warm/coach.floor.7181ebd5.mp3",
+     "bytes": 7869,
+     "ms": 1272,
+     "key": "03adbdff24e189c46b268748a85a9c805379a2d658c29dc182cb4bf25e01d330"
+    },
+    "coach.listen": {
+     "file": "voice/warm/coach.listen.2087682d.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "6d2a7aeb41b79cbbaf989ea8c5bc998ef9ee23a223971bf1438faa8910cdd495"
+    },
+    "coach.pause": {
+     "file": "voice/warm/coach.pause.e19547e1.mp3",
+     "bytes": 7581,
+     "ms": 1224,
+     "key": "c37460914149ab97fd6de68dbfa1ca9b09b5cd315bd1f8bb587e547cbf4a1469"
+    },
+    "coach.finish": {
+     "file": "voice/warm/coach.finish.d3c6b7e5.mp3",
+     "bytes": 10173,
+     "ms": 1656,
+     "key": "7ab09e9229afe1f33b0a77bf8c74815181e8708ad4de31cdbda4452adf83b369"
+    },
+    "coach.lost": {
+     "file": "voice/warm/coach.lost.2a994371.mp3",
+     "bytes": 13053,
+     "ms": 2136,
+     "key": "d29ce23629a424a381433a24baca4dc3f730c3fbf48d79afa4c3390a2f4b9976"
+    },
+    "coach.wobble": {
+     "file": "voice/warm/coach.wobble.a7ea6700.mp3",
+     "bytes": 6861,
+     "ms": 1104,
+     "key": "f8c4f549d231c620e26a7ff76ee0a71867590ab2df40598ff679adab6d886687"
+    },
+    "coach.feel": {
+     "file": "voice/warm/coach.feel.bebda411.mp3",
+     "bytes": 12909,
+     "ms": 2112,
+     "key": "55cb22e0dc660c3df0e93d1ed669f2368eadba174b8cdfc2d83826a726c8c70f"
+    },
+    "coach.arrive": {
+     "file": "voice/warm/coach.arrive.29a773df.mp3",
+     "bytes": 7149,
+     "ms": 1152,
+     "key": "8077f172ff06a8b229a147fa9a4662583810433deba7520712a527bd5189c269"
+    },
+    "cheer.1": {
+     "file": "voice/warm/cheer.1.65a7cae9.mp3",
+     "bytes": 9453,
+     "ms": 1536,
+     "key": "e6fffd2ecb325f6b666e9aeb38d87c2d5b56b05bf2dfa75e27594995ff7deacd"
+    },
+    "cheer.3": {
+     "file": "voice/warm/cheer.3.860b001f.mp3",
+     "bytes": 8445,
+     "ms": 1368,
+     "key": "11c53c178608cc33731e5b8ad83a73aba815da58cc7d6b651baf70fbd075c313"
+    },
+    "cheer.4": {
+     "file": "voice/warm/cheer.4.0ea85e72.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "8935cf4b060eac43d21d3f77bd13d48d167237a95f467777dd95ceaaa1c764cb"
+    },
+    "cheer.5": {
+     "file": "voice/warm/cheer.5.96d41e69.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "1071a87445504f914c6ab7a6427b6ccc235ec95dc8fd6b24c8bd6f1c30834735"
+    },
+    "cheer.6": {
+     "file": "voice/warm/cheer.6.75162716.mp3",
+     "bytes": 9741,
+     "ms": 1584,
+     "key": "b9d5340f1539fea069f1006d60edb78e0b6b629325c11faeaefcb00234745d4f"
+    },
+    "cheer.7": {
+     "file": "voice/warm/cheer.7.2505787d.mp3",
+     "bytes": 8013,
+     "ms": 1296,
+     "key": "a5490cb22e276aba681a98a46bcd7d8822c3dd312525f5301c93b402d25a80e4"
+    },
+    "cheer.8": {
+     "file": "voice/warm/cheer.8.aac585e3.mp3",
+     "bytes": 5997,
+     "ms": 960,
+     "key": "c8fb6f8895a60b23c8f7d57bad990394a56224ff695e0c266b6e6b8873462cd5"
+    },
+    "cheer.9": {
+     "file": "voice/warm/cheer.9.dee26630.mp3",
+     "bytes": 7725,
+     "ms": 1248,
+     "key": "762fed87b2fba609e1f9133f4676f6101a5d78077797072cfb39075cedd0fe8d"
+    },
+    "cheer.10": {
+     "file": "voice/warm/cheer.10.a2282e05.mp3",
+     "bytes": 10749,
+     "ms": 1752,
+     "key": "9b060fe75c4716d671d81432b681fa72c6461a843c2d2cfede49f9441889e960"
+    },
+    "cheer.12": {
+     "file": "voice/warm/cheer.12.22881a47.mp3",
+     "bytes": 7581,
+     "ms": 1224,
+     "key": "4b17fc424fd13ac56de156e116ecf1b92489b93a6451a94fe97739bb6fa9e500"
+    },
+    "rest.offer": {
+     "file": "voice/warm/rest.offer.06d42e9a.mp3",
+     "bytes": 15357,
+     "ms": 2520,
+     "key": "c423d5701fbab12a04331bd5e5a2a3cf93f7f525cb589b8563ff7435bf3c13db"
+    },
+    "rest.shake": {
+     "file": "voice/warm/rest.shake.e9624812.mp3",
+     "bytes": 9741,
+     "ms": 1584,
+     "key": "7846a00bfc471929301f270d52c993aa5a905f384c6213c41c7e2a8d927f25ca"
+    },
+    "rest.water": {
+     "file": "voice/warm/rest.water.79a321d1.mp3",
+     "bytes": 10749,
+     "ms": 1752,
+     "key": "056aac380bb2faa35c713875f9e9fb7fd0354ce2aa3e92f330f6f9531c9a91d9"
+    },
+    "rest.shoes": {
+     "file": "voice/warm/rest.shoes.85f88187.mp3",
+     "bytes": 13341,
+     "ms": 2184,
+     "key": "e2b7346939cc88ef14aa6d1a332684844af69fa85669c50fb7e1381fab5ef046"
+    },
+    "rest.knees": {
+     "file": "voice/warm/rest.knees.1c7ac90d.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "b8aff20eed905d3b1299359b2c6ec5558eb9a1bf43c88559832eda92c2f301e2"
+    },
+    "rest.wrists": {
+     "file": "voice/warm/rest.wrists.445dec8f.mp3",
+     "bytes": 6861,
+     "ms": 1104,
+     "key": "0463fe2127965c3d3e5e27ac1c65c17b88775e03f3f4edff75fe5a5be019cd61"
+    },
+    "rest.back": {
+     "file": "voice/warm/rest.back.f0f39ac8.mp3",
+     "bytes": 8733,
+     "ms": 1416,
+     "key": "8af4fb452c06ff31e47630fe203305daa8de1e0619f6e944381967c9208e613d"
+    },
+    "breath.in": {
+     "file": "voice/warm/breath.in.770e1dae.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "a3c27334bdb16695cf4e8e5b0a27dc63a16ec2f8573517d2ec87af87d705ae7c"
+    },
+    "breath.out": {
+     "file": "voice/warm/breath.out.cf000c96.mp3",
+     "bytes": 7005,
+     "ms": 1128,
+     "key": "44d264fb4d8a53a96cd151c6c9affee3f8967343676dfa2a22407b165c912dd1"
+    },
+    "breath.ribs": {
+     "file": "voice/warm/breath.ribs.35ca6411.mp3",
+     "bytes": 12333,
+     "ms": 2016,
+     "key": "52c6eb062274febfed9f8cc0706e80cff410236883e004d69be1c8f2547784f7"
+    },
+    "breath.last": {
+     "file": "voice/warm/breath.last.6c41903c.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "5b9bad84f7423b025b79ed696fe605ed473262ab9d3fb838f5e8cf6df7c14ee3"
+    },
+    "breath.three": {
+     "file": "voice/warm/breath.three.c310e7b0.mp3",
+     "bytes": 6573,
+     "ms": 1056,
+     "key": "2e8433dc32db4bc1964ce9fb43e23114b03e2763cce88625b66aebcc214b8e15"
+    },
+    "warm.start": {
+     "file": "voice/warm/warm.start.2a120f75.mp3",
+     "bytes": 7869,
+     "ms": 1272,
+     "key": "d4393ab2a207f2db6f5d28362eb213994d6dd66ab687391e3464c049400b7f9f"
+    },
+    "warm.sway": {
+     "file": "voice/warm/warm.sway.d56de263.mp3",
+     "bytes": 10605,
+     "ms": 1728,
+     "key": "6d107bc639412c4ee9f78a9a18f6e0472be6ae7603df64579d433f9a55b1c6b3"
+    },
+    "warm.weight": {
+     "file": "voice/warm/warm.weight.235d7096.mp3",
+     "bytes": 12189,
+     "ms": 1992,
+     "key": "7a977272651f4504431931dffeeb12f315df4dcaa1cce3fd25bfc02ab5af5368"
+    },
+    "warm.shoulders": {
+     "file": "voice/warm/warm.shoulders.90964989.mp3",
+     "bytes": 10605,
+     "ms": 1728,
+     "key": "3e2550f2a3185692675ea88df63a30d588da449bfb6128a03364ddd5781f88df"
+    },
+    "warm.arms": {
+     "file": "voice/warm/warm.arms.ccfe60f0.mp3",
+     "bytes": 12189,
+     "ms": 1992,
+     "key": "907c36f131b2bffc659517d7a968a9c71e014148762e7ea7e1005a08e00e30ef"
+    },
+    "warm.hips": {
+     "file": "voice/warm/warm.hips.4050197d.mp3",
+     "bytes": 12045,
+     "ms": 1968,
+     "key": "cd8613619a85a783e186cd9f5cceb5151caeb1f3066f41fb617d8bd59d5950df"
+    },
+    "warm.chest": {
+     "file": "voice/warm/warm.chest.f775776a.mp3",
+     "bytes": 10605,
+     "ms": 1728,
+     "key": "713dd4367ab417a73cd14eb9c7ce9a72a62d77ae83a58647d00f113f69cc0bbb"
+    },
+    "warm.ankles": {
+     "file": "voice/warm/warm.ankles.407e7d1a.mp3",
+     "bytes": 12477,
+     "ms": 2040,
+     "key": "f0ec71bd750fcca56f4c7b926e70757bb17f4cdeb1babc4f441cc6edf0b80a3c"
+    },
+    "warm.wrists": {
+     "file": "voice/warm/warm.wrists.b3f14b8e.mp3",
+     "bytes": 10461,
+     "ms": 1704,
+     "key": "bb8eac83d747e89e288e0f650d6f2b94388af317415c07de2301124cbe7dc49b"
+    },
+    "warm.calves": {
+     "file": "voice/warm/warm.calves.86b625aa.mp3",
+     "bytes": 14349,
+     "ms": 2352,
+     "key": "746b5c605c26337baa0f241d32bbc9892d40065f70609d0f38cefc0a7cc128f6"
+    },
+    "warm.walk": {
+     "file": "voice/warm/warm.walk.438fab25.mp3",
+     "bytes": 13053,
+     "ms": 2136,
+     "key": "18fec99d0f4bfadbdec5fad84de17c325c4054228496a67a60e989e41d515c39"
+    },
+    "warm.done": {
+     "file": "voice/warm/warm.done.65617d39.mp3",
+     "bytes": 12045,
+     "ms": 1968,
+     "key": "cbccda875eea02812580b5c5caa4fdb2defc5fb9e2bc6f02e6dd00f9ea3b7251"
+    },
+    "cool.start": {
+     "file": "voice/warm/cool.start.55f7ef0d.mp3",
+     "bytes": 6573,
+     "ms": 1056,
+     "key": "eb611e2c9d3e6febc3e457e5eca4280b56fea6f9f82e70b26bd35042dc85a198"
+    },
+    "cool.shoes": {
+     "file": "voice/warm/cool.shoes.7bc25a1d.mp3",
+     "bytes": 9309,
+     "ms": 1512,
+     "key": "69a5d2f30af060f9774289782ef39584c91f234981dc7c197b1ccbfff86c77be"
+    },
+    "cool.sway": {
+     "file": "voice/warm/cool.sway.628802e9.mp3",
+     "bytes": 13053,
+     "ms": 2136,
+     "key": "afabe82799c44bc651d88a9b3171e6c165a1e6484e84a3888817c04462b7a9c2"
+    },
+    "cool.feet": {
+     "file": "voice/warm/cool.feet.093133db.mp3",
+     "bytes": 17229,
+     "ms": 2832,
+     "key": "4cdcad7f731d85580b47a5447abd20eaea757dc8282cbb3981d18cb20486eca2"
+    },
+    "cool.calves": {
+     "file": "voice/warm/cool.calves.9f9581f8.mp3",
+     "bytes": 16941,
+     "ms": 2784,
+     "key": "03fc65dc0b27cb8ab6ed59e8ee4cfab86068d6ec4a17f3f66a16e22380660f6a"
+    },
+    "cool.shoulders": {
+     "file": "voice/warm/cool.shoulders.dfa4b0b6.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "49557560abff40d401c977d2c54f4fb0a8423490f9254b634ac992041cd7feed"
+    },
+    "cool.neck": {
+     "file": "voice/warm/cool.neck.9c0aeb23.mp3",
+     "bytes": 17517,
+     "ms": 2880,
+     "key": "665fe79d4b516cd87146960ef59422bd085969a8d22cd96b85ccf3bfddd1d49d"
+    },
+    "cool.stretch": {
+     "file": "voice/warm/cool.stretch.54b80a96.mp3",
+     "bytes": 12333,
+     "ms": 2016,
+     "key": "c88aac85b3b48ca42f76ef32de7a5293bb4fed84f706b7402a81d30add900b29"
+    },
+    "cool.ease": {
+     "file": "voice/warm/cool.ease.95679bd8.mp3",
+     "bytes": 10317,
+     "ms": 1680,
+     "key": "7a9afd9e1287e5fb6cd34182be1872047d63f28390150dd5e0d33780c0484e9a"
+    },
+    "cool.still": {
+     "file": "voice/warm/cool.still.c6abcb21.mp3",
+     "bytes": 7869,
+     "ms": 1272,
+     "key": "a6e99f52cc19125ac9d55e6e82dcb262a1532cccad416f086a0b211fc0f9845a"
+    },
+    "cool.done": {
+     "file": "voice/warm/cool.done.f34d08b3.mp3",
+     "bytes": 11037,
+     "ms": 1800,
+     "key": "9f5f8991ad07292cb1e4c8bfa9a2c41b6ca8e93b848c4ae5860fc2ae19298094"
+    },
+    "timer.5": {
+     "file": "voice/warm/timer.5.98520907.mp3",
+     "bytes": 5421,
+     "ms": 864,
+     "key": "ef87a4c2867404811d5c9fdfd2612573589a20ee81510f9d028396fb7cd33ef8"
+    },
+    "timer.10": {
+     "file": "voice/warm/timer.10.321c01b9.mp3",
+     "bytes": 4989,
+     "ms": 792,
+     "key": "dc74be996f45b541d7373eaedf64ad6c28639ed05c01a1a077e508dd6ce86180"
+    },
+    "timer.15": {
+     "file": "voice/warm/timer.15.64ab9ba8.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "f3e76b0724e91ba1586b64316a7a1e25cc5a4430986cdeef247e80ff24d384a4"
+    },
+    "timer.20": {
+     "file": "voice/warm/timer.20.c6d450a3.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "a613c3beb638fe97f4208b0a2e46c5d3cda987d53b73841dc777352a40096651"
+    },
+    "timer.30": {
+     "file": "voice/warm/timer.30.d15b06f6.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "1d1e027db2f7690b2f929d3f8db5a5c455f7e64c71e0ce93080d786f618af55b"
+    },
+    "timer.start": {
+     "file": "voice/warm/timer.start.dcd64ef6.mp3",
+     "bytes": 4989,
+     "ms": 792,
+     "key": "2fce4f153d7f2658fbe95b9f2082723f0f73133e7c3b1894cfe882a95ccb9599"
+    },
+    "timer.start.2": {
+     "file": "voice/warm/timer.start.2.de5896af.mp3",
+     "bytes": 8445,
+     "ms": 1368,
+     "key": "5465ec88a877b28d13c3d2f4acc50a630e8a105b9383cf8f8be9521696fa81b1"
+    },
+    "timer.start.3": {
+     "file": "voice/warm/timer.start.3.f1bacb5f.mp3",
+     "bytes": 6717,
+     "ms": 1080,
+     "key": "1a0608f0ef1ef9ff56709ca0d25200fdfa79d18a4ad67b05b6fe66ebc0fe7cdc"
+    },
+    "timer.left.15": {
+     "file": "voice/warm/timer.left.15.9055348c.mp3",
+     "bytes": 7869,
+     "ms": 1272,
+     "key": "fd23a314a8eaa1c6e72d46ca11c8da99542078ca8920287609476e2ac3951ee8"
+    },
+    "timer.left.10": {
+     "file": "voice/warm/timer.left.10.ccb22160.mp3",
+     "bytes": 6717,
+     "ms": 1080,
+     "key": "62eb9f28125d1d524c2dd55a7d7ea0e5cc9d35b94ac5fedc6644298b4ef9045c"
+    },
+    "timer.left.5": {
+     "file": "voice/warm/timer.left.5.49fd8200.mp3",
+     "bytes": 6861,
+     "ms": 1104,
+     "key": "daf1f5abfd6acbc56f791c5ec5b60ac0db8789747c794f9600810456a6501ee5"
+    },
+    "timer.left.2": {
+     "file": "voice/warm/timer.left.2.0a0ed17e.mp3",
+     "bytes": 6429,
+     "ms": 1032,
+     "key": "9c42e701069f83bc9009d9ef65f50097c7b5b28f76eec371a21baad50b4293f2"
+    },
+    "timer.minute": {
+     "file": "voice/warm/timer.minute.776b25b0.mp3",
+     "bytes": 6429,
+     "ms": 1032,
+     "key": "22f70b3bdb0d59a9e00e330829f284bdf08d6972e0aa407e58b8330b16705f76"
+    },
+    "timer.ten": {
+     "file": "voice/warm/timer.ten.7c0a84ee.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "b78bf0a94f89416b26acf6bfa8f9bf4ebcb051e494fdddb7643709e1db26e53d"
+    },
+    "timer.minute.2": {
+     "file": "voice/warm/timer.minute.2.86e3751c.mp3",
+     "bytes": 9453,
+     "ms": 1536,
+     "key": "a7d399fa99bf86c4ccd84944da809ed8452e0984fb36824612a6bec79d53c351"
+    },
+    "timer.done": {
+     "file": "voice/warm/timer.done.1cc47bf4.mp3",
+     "bytes": 7005,
+     "ms": 1128,
+     "key": "f017cd8b51c68e79ebb94aca26e19df1ce1784e5d98a204b3d6ad19fada6acaf"
+    },
+    "timer.done.2": {
+     "file": "voice/warm/timer.done.2.1fdc2815.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "93c4b14985e15c8d51f1fad8af6acb042261da743b96c2b3bd9d512c4f34abe2"
+    },
+    "timer.done.3": {
+     "file": "voice/warm/timer.done.3.86a39a1e.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "2676567ce8a1336245ad6969e239699d9e47c7bb9d1259d46452a06ee65fc1f1"
+    },
+    "timer.done.4": {
+     "file": "voice/warm/timer.done.4.9dd06ee0.mp3",
+     "bytes": 11037,
+     "ms": 1800,
+     "key": "59e43b44ea16194331defa2761f4c39eb409b9c7ae56d2c71f7201310bc3fb2a"
+    },
+    "day.1": {
+     "file": "voice/warm/day.1.557a90fb.mp3",
+     "bytes": 4413,
+     "ms": 696,
+     "key": "2b48785b276f26d3d969985c3b56e243e12d18ea1e9ccdce9eba172d23c36208"
+    },
+    "day.2": {
+     "file": "voice/warm/day.2.8f9d3916.mp3",
+     "bytes": 4557,
+     "ms": 720,
+     "key": "514b357cbe3bd48e8a9da8fc375bfc621ec2c2fe9f2c73a69a41ce6e25d3d303"
+    },
+    "day.3": {
+     "file": "voice/warm/day.3.51e196a0.mp3",
+     "bytes": 4557,
+     "ms": 720,
+     "key": "644249da383ae884430e15d1e803422e6e5601ffb975b419085521d2fd9ca14d"
+    },
+    "day.4": {
+     "file": "voice/warm/day.4.965b47a4.mp3",
+     "bytes": 4557,
+     "ms": 720,
+     "key": "60ceaf1cd56e68b244af4edba83f15fda49e496fa694fb3becf41e67ab0e2486"
+    },
+    "day.5": {
+     "file": "voice/warm/day.5.51f234ed.mp3",
+     "bytes": 4989,
+     "ms": 792,
+     "key": "985a6164391b66759a2d111f397cbd6b8894bed5f51660b829dc80c2261fa24f"
+    },
+    "day.6": {
+     "file": "voice/warm/day.6.d7c99ad5.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "bec8d7611869e816002dd868f5cf35eae627c520795d47f3a1e1728c40422317"
+    },
+    "day.7": {
+     "file": "voice/warm/day.7.1cb2fca7.mp3",
+     "bytes": 5277,
+     "ms": 840,
+     "key": "99d1f79c49cebfb979b3b1157c11041cb23d4478ccb88d7a67551282f43d56f7"
+    },
+    "day.settle": {
+     "file": "voice/warm/day.settle.e49a0cf1.mp3",
+     "bytes": 12045,
+     "ms": 1968,
+     "key": "743ddedc503b607edfd9f2379ebfef61ba2c835f2cb101e08637b2f3b668bed4"
+    },
+    "day.settle.long": {
+     "file": "voice/warm/day.settle.long.235c299b.mp3",
+     "bytes": 13197,
+     "ms": 2160,
+     "key": "16d1376fbe13355dfe26a69a980fa511c6159b10312bea6e6a94040d988240af"
+    },
+    "day.repeat": {
+     "file": "voice/warm/day.repeat.3972b225.mp3",
+     "bytes": 13485,
+     "ms": 2208,
+     "key": "1a1b5ebb2d46e80f4ecb7ba5c6cecd7fe38382a2acae47b714d08944b90df6b7"
+    },
+    "day.done": {
+     "file": "voice/warm/day.done.468ffb36.mp3",
+     "bytes": 9021,
+     "ms": 1464,
+     "key": "5d9f73afa067ef5e7b176fe1e2689e1413ff891e5246c874f4ba1fcfb6e0b493"
+    },
+    "day.done.2": {
+     "file": "voice/warm/day.done.2.57f80ef0.mp3",
+     "bytes": 12909,
+     "ms": 2112,
+     "key": "141fbb4c502acfd699497f9d16a2f60dfc9441d7d6ed6cf8efe3a5d14d46eec2"
+    },
+    "day.done.3": {
+     "file": "voice/warm/day.done.3.5d468bfc.mp3",
+     "bytes": 16077,
+     "ms": 2640,
+     "key": "a8af04cd78a83c53c85a709463bb037cad4a9e1b75622e5844da884fe910910d"
+    },
+    "day.mark": {
+     "file": "voice/warm/day.mark.5b110160.mp3",
+     "bytes": 9885,
+     "ms": 1608,
+     "key": "62e38518984ed8fd2c057aec86338d8d47814d20ceaac6cd8e5115a4a4a66726"
+    },
+    "day.last": {
+     "file": "voice/warm/day.last.4c54544d.mp3",
+     "bytes": 10173,
+     "ms": 1656,
+     "key": "a560a1a024f6d868b214f3d1141381c1c823d0442555d1717e56beaf6a5c529f"
+    },
+    "mile.day-first": {
+     "file": "voice/warm/mile.day-first.20d811b8.mp3",
+     "bytes": 9453,
+     "ms": 1536,
+     "key": "3133372e43e95c67b3464552fb2c79272a7377af419185eaf66910ca557ace6f"
+    },
+    "mile.day": {
+     "file": "voice/warm/mile.day.f25f9b44.mp3",
+     "bytes": 13485,
+     "ms": 2208,
+     "key": "223c1354d1aa420c235bc58a05dc391c43418901fcbb6a8e40f5920cdbd86f91"
+    },
+    "mile.day-half": {
+     "file": "voice/warm/mile.day-half.ede4ce2f.mp3",
+     "bytes": 11181,
+     "ms": 1824,
+     "key": "04daf3835783c0db129beb7564e9264f9e84ffa85c2753b8f40828dba7651bfb"
+    },
+    "mile.day-six": {
+     "file": "voice/warm/mile.day-six.2e210ead.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "ebe1a0010e6f8cece9201ad904b40fbc3a71d492d1542563b44a8a823d48b3e7"
+    },
+    "mile.week": {
+     "file": "voice/warm/mile.week.4aab6cd3.mp3",
+     "bytes": 8445,
+     "ms": 1368,
+     "key": "011701f22053424e84c8b581dbdd841efdf984eec99d0691b5f1b0a5559d1dd3"
+    },
+    "mile.session-first": {
+     "file": "voice/warm/mile.session-first.11fb2db7.mp3",
+     "bytes": 10893,
+     "ms": 1776,
+     "key": "7cbf642571e36e817abbfbaf5c35e1e7608f11157928f5f609b23214d39a3a77"
+    },
+    "mile.streak-2": {
+     "file": "voice/warm/mile.streak-2.59f16ac7.mp3",
+     "bytes": 6573,
+     "ms": 1056,
+     "key": "1f07c6f770ac207fff00ca4677611ce7c5cf16d6e86c14772e4deeea897b3930"
+    },
+    "mile.streak-3": {
+     "file": "voice/warm/mile.streak-3.bab1e252.mp3",
+     "bytes": 6861,
+     "ms": 1104,
+     "key": "f3fb7b40256f626fda81d8b8bfdd9d9bca0bee8fe03c80ef5a44fb2b11339753"
+    },
+    "mile.streak-7": {
+     "file": "voice/warm/mile.streak-7.f1634644.mp3",
+     "bytes": 8013,
+     "ms": 1296,
+     "key": "13a9c8e9bfe479c155b2cbcb772fefa9add7e35917a12c5cc1e7c0046124a43c"
+    },
+    "mile.streak-14": {
+     "file": "voice/warm/mile.streak-14.84930659.mp3",
+     "bytes": 8589,
+     "ms": 1392,
+     "key": "033a428c963509585ec266f71eb458c1ecb4be94408e8b4b8cc1061857359af7"
+    },
+    "mile.streak-30": {
+     "file": "voice/warm/mile.streak-30.49313f7d.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "cbbdacbd105f753b4feb4dc8adb5f2fadcd85592df1f529a37ffb5a8e44a5147"
+    },
+    "mile.back": {
+     "file": "voice/warm/mile.back.5181e645.mp3",
+     "bytes": 6717,
+     "ms": 1080,
+     "key": "3b785b0ee23b5dbd30a324a2d862f768b114c76a2a2dbb15b6d465d9ec6be839"
+    },
+    "preview": {
+     "file": "voice/warm/preview.bb42684b.mp3",
+     "bytes": 11469,
+     "ms": 1872,
+     "key": "21b2d9f0a0280a524409b205135331c67aaa4e32e59c5e97426c0e3685f39820"
+    },
+    "preview.music": {
+     "file": "voice/warm/preview.music.6321d37c.mp3",
+     "bytes": 14061,
+     "ms": 2304,
+     "key": "4204ad9f3aad8b3d68463c0e2705e43bdd102c071b691985b2d7b679291e8009"
+    },
+    "preview.quiet": {
+     "file": "voice/warm/preview.quiet.a1ec2678.mp3",
+     "bytes": 14781,
+     "ms": 2424,
+     "key": "8b672fce741eae9d4e8f03f4d085da4d411a5b5af59ae4901d3342e451b486ef"
+    },
+    "preview.guided": {
+     "file": "voice/warm/preview.guided.8f027867.mp3",
+     "bytes": 22701,
+     "ms": 3744,
+     "key": "c0884863cf41329e3672e8c90794d0c5b83d1aabcf3611f7bedf9e40408a1bc2"
+    },
+    "preview.coach": {
+     "file": "voice/warm/preview.coach.2830ef07.mp3",
+     "bytes": 11613,
+     "ms": 1896,
+     "key": "52a8797db83a6050b9d8a04a5d937f0870683569b69844209d477ddc56f53264"
+    },
+    "seq.first-chair-routine": {
+     "file": "voice/warm/seq.first-chair-routine.ca1cef13.mp3",
+     "bytes": 17949,
+     "ms": 2952,
+     "key": "419cf7318c95ab6d3111955a7ab509f254690251196d5365f6fe640bce458e8f"
+    },
+    "seq.slow-room": {
+     "file": "voice/warm/seq.slow-room.77c6f014.mp3",
+     "bytes": 14061,
+     "ms": 2304,
+     "key": "d2b9dcc6396467757747e87a8e1da69b0fa9330d64c8a27d0ca92f1c6f9c6427"
+    },
+    "seq.heels-walk": {
+     "file": "voice/warm/seq.heels-walk.ea4fcdf5.mp3",
+     "bytes": 12045,
+     "ms": 1968,
+     "key": "6f8e2e8a529b010168b19deb24ede23214ab0b0d53caa8516536274b92ca2ef6"
+    },
+    "seq.down-and-up": {
+     "file": "voice/warm/seq.down-and-up.075df200.mp3",
+     "bytes": 16509,
+     "ms": 2712,
+     "key": "50738f48cf9df39898775346b6254b7318d1e73576e015c61d30702537af7543"
+    },
+    "seq.layer-routine": {
+     "file": "voice/warm/seq.layer-routine.ac4a5f66.mp3",
+     "bytes": 17661,
+     "ms": 2904,
+     "key": "775d5921cde84e62f2611d5b957b752097613d5a8a2e55fedaafbacb4ff41d77"
+    },
+    "prog.7-days-sensual-movement.name": {
+     "file": "voice/warm/prog.7-days-sensual-movement.name.9e6355db.mp3",
+     "bytes": 11181,
+     "ms": 1824,
+     "key": "10a96d591e1028b8c84c38833cb5c21072dadba908b73d0958e049762cf1f54e"
+    },
+    "prog.7-days-sensual-movement.day.1.focus": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.1.focus.ac2cfb65.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "3f23039d211115a27ce3ebaba62a8fe5df603dc95ff98a15ba673ceaaf577b63"
+    },
+    "prog.7-days-sensual-movement.day.1.exercise": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.1.exercise.1b634cc6.mp3",
+     "bytes": 20397,
+     "ms": 3360,
+     "key": "5d243c8b9486f911bbb57395566419d75fa896c02fa5207593cbc82698ab672c"
+    },
+    "prog.7-days-sensual-movement.day.1.cue": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.1.cue.82c79cc9.mp3",
+     "bytes": 19389,
+     "ms": 3192,
+     "key": "dede3277db6a61f719ed6289e9c7b5e625b1f3432d9c4a9d67b9fb87b3406439"
+    },
+    "prog.7-days-sensual-movement.day.2.focus": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.2.focus.4f0e5f5b.mp3",
+     "bytes": 8877,
+     "ms": 1440,
+     "key": "3804718e156fc8d00243f53756ee12c4e390ca405957891bd4125598cf6c1ab7"
+    },
+    "prog.7-days-sensual-movement.day.2.exercise": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.2.exercise.51a7bc9f.mp3",
+     "bytes": 20973,
+     "ms": 3456,
+     "key": "7e0c74c59f24ece91fe08b55581fce8de4c8c9325f8fbb8cf8197f672a8abdad"
+    },
+    "prog.7-days-sensual-movement.day.2.cue": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.2.cue.a6c6f054.mp3",
+     "bytes": 17229,
+     "ms": 2832,
+     "key": "dd1185a56ef24f6fae5566ab355208182ebd3b0500c3fbbee351944f06068781"
+    },
+    "prog.7-days-sensual-movement.day.3.focus": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.3.focus.9bcede6e.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "966cb9e38f3ddfdd3532ce1e91d2abf9c07e59e603b223091f9e57346f6c7939"
+    },
+    "prog.7-days-sensual-movement.day.3.exercise": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.3.exercise.39d4a259.mp3",
+     "bytes": 17229,
+     "ms": 2832,
+     "key": "0c5e0de671930fd82e0e3e57e1458b317b956ebb3690460d609617ff4bea6647"
+    },
+    "prog.7-days-sensual-movement.day.3.cue": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.3.cue.8e486aba.mp3",
+     "bytes": 14493,
+     "ms": 2376,
+     "key": "5786e6dc2858b3797f86767df3e0824fae751ea7746e6597ab3cdc4187c7a22a"
+    },
+    "prog.7-days-sensual-movement.day.4.focus": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.4.focus.5cdf8662.mp3",
+     "bytes": 6573,
+     "ms": 1056,
+     "key": "aa2e5fee4b6d448b990b174ba1770533019593501128d22104436c1aa79f0f77"
+    },
+    "prog.7-days-sensual-movement.day.4.exercise": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.4.exercise.73988722.mp3",
+     "bytes": 25293,
+     "ms": 4176,
+     "key": "b4bd4a9da97f13b99af024dfaa3d6c72f0904cfee930359c77fd1b1f5844606a"
+    },
+    "prog.7-days-sensual-movement.day.4.cue": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.4.cue.3bb1911e.mp3",
+     "bytes": 13629,
+     "ms": 2232,
+     "key": "68e8c0b3ea02b4c0f9a58d2d5df534f6b686ad76ea8e77c7aab609f203701c78"
+    },
+    "prog.7-days-sensual-movement.day.5.focus": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.5.focus.47fcbc7f.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "604096cf1a136c4b19d3dde357cfddbef478764e54ff79fc74eaebabd28d6cc7"
+    },
+    "prog.7-days-sensual-movement.day.5.exercise": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.5.exercise.f7ef53c1.mp3",
+     "bytes": 22989,
+     "ms": 3792,
+     "key": "dc13266605a3b3c7d0697f433bbd29f855ae464bdc1c877eb0ca19737d504d76"
+    },
+    "prog.7-days-sensual-movement.day.5.cue": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.5.cue.e33750d3.mp3",
+     "bytes": 18381,
+     "ms": 3024,
+     "key": "433d4843915a585784810efe71beff45bd1320d1dc45a6b8d29feae11b5cb080"
+    },
+    "prog.7-days-sensual-movement.day.6.focus": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.6.focus.01f81e7f.mp3",
+     "bytes": 5709,
+     "ms": 912,
+     "key": "1bb14d36f96bca94579260dc331b2223d06d7036ae9aaa044ee1fab18df37b50"
+    },
+    "prog.7-days-sensual-movement.day.6.exercise": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.6.exercise.75d89192.mp3",
+     "bytes": 20685,
+     "ms": 3408,
+     "key": "5e7a6ee43f93c46f3afebb11bcb5813a9e4ab671923f09d5dff862def068a031"
+    },
+    "prog.7-days-sensual-movement.day.6.cue": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.6.cue.80d8b15f.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "e7d12feefb4dd5b653788a4034a97c997edd4116947a69e1d599376b9c9a8861"
+    },
+    "prog.7-days-sensual-movement.day.7.focus": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.7.focus.aabbdf20.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "dc612a50c05338a98ef801f699fa8d75769fcba808287c58fdae20d2be18b04e"
+    },
+    "prog.7-days-sensual-movement.day.7.exercise": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.7.exercise.88194b40.mp3",
+     "bytes": 16221,
+     "ms": 2664,
+     "key": "7e3d1b0f8b87a41b397f17fed60a01b79e9307cffc5e26890e7c44951d5fcb0d"
+    },
+    "prog.7-days-sensual-movement.day.7.cue": {
+     "file": "voice/warm/prog.7-days-sensual-movement.day.7.cue.39485841.mp3",
+     "bytes": 23565,
+     "ms": 3888,
+     "key": "699e081619cc13d1a291b7ce8aebc394b5e92eb50416f934785896fd079f4709"
+    },
+    "prog.7-days-sensual-movement.done": {
+     "file": "voice/warm/prog.7-days-sensual-movement.done.801dabf6.mp3",
+     "bytes": 21549,
+     "ms": 3552,
+     "key": "5a3c62116c6cba519ba3ea9569c8472d742819423bce6825f2395fbf9fe55ca6"
+    },
+    "prog.dance-with-confidence.name": {
+     "file": "voice/warm/prog.dance-with-confidence.name.6db07d6f.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "6fed7847a359c0aea583d1048577a118fabcbd425a1c3ae5942303b65dba004c"
+    },
+    "prog.dance-with-confidence.day.1.focus": {
+     "file": "voice/warm/prog.dance-with-confidence.day.1.focus.f440cbb4.mp3",
+     "bytes": 4269,
+     "ms": 672,
+     "key": "c9d1c4b6fcfd9acd128469a392a895c9b46f2eda527289ca0fe798e423c56f66"
+    },
+    "prog.dance-with-confidence.day.1.exercise": {
+     "file": "voice/warm/prog.dance-with-confidence.day.1.exercise.11b2b074.mp3",
+     "bytes": 15501,
+     "ms": 2544,
+     "key": "f47261f4669eeb0ea1df6be95b58558afda943d9298e832737d1e17492289fff"
+    },
+    "prog.dance-with-confidence.day.1.cue": {
+     "file": "voice/warm/prog.dance-with-confidence.day.1.cue.e4694d5f.mp3",
+     "bytes": 10173,
+     "ms": 1656,
+     "key": "2603d30f142437d71fe436398555669317ebc1f4efb11315f76bfb8360c9cc85"
+    },
+    "prog.dance-with-confidence.day.2.focus": {
+     "file": "voice/warm/prog.dance-with-confidence.day.2.focus.f4c1bb82.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "9404ff62fc2c651f42be263879bd0befbd3a17acdb197b123748c9e937592c8c"
+    },
+    "prog.dance-with-confidence.day.2.exercise": {
+     "file": "voice/warm/prog.dance-with-confidence.day.2.exercise.031de25a.mp3",
+     "bytes": 16077,
+     "ms": 2640,
+     "key": "c98f1aaeab629c66b153546b43e82e9a12aba9768c2b68ea62a52090e51569af"
+    },
+    "prog.dance-with-confidence.day.2.cue": {
+     "file": "voice/warm/prog.dance-with-confidence.day.2.cue.46b62dbf.mp3",
+     "bytes": 11901,
+     "ms": 1944,
+     "key": "2325cebf9796718e80719341c25535c09beb523873d921568a6b6855672735fd"
+    },
+    "prog.dance-with-confidence.day.3.focus": {
+     "file": "voice/warm/prog.dance-with-confidence.day.3.focus.8b6ac13b.mp3",
+     "bytes": 5997,
+     "ms": 960,
+     "key": "d5e5157c00034c7092023264887d5b124b6589ced48464d3990760ebeae8270f"
+    },
+    "prog.dance-with-confidence.day.3.exercise": {
+     "file": "voice/warm/prog.dance-with-confidence.day.3.exercise.82f50eb9.mp3",
+     "bytes": 26589,
+     "ms": 4392,
+     "key": "569fd7f029503d4df594368769d969ef902ea41648e61b34978bfb8c69cd0a66"
+    },
+    "prog.dance-with-confidence.day.3.cue": {
+     "file": "voice/warm/prog.dance-with-confidence.day.3.cue.9b5be173.mp3",
+     "bytes": 11325,
+     "ms": 1848,
+     "key": "aa18fb1d2b0b9f23fa90f4636d7277dfacfe5a841e17d7edb30cb82548045371"
+    },
+    "prog.dance-with-confidence.day.4.focus": {
+     "file": "voice/warm/prog.dance-with-confidence.day.4.focus.589bd135.mp3",
+     "bytes": 4413,
+     "ms": 696,
+     "key": "f7c815e57cda543f905299e38e2d0a040dd0e31827244aafc2b6766bfc1a28e0"
+    },
+    "prog.dance-with-confidence.day.4.exercise": {
+     "file": "voice/warm/prog.dance-with-confidence.day.4.exercise.c81d5d76.mp3",
+     "bytes": 18525,
+     "ms": 3048,
+     "key": "59d11f6c516aa1704c13649f243c48d4299474220837d4bbb1b945644fadb02f"
+    },
+    "prog.dance-with-confidence.day.4.cue": {
+     "file": "voice/warm/prog.dance-with-confidence.day.4.cue.ee29a712.mp3",
+     "bytes": 11037,
+     "ms": 1800,
+     "key": "b5fc735939ba7e3d661a3c058a3a11af930556989046e4ac2eb7160e81e3fc92"
+    },
+    "prog.dance-with-confidence.day.5.focus": {
+     "file": "voice/warm/prog.dance-with-confidence.day.5.focus.5175629e.mp3",
+     "bytes": 5421,
+     "ms": 864,
+     "key": "38bcdfdf2d2c287978005b0b69c43414eef6dae4e1514836ffc0aeae0e5211c0"
+    },
+    "prog.dance-with-confidence.day.5.exercise": {
+     "file": "voice/warm/prog.dance-with-confidence.day.5.exercise.0a3b8f0c.mp3",
+     "bytes": 20253,
+     "ms": 3336,
+     "key": "c065c00509d2feda44e0c8a6050b59c9c722cda0309779a23b29daf274440973"
+    },
+    "prog.dance-with-confidence.day.5.cue": {
+     "file": "voice/warm/prog.dance-with-confidence.day.5.cue.4d9568de.mp3",
+     "bytes": 11901,
+     "ms": 1944,
+     "key": "af70bc32aab0a8e8b651fa267e4fab2bc8d6655278f4e221afe9d0e64068578f"
+    },
+    "prog.dance-with-confidence.day.6.focus": {
+     "file": "voice/warm/prog.dance-with-confidence.day.6.focus.1d3e86c7.mp3",
+     "bytes": 7869,
+     "ms": 1272,
+     "key": "227a2d3c0385e150842c085ae4172ec636df39d8c67bd5185b0d2f3042a1ac70"
+    },
+    "prog.dance-with-confidence.day.6.exercise": {
+     "file": "voice/warm/prog.dance-with-confidence.day.6.exercise.5f7e4bfc.mp3",
+     "bytes": 15213,
+     "ms": 2496,
+     "key": "c33282b4b54e6222e0f5d7abecf2e98e3395d7845116eab8d397ada0dbe9f262"
+    },
+    "prog.dance-with-confidence.day.6.cue": {
+     "file": "voice/warm/prog.dance-with-confidence.day.6.cue.9f29780a.mp3",
+     "bytes": 11901,
+     "ms": 1944,
+     "key": "b608b143c2a35d1d974cd761cce7d640ddb1b123e82b1c5e6aa79bf3ba67346a"
+    },
+    "prog.dance-with-confidence.day.7.focus": {
+     "file": "voice/warm/prog.dance-with-confidence.day.7.focus.c8343334.mp3",
+     "bytes": 4845,
+     "ms": 768,
+     "key": "3492a8531e824500268b6094fc188a2da34fb5e17198cad53e7938fe4943f67c"
+    },
+    "prog.dance-with-confidence.day.7.exercise": {
+     "file": "voice/warm/prog.dance-with-confidence.day.7.exercise.0db9281a.mp3",
+     "bytes": 23997,
+     "ms": 3960,
+     "key": "7d320edebcd64097ca1866ee8f2e3ea791fe08c208290302ae112e004cd62f63"
+    },
+    "prog.dance-with-confidence.day.7.cue": {
+     "file": "voice/warm/prog.dance-with-confidence.day.7.cue.cebc3833.mp3",
+     "bytes": 15357,
+     "ms": 2520,
+     "key": "80908a2465f245e79f149e68fb8d53442f9b01e417e1e7a8607660627e86f696"
+    },
+    "prog.dance-with-confidence.done": {
+     "file": "voice/warm/prog.dance-with-confidence.done.e9afdd6e.mp3",
+     "bytes": 19101,
+     "ms": 3144,
+     "key": "48d5e8537bc20cca11025194cfb33831a90f53498c0e9e5fc9dcaac973501cf9"
+    },
+    "prog.first-chair-dance.name": {
+     "file": "voice/warm/prog.first-chair-dance.name.60136981.mp3",
+     "bytes": 7725,
+     "ms": 1248,
+     "key": "dbeb111fcb517fc4dd1f59c5c7227255fd0e17ed823e7bec2aed8e2b2ab64276"
+    },
+    "prog.first-chair-dance.day.1.focus": {
+     "file": "voice/warm/prog.first-chair-dance.day.1.focus.2bda352d.mp3",
+     "bytes": 6573,
+     "ms": 1056,
+     "key": "219aba95078acb1a642313af23b7fc603b0e3ab0d5f2fa5745fb51ca1bee8f54"
+    },
+    "prog.first-chair-dance.day.1.exercise": {
+     "file": "voice/warm/prog.first-chair-dance.day.1.exercise.2b9be3d2.mp3",
+     "bytes": 22989,
+     "ms": 3792,
+     "key": "82e12be88feaf5815c3453002f3677f0c1366d16435b2c3e7897fc3b8aace2fe"
+    },
+    "prog.first-chair-dance.day.1.cue": {
+     "file": "voice/warm/prog.first-chair-dance.day.1.cue.6fed7bb7.mp3",
+     "bytes": 14349,
+     "ms": 2352,
+     "key": "4bf4eb659220bb2578bc762a07f2be71219aae5057dd078f12f5749f16ce877f"
+    },
+    "prog.first-chair-dance.day.2.focus": {
+     "file": "voice/warm/prog.first-chair-dance.day.2.focus.fb433afb.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "230a21e66e94fba6bc946a7dbf07a5c426f629b1e7fdf1e37c68e743f38d5846"
+    },
+    "prog.first-chair-dance.day.2.exercise": {
+     "file": "voice/warm/prog.first-chair-dance.day.2.exercise.ad443d05.mp3",
+     "bytes": 18669,
+     "ms": 3072,
+     "key": "bda0924bc8e07d2a1d9b166c37841cc58998b264193c504248186bd074e997e0"
+    },
+    "prog.first-chair-dance.day.2.cue": {
+     "file": "voice/warm/prog.first-chair-dance.day.2.cue.2ebcd360.mp3",
+     "bytes": 11037,
+     "ms": 1800,
+     "key": "b605ba0a71861754da653979535008d6b272833d5a38162ef843860e0f6eead8"
+    },
+    "prog.first-chair-dance.day.3.focus": {
+     "file": "voice/warm/prog.first-chair-dance.day.3.focus.7bd3fd01.mp3",
+     "bytes": 4269,
+     "ms": 672,
+     "key": "246ffe012983d3b9b163d9fc5b51548afa3226066908af32ac3a13ec257bf7a0"
+    },
+    "prog.first-chair-dance.day.3.exercise": {
+     "file": "voice/warm/prog.first-chair-dance.day.3.exercise.6a925ae6.mp3",
+     "bytes": 18957,
+     "ms": 3120,
+     "key": "d946d37fce6c751f477ae5683ebf37f100d6b68e79c8aad3c31dcb870545b02b"
+    },
+    "prog.first-chair-dance.day.3.cue": {
+     "file": "voice/warm/prog.first-chair-dance.day.3.cue.f7d5167d.mp3",
+     "bytes": 15213,
+     "ms": 2496,
+     "key": "f7929feebbf3f3506772f0c267651f8ced71ccec37d7387cacaf04be13949686"
+    },
+    "prog.first-chair-dance.day.4.focus": {
+     "file": "voice/warm/prog.first-chair-dance.day.4.focus.70681ab8.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "4bb9d6938669c5c9f44852b78152718e5edfdb11a83fbf324f4225ff5075801e"
+    },
+    "prog.first-chair-dance.day.4.exercise": {
+     "file": "voice/warm/prog.first-chair-dance.day.4.exercise.ab625daf.mp3",
+     "bytes": 17805,
+     "ms": 2928,
+     "key": "a6749dfcecd976572fc8422fbe15c9c1b0cbfc418667dced5ff87917fea5d0ff"
+    },
+    "prog.first-chair-dance.day.4.cue": {
+     "file": "voice/warm/prog.first-chair-dance.day.4.cue.5f05ec7d.mp3",
+     "bytes": 12045,
+     "ms": 1968,
+     "key": "74ca5a4b37be207200d516a961fc2676e0517fcd1cababb4c6f93c53570fada8"
+    },
+    "prog.first-chair-dance.day.5.focus": {
+     "file": "voice/warm/prog.first-chair-dance.day.5.focus.a8b7b820.mp3",
+     "bytes": 5709,
+     "ms": 912,
+     "key": "1bb14d36f96bca94579260dc331b2223d06d7036ae9aaa044ee1fab18df37b50"
+    },
+    "prog.first-chair-dance.day.5.exercise": {
+     "file": "voice/warm/prog.first-chair-dance.day.5.exercise.480d561e.mp3",
+     "bytes": 15501,
+     "ms": 2544,
+     "key": "80462c10f6054094b92881e4da763bc5d6af3d8a05370b537b797d5aa9a3d93d"
+    },
+    "prog.first-chair-dance.day.5.cue": {
+     "file": "voice/warm/prog.first-chair-dance.day.5.cue.6d4e3bee.mp3",
+     "bytes": 13773,
+     "ms": 2256,
+     "key": "20a2da7a01af43acee49b59ea6e1565724f834082d87300dcc50f593c820b287"
+    },
+    "prog.first-chair-dance.day.6.focus": {
+     "file": "voice/warm/prog.first-chair-dance.day.6.focus.592b449a.mp3",
+     "bytes": 4413,
+     "ms": 696,
+     "key": "1efe4693629530ba4fb59f1ccb15ec548d8b5940f0538b8086c9829d5b27e5cc"
+    },
+    "prog.first-chair-dance.day.6.exercise": {
+     "file": "voice/warm/prog.first-chair-dance.day.6.exercise.e36f032c.mp3",
+     "bytes": 16509,
+     "ms": 2712,
+     "key": "38c3028db9f0e039af4dd5593453959056d9a7c122645724a078dd732e9839b6"
+    },
+    "prog.first-chair-dance.day.6.cue": {
+     "file": "voice/warm/prog.first-chair-dance.day.6.cue.355256b6.mp3",
+     "bytes": 15933,
+     "ms": 2616,
+     "key": "bf406b02666d42d1d8495a27a4b23b4e7673d8d7c6b4a5bc48047b3f83bab441"
+    },
+    "prog.first-chair-dance.day.7.focus": {
+     "file": "voice/warm/prog.first-chair-dance.day.7.focus.d195e814.mp3",
+     "bytes": 7725,
+     "ms": 1248,
+     "key": "d8a6636ba396623e8cf820c41c023f423a3e80e900fc22e682179339c353ee6c"
+    },
+    "prog.first-chair-dance.day.7.exercise": {
+     "file": "voice/warm/prog.first-chair-dance.day.7.exercise.1eb59c7d.mp3",
+     "bytes": 23421,
+     "ms": 3864,
+     "key": "afb59fd2c4e46b475c118dab7d137fab63563d93f7a42bcddb0bc9fd6695cb3c"
+    },
+    "prog.first-chair-dance.day.7.cue": {
+     "file": "voice/warm/prog.first-chair-dance.day.7.cue.b42ff355.mp3",
+     "bytes": 12909,
+     "ms": 2112,
+     "key": "8168e88b23f8eb7df8540ef0be6b9cb5f004a4aee87981b5f66ca525a339876a"
+    },
+    "prog.first-chair-dance.done": {
+     "file": "voice/warm/prog.first-chair-dance.done.ba5a034e.mp3",
+     "bytes": 20109,
+     "ms": 3312,
+     "key": "528b1f04360e14bdb1201e54dfdf95bbdf07625bffb9fb5e5815256a599daba2"
+    },
+    "prog.heels-for-beginners.name": {
+     "file": "voice/warm/prog.heels-for-beginners.name.27499f42.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "ec7934cd33837a4763d16c2517453e24d991b4676377279f6babf7d4bb5cf3a0"
+    },
+    "prog.heels-for-beginners.day.1.focus": {
+     "file": "voice/warm/prog.heels-for-beginners.day.1.focus.e838e0b5.mp3",
+     "bytes": 7149,
+     "ms": 1152,
+     "key": "3328a3e9340e069598f38401325aed043b87400c04f09c45dde2c085952296b2"
+    },
+    "prog.heels-for-beginners.day.1.exercise": {
+     "file": "voice/warm/prog.heels-for-beginners.day.1.exercise.d554af4e.mp3",
+     "bytes": 24717,
+     "ms": 4080,
+     "key": "fb81f87b063cdef372a03ad69f9865387b2d83d0a725e42818e2a6f094c1d3fa"
+    },
+    "prog.heels-for-beginners.day.1.cue": {
+     "file": "voice/warm/prog.heels-for-beginners.day.1.cue.9e673efd.mp3",
+     "bytes": 15789,
+     "ms": 2592,
+     "key": "a23dd65b71975e50aeeeb11e5494ea28336e729f5a5c8a490af818c990fe5c03"
+    },
+    "prog.heels-for-beginners.day.2.focus": {
+     "file": "voice/warm/prog.heels-for-beginners.day.2.focus.42ca2256.mp3",
+     "bytes": 4269,
+     "ms": 672,
+     "key": "b0ad0ff0bee24b5660e6a4aa463405bf468d3d799dbce49c8920ba3dc54cf57b"
+    },
+    "prog.heels-for-beginners.day.2.exercise": {
+     "file": "voice/warm/prog.heels-for-beginners.day.2.exercise.eb26a59d.mp3",
+     "bytes": 17373,
+     "ms": 2856,
+     "key": "27549365192de8473ba5f2f6635ce04996781e9d2a90a5b1e6e646cb7f3b201d"
+    },
+    "prog.heels-for-beginners.day.2.cue": {
+     "file": "voice/warm/prog.heels-for-beginners.day.2.cue.f0dd54ad.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "feacf00d86c76652a1b896a893d31fb4c510b5f6c9b6a56d101e1589f4a091bd"
+    },
+    "prog.heels-for-beginners.day.3.focus": {
+     "file": "voice/warm/prog.heels-for-beginners.day.3.focus.28f4860c.mp3",
+     "bytes": 4125,
+     "ms": 648,
+     "key": "3aa545fb7577396350c7810b6dbda742d3eef9248858dcbd26e0428464afd6ce"
+    },
+    "prog.heels-for-beginners.day.3.exercise": {
+     "file": "voice/warm/prog.heels-for-beginners.day.3.exercise.847116bd.mp3",
+     "bytes": 14349,
+     "ms": 2352,
+     "key": "3ba16dfa72157ea9b70593536163877f52bdc2482d2b7c932f2656d8f7974098"
+    },
+    "prog.heels-for-beginners.day.3.cue": {
+     "file": "voice/warm/prog.heels-for-beginners.day.3.cue.41aacaca.mp3",
+     "bytes": 13773,
+     "ms": 2256,
+     "key": "8ff3975ace91023f76e0df3041090c4ab74ddee294834a1112d1bb084bfc0036"
+    },
+    "prog.heels-for-beginners.day.4.focus": {
+     "file": "voice/warm/prog.heels-for-beginners.day.4.focus.e214ee16.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "f445b8aff4e522652bf396ca9bd8a06ea72c1ac47d4fcacc1bcf0852df1cdfab"
+    },
+    "prog.heels-for-beginners.day.4.exercise": {
+     "file": "voice/warm/prog.heels-for-beginners.day.4.exercise.f381864a.mp3",
+     "bytes": 15501,
+     "ms": 2544,
+     "key": "62ca118d26f747e55d427191032d2520050b4f52789948397714e78f4e142830"
+    },
+    "prog.heels-for-beginners.day.4.cue": {
+     "file": "voice/warm/prog.heels-for-beginners.day.4.cue.d1d62ab8.mp3",
+     "bytes": 8445,
+     "ms": 1368,
+     "key": "ecdfc2f6ad1cb1cac06c8633f881c6dc674141a4c3d5fd6833bdcda3983361e2"
+    },
+    "prog.heels-for-beginners.day.5.focus": {
+     "file": "voice/warm/prog.heels-for-beginners.day.5.focus.a1c1d811.mp3",
+     "bytes": 4845,
+     "ms": 768,
+     "key": "ee0c9e8c34ed1453faa678d35cfd2e20305d703c0b2a19faff57285969fdd809"
+    },
+    "prog.heels-for-beginners.day.5.exercise": {
+     "file": "voice/warm/prog.heels-for-beginners.day.5.exercise.39f940bd.mp3",
+     "bytes": 14205,
+     "ms": 2328,
+     "key": "f6a2d63e302ce6dd9767d2d6b62e871d4c03502bad79ae0aad78cc58fe654e7b"
+    },
+    "prog.heels-for-beginners.day.5.cue": {
+     "file": "voice/warm/prog.heels-for-beginners.day.5.cue.6c42c895.mp3",
+     "bytes": 18381,
+     "ms": 3024,
+     "key": "3bf1e376ebe01e1d18cc80dbbd7f743a814753276e2194586957036a87a0abdc"
+    },
+    "prog.heels-for-beginners.day.6.focus": {
+     "file": "voice/warm/prog.heels-for-beginners.day.6.focus.047cf2dc.mp3",
+     "bytes": 4413,
+     "ms": 696,
+     "key": "1efe4693629530ba4fb59f1ccb15ec548d8b5940f0538b8086c9829d5b27e5cc"
+    },
+    "prog.heels-for-beginners.day.6.exercise": {
+     "file": "voice/warm/prog.heels-for-beginners.day.6.exercise.ea442922.mp3",
+     "bytes": 13917,
+     "ms": 2280,
+     "key": "fec5666b8075c72fbc16092bdd66187ec3e8677bc19cf2211afc08bc29a82155"
+    },
+    "prog.heels-for-beginners.day.6.cue": {
+     "file": "voice/warm/prog.heels-for-beginners.day.6.cue.06ac14b7.mp3",
+     "bytes": 10029,
+     "ms": 1632,
+     "key": "bd621f3f6c8a9134ab4d5e9a989fc9a763f1c4fd6ba1b167e1f06a38150eeefd"
+    },
+    "prog.heels-for-beginners.day.7.focus": {
+     "file": "voice/warm/prog.heels-for-beginners.day.7.focus.f05a4d52.mp3",
+     "bytes": 7005,
+     "ms": 1128,
+     "key": "504faba106aca7c4dbb048527576d9a1f7764228e8e1dfa85e449dc5bd4a96a6"
+    },
+    "prog.heels-for-beginners.day.7.exercise": {
+     "file": "voice/warm/prog.heels-for-beginners.day.7.exercise.d9ab998d.mp3",
+     "bytes": 20685,
+     "ms": 3408,
+     "key": "75510f230e12f83a3241a85f9380a7713309de44ad21c3ca1c25577516029db1"
+    },
+    "prog.heels-for-beginners.day.7.cue": {
+     "file": "voice/warm/prog.heels-for-beginners.day.7.cue.87399972.mp3",
+     "bytes": 10461,
+     "ms": 1704,
+     "key": "974c2b3e56afe8e60316b1508ee3b9711148273119f850b03714bf3397871279"
+    },
+    "prog.heels-for-beginners.done": {
+     "file": "voice/warm/prog.heels-for-beginners.done.1f68308b.mp3",
+     "bytes": 18093,
+     "ms": 2976,
+     "key": "2b60a15ca3b718829e1f7aaa6d4ea7bc33dfe4bd9109db1d04d3290837c571d2"
+    },
+    "card.card-back-to-audience.name": {
+     "file": "voice/warm/card.card-back-to-audience.name.7a81c88f.mp3",
+     "bytes": 7005,
+     "ms": 1128,
+     "key": "e2855916d41700ba945cf7294bcbf9ff215e705c3294956c71aa440ea735b51f"
+    },
+    "card.card-back-to-audience.safety": {
+     "file": "voice/warm/card.card-back-to-audience.safety.e70a3663.mp3",
+     "bytes": 12909,
+     "ms": 2112,
+     "key": "68c65f445081aeaf12aa488450b5814ff21c835fef71efd8c859dce71a1009f2"
+    },
+    "card.card-back-to-audience.flow": {
+     "file": "voice/warm/card.card-back-to-audience.flow.f65743c2.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "dae1660cf3cc85a696773877e156008fac6b219784b80ef6e2e21216f1e23ebf"
+    },
+    "card.card-body-roll.name": {
+     "file": "voice/warm/card.card-body-roll.name.c010e27d.mp3",
+     "bytes": 4701,
+     "ms": 744,
+     "key": "627ee1d2fe065860716f935d0c515f918bad915a5b84fa917bdba9d6f5c5efc3"
+    },
+    "card.card-body-roll.safety": {
+     "file": "voice/warm/card.card-body-roll.safety.6bd18af2.mp3",
+     "bytes": 15789,
+     "ms": 2592,
+     "key": "d6ac59e9190363754e9fa94dea309dc865b109be4f4067717fd994c4dbdc3cee"
+    },
+    "card.card-body-roll.flow": {
+     "file": "voice/warm/card.card-body-roll.flow.c6c7b78d.mp3",
+     "bytes": 12765,
+     "ms": 2088,
+     "key": "a6b2a7c71fe2ed65473698b120635576e4ca5da5d52d88d37b6f8a2d45d3ee53"
+    },
+    "card.card-chair-back-lean.name": {
+     "file": "voice/warm/card.card-chair-back-lean.name.b1acfd52.mp3",
+     "bytes": 5853,
+     "ms": 936,
+     "key": "04a4ba8a4f64903d429468731adf9ca2caa20d85211c61ff0ad0495a97fcf7fe"
+    },
+    "card.card-chair-back-lean.safety": {
+     "file": "voice/warm/card.card-chair-back-lean.safety.5385e990.mp3",
+     "bytes": 15069,
+     "ms": 2472,
+     "key": "e9ce21a53233c3fc35765395fc28d99d9c3f3139578fc7bfcbf8117cf46c5d5b"
+    },
+    "card.card-chair-back-lean.flow": {
+     "file": "voice/warm/card.card-chair-back-lean.flow.5c491226.mp3",
+     "bytes": 13197,
+     "ms": 2160,
+     "key": "ca5dc452c56ebc63808ba022b80d2b3ddabde9ef9c83fd9895b5e851e61b3bdb"
+    },
+    "card.card-chair-circle.name": {
+     "file": "voice/warm/card.card-chair-circle.name.b537bbcb.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "e775a4ad5dbc420716a532d648580b97042e601fb9677fe94a1c25dc0d441742"
+    },
+    "card.card-chair-circle.safety": {
+     "file": "voice/warm/card.card-chair-circle.safety.8b669333.mp3",
+     "bytes": 10461,
+     "ms": 1704,
+     "key": "138651c197a474e701d1328ffdbf9401436f221d144bb4207fcf6b7d7df8e949"
+    },
+    "card.card-chair-circle.flow": {
+     "file": "voice/warm/card.card-chair-circle.flow.d97bacbd.mp3",
+     "bytes": 15789,
+     "ms": 2592,
+     "key": "95498183e591369b5e88de503a7f44479f2724946fd0330e477dd4eb650c21e4"
+    },
+    "card.card-chair-sit-entry.name": {
+     "file": "voice/warm/card.card-chair-sit-entry.name.91317936.mp3",
+     "bytes": 6717,
+     "ms": 1080,
+     "key": "c909773cf4d68a3564f64d9bef275a2114d3e71f3c274978f1b778376f9e1b9a"
+    },
+    "card.card-chair-sit-entry.safety": {
+     "file": "voice/warm/card.card-chair-sit-entry.safety.d22e89f2.mp3",
+     "bytes": 14493,
+     "ms": 2376,
+     "key": "8b9311b42023f70dc8382f0d306a7775b47163456d51d9bcf9d7c1b46abb76c5"
+    },
+    "card.card-chair-sit-entry.flow": {
+     "file": "voice/warm/card.card-chair-sit-entry.flow.b55ae3e5.mp3",
+     "bytes": 13053,
+     "ms": 2136,
+     "key": "5627e465a36c2c65fee3fde3d16796a7cf5f7013e4070210e17bb554c4201f19"
+    },
+    "card.card-chair-straddle.name": {
+     "file": "voice/warm/card.card-chair-straddle.name.e3279aaf.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "fe9739f71c37f32855fe4e473e6db034fdcad4df5cc894375898866b803491d4"
+    },
+    "card.card-chair-straddle.safety": {
+     "file": "voice/warm/card.card-chair-straddle.safety.101a839f.mp3",
+     "bytes": 15069,
+     "ms": 2472,
+     "key": "3f47ca847b3f3e7bc840e47c62a914739a6e94b9d911c7d8dd1469a9ba57145b"
+    },
+    "card.card-chair-straddle.flow": {
+     "file": "voice/warm/card.card-chair-straddle.flow.5c734ce0.mp3",
+     "bytes": 10173,
+     "ms": 1656,
+     "key": "f87e8e3178bfb02f3debcc8fa906a79980328d78c256d30a25c754b67259f14d"
+    },
+    "card.card-chest-circle.name": {
+     "file": "voice/warm/card.card-chest-circle.name.9038bb93.mp3",
+     "bytes": 5565,
+     "ms": 888,
+     "key": "87a223e3cb13cf201bb116b1edd0369f594e62d746141187a4bc0f9bea2fe732"
+    },
+    "card.card-chest-circle.safety": {
+     "file": "voice/warm/card.card-chest-circle.safety.18ebf5ef.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "5a1b4ecaf22162f68ee2177f64d23ebc4c90a86f219d3b2f445d0525e53639f3"
+    },
+    "card.card-chest-circle.flow": {
+     "file": "voice/warm/card.card-chest-circle.flow.0dde906e.mp3",
+     "bytes": 13341,
+     "ms": 2184,
+     "key": "1015bc0e9e3ffc96c879ad2221cd78a437606f9843875728073c5d5a75033428"
+    },
+    "card.card-closing-pose.name": {
+     "file": "voice/warm/card.card-closing-pose.name.29303b52.mp3",
+     "bytes": 6429,
+     "ms": 1032,
+     "key": "47672835636a99ed8063efeba941ef6014d42eaa3b588dad87efe89fb5d6ee65"
+    },
+    "card.card-closing-pose.safety": {
+     "file": "voice/warm/card.card-closing-pose.safety.0576dc01.mp3",
+     "bytes": 11037,
+     "ms": 1800,
+     "key": "938ed2e128bd8651b570b30d59ffe23dde69de4c6c9c262c06c58f43bb73ea30"
+    },
+    "card.card-closing-pose.flow": {
+     "file": "voice/warm/card.card-closing-pose.flow.5d938152.mp3",
+     "bytes": 7149,
+     "ms": 1152,
+     "key": "a0eb07399e0bc8e74733530e0c4a3bae80ea9af24116a7b29dd9b954fceb2d87"
+    },
+    "card.card-figure-8.name": {
+     "file": "voice/warm/card.card-figure-8.name.e137cf02.mp3",
+     "bytes": 6429,
+     "ms": 1032,
+     "key": "5a53289663e5e3520b18a0fca943b40e39f1dc0afc33807fcab4179a5e32eb11"
+    },
+    "card.card-figure-8.safety": {
+     "file": "voice/warm/card.card-figure-8.safety.81812564.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "ff14d76bb1889073d4a59235c0ba541f879dde55005300cac32b1bd642989737"
+    },
+    "card.card-figure-8.flow": {
+     "file": "voice/warm/card.card-figure-8.flow.b7e12edc.mp3",
+     "bytes": 10893,
+     "ms": 1776,
+     "key": "57032c55855ffc8f4f87603ff8e99c282483690d241b71c839fb0c655409eae7"
+    },
+    "card.card-floor-cat-arch.name": {
+     "file": "voice/warm/card.card-floor-cat-arch.name.5ce4a1d5.mp3",
+     "bytes": 7293,
+     "ms": 1176,
+     "key": "b4776f73f47696f52891e74ce520f4cce8cc2ef3071898ccbc43e7036538279c"
+    },
+    "card.card-floor-cat-arch.safety": {
+     "file": "voice/warm/card.card-floor-cat-arch.safety.7a9189ad.mp3",
+     "bytes": 13773,
+     "ms": 2256,
+     "key": "a8e29cfc0a319a37ae381a54aa73c3fa75c1c6af2601db80a0f33c399b6a7ce7"
+    },
+    "card.card-floor-cat-arch.flow": {
+     "file": "voice/warm/card.card-floor-cat-arch.flow.072eaa36.mp3",
+     "bytes": 8445,
+     "ms": 1368,
+     "key": "7581a50a37e208d3ba320b753e54ea7c677f78f89a03b10630d33d0d39fc1c5a"
+    },
+    "card.card-floor-hip-lift.name": {
+     "file": "voice/warm/card.card-floor-hip-lift.name.1e6c2a33.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "f60e40f403bfe7dfeff86f87bd784bf5043965b8616f35b900e06dae13d074d6"
+    },
+    "card.card-floor-hip-lift.safety": {
+     "file": "voice/warm/card.card-floor-hip-lift.safety.2070a9d9.mp3",
+     "bytes": 13197,
+     "ms": 2160,
+     "key": "f325a5fc706685265efe56ceae604ed4fd2c8829228c668340b93cf2fefba2ca"
+    },
+    "card.card-floor-hip-lift.flow": {
+     "file": "voice/warm/card.card-floor-hip-lift.flow.958705e7.mp3",
+     "bytes": 10029,
+     "ms": 1632,
+     "key": "7efb7589b49ee71748c103049d81a16e189c8de6e709d964ae7d85043c435d12"
+    },
+    "card.card-floor-leg-line.name": {
+     "file": "voice/warm/card.card-floor-leg-line.name.90d76d09.mp3",
+     "bytes": 6141,
+     "ms": 984,
+     "key": "074a2d3958f375932b4e56ac3e75cab7093d1f1d5108ccc74b954a110a4df2c4"
+    },
+    "card.card-floor-leg-line.safety": {
+     "file": "voice/warm/card.card-floor-leg-line.safety.b2fea4fd.mp3",
+     "bytes": 9165,
+     "ms": 1488,
+     "key": "f604ca46022a1b47ceb54ce6fbff099bd3eec585d8652b29dde7619549c0bc8e"
+    },
+    "card.card-floor-leg-line.flow": {
+     "file": "voice/warm/card.card-floor-leg-line.flow.e9cfdbf6.mp3",
+     "bytes": 10317,
+     "ms": 1680,
+     "key": "de1c0a184b68e0fdfd953977334a89512704f67bd1806019a426851036f72de0"
+    },
+    "card.card-freeze-pose.name": {
+     "file": "voice/warm/card.card-freeze-pose.name.c772b8a4.mp3",
+     "bytes": 6717,
+     "ms": 1080,
+     "key": "f292c73f5902893c6438cea83a8bc1e281ac8022d94de33893672518c390e6cb"
+    },
+    "card.card-freeze-pose.safety": {
+     "file": "voice/warm/card.card-freeze-pose.safety.ac10e98b.mp3",
+     "bytes": 6573,
+     "ms": 1056,
+     "key": "cbfb21467ae8827170bd247d843bab7f058586ced30170adc946721fdc55a5a9"
+    },
+    "card.card-freeze-pose.flow": {
+     "file": "voice/warm/card.card-freeze-pose.flow.3aad3116.mp3",
+     "bytes": 11469,
+     "ms": 1872,
+     "key": "bdd4bc1f0166de6af7e95374cd264c2ce86087e540a27ea7faa7e0dbf9c4e78c"
+    },
+    "card.card-glance-hold.name": {
+     "file": "voice/warm/card.card-glance-hold.name.b8c62670.mp3",
+     "bytes": 7581,
+     "ms": 1224,
+     "key": "2cf82a3cc39d3ae8b4f440e96ad0002fdbd988aed0d65644ff58e0040c35f23a"
+    },
+    "card.card-glance-hold.safety": {
+     "file": "voice/warm/card.card-glance-hold.safety.183ff363.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "8f6e68d842c3e16bc7469f99d6c7e9e0798a2595ca4336f508b140dcd885bf87"
+    },
+    "card.card-glance-hold.flow": {
+     "file": "voice/warm/card.card-glance-hold.flow.8289e249.mp3",
+     "bytes": 10029,
+     "ms": 1632,
+     "key": "2bd7b9242c628e4cba7f24bf07dbff6311c2b754938cbc024bc7f260592dc390"
+    },
+    "card.card-hair-sweep.name": {
+     "file": "voice/warm/card.card-hair-sweep.name.8c403058.mp3",
+     "bytes": 7869,
+     "ms": 1272,
+     "key": "2927cf62ec243da5a1c9e6076f22d774eecce493d6259422715393b0b227c916"
+    },
+    "card.card-hair-sweep.safety": {
+     "file": "voice/warm/card.card-hair-sweep.safety.c4c509a9.mp3",
+     "bytes": 13197,
+     "ms": 2160,
+     "key": "e9643f9127c8bc3a4b59b30b3b8b1759dfd6de6b726991d4f3cf522d5293085c"
+    },
+    "card.card-hair-sweep.flow": {
+     "file": "voice/warm/card.card-hair-sweep.flow.d7d5913e.mp3",
+     "bytes": 10749,
+     "ms": 1752,
+     "key": "c02df5c5e5bcf12400d8da69a4fcb145c009acd9c30e65917bc551c0a10449c9"
+    },
+    "card.card-hands-trace.name": {
+     "file": "voice/warm/card.card-hands-trace.name.9c0793ee.mp3",
+     "bytes": 5709,
+     "ms": 912,
+     "key": "205d81510d4aae9d462bafe595bb9c29896af6b851d89dc966b7d859e9d34d57"
+    },
+    "card.card-hands-trace.safety": {
+     "file": "voice/warm/card.card-hands-trace.safety.615d9770.mp3",
+     "bytes": 11325,
+     "ms": 1848,
+     "key": "7642283326675eeb9f555376fc5a8c4d1693d5aa3e05712be9f2a1c67fb7a186"
+    },
+    "card.card-hands-trace.flow": {
+     "file": "voice/warm/card.card-hands-trace.flow.e739e079.mp3",
+     "bytes": 9885,
+     "ms": 1608,
+     "key": "cb569aca74b563369bcd01a257ecdf03c2b9ecc40842b1e5180de171ec578da1"
+    },
+    "card.card-hip-circle.name": {
+     "file": "voice/warm/card.card-hip-circle.name.d8aef7dc.mp3",
+     "bytes": 5277,
+     "ms": 840,
+     "key": "aba6a581168fce3500bdf5ca03f4ace896678ff7c4d1127a010f9908c0376d00"
+    },
+    "card.card-hip-circle.safety": {
+     "file": "voice/warm/card.card-hip-circle.safety.47d76923.mp3",
+     "bytes": 13629,
+     "ms": 2232,
+     "key": "62c15a6f85b47ee8d96af4009d86aa7b6747680c986d39b60fb574621c94589d"
+    },
+    "card.card-hip-circle.flow": {
+     "file": "voice/warm/card.card-hip-circle.flow.36253da7.mp3",
+     "bytes": 11469,
+     "ms": 1872,
+     "key": "beeee5a0915b182c475a74f95b15e2a05edfccfa87e22d562cd3a8eccea6c8da"
+    },
+    "card.card-kneel-to-stand.name": {
+     "file": "voice/warm/card.card-kneel-to-stand.name.3a5067eb.mp3",
+     "bytes": 6285,
+     "ms": 1008,
+     "key": "36e2a33d6da4f4601832dd5212888bb476975a50383d83626a0c252309b0388b"
+    },
+    "card.card-kneel-to-stand.safety": {
+     "file": "voice/warm/card.card-kneel-to-stand.safety.2823f05f.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "1b91e7867ab2f4c353ebe2881b3a4c7372fafe8dd6fa5424b069eb72cd61004c"
+    },
+    "card.card-kneel-to-stand.flow": {
+     "file": "voice/warm/card.card-kneel-to-stand.flow.cbc197d7.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "e471e29cb7c37791bb58ed8e508f97febf41348f1c4bb55ab747ba548dd9cb23"
+    },
+    "card.card-layer-remove.name": {
+     "file": "voice/warm/card.card-layer-remove.name.ee322287.mp3",
+     "bytes": 5997,
+     "ms": 960,
+     "key": "c386ca486dad430a1f2318c21279b4ccd9775ac8a52693257c5fc34f172defd1"
+    },
+    "card.card-layer-remove.safety": {
+     "file": "voice/warm/card.card-layer-remove.safety.5f8714aa.mp3",
+     "bytes": 15213,
+     "ms": 2496,
+     "key": "60bb2f3b2e1759d7aff22833370c8e594fd62b0b21d835638f32e3b441191402"
+    },
+    "card.card-layer-remove.flow": {
+     "file": "voice/warm/card.card-layer-remove.flow.92248ac7.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "7ab96a911ee31e700224fdf03b39535eaa606bff2aa677723491a16d157d1ca1"
+    },
+    "card.card-leg-extension.name": {
+     "file": "voice/warm/card.card-leg-extension.name.452e0e97.mp3",
+     "bytes": 9453,
+     "ms": 1536,
+     "key": "e31d0deccf4622c4fc1eb5806bd7200f4c8164df5a529a8d06f719d046997d0a"
+    },
+    "card.card-leg-extension.safety": {
+     "file": "voice/warm/card.card-leg-extension.safety.a640beed.mp3",
+     "bytes": 11613,
+     "ms": 1896,
+     "key": "89e2978d49fc778ac219b7f2f29332ea30dec93586b84262f725bfb1bc427af3"
+    },
+    "card.card-leg-extension.flow": {
+     "file": "voice/warm/card.card-leg-extension.flow.950120e0.mp3",
+     "bytes": 10605,
+     "ms": 1728,
+     "key": "a370ddc33f2c6993c3d3ceaf7a736c81501ae9dd3883e4e0626e83f008b350e7"
+    },
+    "card.card-opening-pose.name": {
+     "file": "voice/warm/card.card-opening-pose.name.cb1fe638.mp3",
+     "bytes": 6141,
+     "ms": 984,
+     "key": "3d58b9e1c4dd4731ddb11a14a6a0bc7f1a9679eeee371e46f2fefc3bd4874ba7"
+    },
+    "card.card-opening-pose.safety": {
+     "file": "voice/warm/card.card-opening-pose.safety.1f122da6.mp3",
+     "bytes": 9309,
+     "ms": 1512,
+     "key": "e015ac3dfa789bc5b8b3705a36f2007ef6363951aabfef44c64558f6b79716b0"
+    },
+    "card.card-opening-pose.flow": {
+     "file": "voice/warm/card.card-opening-pose.flow.39c26ba7.mp3",
+     "bytes": 8589,
+     "ms": 1392,
+     "key": "b31a70a7376f19f1fec55f22cef92b3d9c28a2a1ce26778479d117c71289319e"
+    },
+    "card.card-pivot-turn.name": {
+     "file": "voice/warm/card.card-pivot-turn.name.230d6733.mp3",
+     "bytes": 5277,
+     "ms": 840,
+     "key": "dc90c63b0a891dc65379d2461a79aba2aa699dbace15d5f3f77f8b40b40ddbea"
+    },
+    "card.card-pivot-turn.safety": {
+     "file": "voice/warm/card.card-pivot-turn.safety.6b00f0f9.mp3",
+     "bytes": 19821,
+     "ms": 3264,
+     "key": "0b241f38799c461ecb23fce6636aa49407520bcb1f02e9eddb310fee776df3ad"
+    },
+    "card.card-pivot-turn.flow": {
+     "file": "voice/warm/card.card-pivot-turn.flow.6d712aff.mp3",
+     "bytes": 10029,
+     "ms": 1632,
+     "key": "0a0bf654b6363a8c46f2346e0ca5e4081646a21d668d9f59f021baf46de32311"
+    },
+    "card.card-seated-hip-roll.name": {
+     "file": "voice/warm/card.card-seated-hip-roll.name.f8199ff8.mp3",
+     "bytes": 6429,
+     "ms": 1032,
+     "key": "181cd69c17f92ad52a9905cdea934fe68c904912e358e3b3337d786388e32b15"
+    },
+    "card.card-seated-hip-roll.safety": {
+     "file": "voice/warm/card.card-seated-hip-roll.safety.abda9d73.mp3",
+     "bytes": 10461,
+     "ms": 1704,
+     "key": "18210c982c49d5a48625d092c1c5c5fc23ab9db5656560d6687ae3f2d3fde117"
+    },
+    "card.card-seated-hip-roll.flow": {
+     "file": "voice/warm/card.card-seated-hip-roll.flow.c6091f50.mp3",
+     "bytes": 13773,
+     "ms": 2256,
+     "key": "dc5a1d73676990ad71ca9c5b9702541a625b3743f24b0ce18a5b5dbea265db64"
+    },
+    "card.card-shimmy.name": {
+     "file": "voice/warm/card.card-shimmy.name.e8adc4b6.mp3",
+     "bytes": 3693,
+     "ms": 576,
+     "key": "6e9d3024e075920c15e9c4fb7c783f82a8fe02f52064c06ba845da6d64b6259d"
+    },
+    "card.card-shimmy.safety": {
+     "file": "voice/warm/card.card-shimmy.safety.b1267ea3.mp3",
+     "bytes": 13485,
+     "ms": 2208,
+     "key": "8a59921a7ce6b43cd328c5aec0d70726ef61b7d55c376175058adfa9dad57269"
+    },
+    "card.card-shimmy.flow": {
+     "file": "voice/warm/card.card-shimmy.flow.a15b89d4.mp3",
+     "bytes": 5853,
+     "ms": 936,
+     "key": "a1badac4e95897e7434358948f91b20ea013dff7fc547163e05ee56f697ad78c"
+    },
+    "card.card-sit-to-stand.name": {
+     "file": "voice/warm/card.card-sit-to-stand.name.aa110371.mp3",
+     "bytes": 5853,
+     "ms": 936,
+     "key": "094555a177892cb653ad3ba1e078db8b1c2567d17eb89d1707ff15a2e009fd41"
+    },
+    "card.card-sit-to-stand.safety": {
+     "file": "voice/warm/card.card-sit-to-stand.safety.3055f254.mp3",
+     "bytes": 10893,
+     "ms": 1776,
+     "key": "09954f57310ad5b7d890c47af19416d8c7933f662d4fdcca089dd1aaf9e11d8c"
+    },
+    "card.card-sit-to-stand.flow": {
+     "file": "voice/warm/card.card-sit-to-stand.flow.52a7efe2.mp3",
+     "bytes": 10029,
+     "ms": 1632,
+     "key": "d7d9d709847d8a4fe0b6c24b72282793aca91c9ae6bb2f9f1e464d58efe9f2ea"
+    },
+    "card.card-slow-entrance.name": {
+     "file": "voice/warm/card.card-slow-entrance.name.fabe7430.mp3",
+     "bytes": 7581,
+     "ms": 1224,
+     "key": "d865a408193c5ad4e0e415373b43812235a06f5b96e7c4ed8575960511deac94"
+    },
+    "card.card-slow-entrance.safety": {
+     "file": "voice/warm/card.card-slow-entrance.safety.c55bc0db.mp3",
+     "bytes": 10461,
+     "ms": 1704,
+     "key": "8d349f26a94e396292ee8489efd3d1a8a19033c3d2456e9b5ac88b6a93ea768e"
+    },
+    "card.card-slow-entrance.flow": {
+     "file": "voice/warm/card.card-slow-entrance.flow.0dadba2b.mp3",
+     "bytes": 9309,
+     "ms": 1512,
+     "key": "770dea923d56aedc045ae38d156d706dfaec69534bb5b33bf94c5e98d96ecd92"
+    },
+    "card.card-slow-walk.name": {
+     "file": "voice/warm/card.card-slow-walk.name.9bf7d1ca.mp3",
+     "bytes": 5133,
+     "ms": 816,
+     "key": "0788a11651dbcd09077a5c1966293156c882100fece50e8a660ee223292f0d71"
+    },
+    "card.card-slow-walk.safety": {
+     "file": "voice/warm/card.card-slow-walk.safety.725f1dbf.mp3",
+     "bytes": 8589,
+     "ms": 1392,
+     "key": "f436a62b9eadaacbdbbd9182c0fabf6b70a1cf412f7dda068c91f85380f6ec46"
+    },
+    "card.card-slow-walk.flow": {
+     "file": "voice/warm/card.card-slow-walk.flow.2739f8c9.mp3",
+     "bytes": 6861,
+     "ms": 1104,
+     "key": "11b730eebdb0b3f2903078b51421883a16c614d6c98cc891d704667f0fc47ccf"
+    },
+    "card.card-stand-to-kneel.name": {
+     "file": "voice/warm/card.card-stand-to-kneel.name.c3dc7e35.mp3",
+     "bytes": 5709,
+     "ms": 912,
+     "key": "6629ed89c40f013f754fa1497f8e71beb0a5947206afc20c932df11e9f283447"
+    },
+    "card.card-stand-to-kneel.safety": {
+     "file": "voice/warm/card.card-stand-to-kneel.safety.da99b325.mp3",
+     "bytes": 14349,
+     "ms": 2352,
+     "key": "21a7f740bad75f5187cabb8b844be43cc2e5680c61695d48a845024f53a9e2b4"
+    },
+    "card.card-stand-to-kneel.flow": {
+     "file": "voice/warm/card.card-stand-to-kneel.flow.2828408e.mp3",
+     "bytes": 9597,
+     "ms": 1560,
+     "key": "dab595c10b1a25cfa1c57df537e382655cb4735052c47993c70e6d25e372a037"
+    },
+    "card.card-walk-off.name": {
+     "file": "voice/warm/card.card-walk-off.name.1fba38b0.mp3",
+     "bytes": 6717,
+     "ms": 1080,
+     "key": "96d0c3b2cf47d63dc08422c565ea8fb8de2a0524d1c5b430d6166287bb3bda78"
+    },
+    "card.card-walk-off.safety": {
+     "file": "voice/warm/card.card-walk-off.safety.688c2fba.mp3",
+     "bytes": 8157,
+     "ms": 1320,
+     "key": "1183b8fd875fa2bf90ac6480da9f86f219a9c5682c503236f09e966892a9dbdc"
+    },
+    "card.card-walk-off.flow": {
+     "file": "voice/warm/card.card-walk-off.flow.c7fed0d6.mp3",
+     "bytes": 10317,
+     "ms": 1680,
+     "key": "e14b4548943edc5520fafda911cc4f03c13f01fe154137bda6d245df28d2d592"
+    },
+    "card.card-wall-lean-open.name": {
+     "file": "voice/warm/card.card-wall-lean-open.name.25e82994.mp3",
+     "bytes": 6861,
+     "ms": 1104,
+     "key": "a9128c9970f1138d2cfa87cf7849772b325eaa39c2031a2fd11690bf3b417aca"
+    },
+    "card.card-wall-lean-open.safety": {
+     "file": "voice/warm/card.card-wall-lean-open.safety.a26d846e.mp3",
+     "bytes": 7437,
+     "ms": 1200,
+     "key": "c84fafeecd1a38e82bfe6e26f0332ab5308bf517c1565bcc777c0833bf07dbc5"
+    },
+    "card.card-wall-lean-open.flow": {
+     "file": "voice/warm/card.card-wall-lean-open.flow.1ea62e7f.mp3",
+     "bytes": 9885,
+     "ms": 1608,
+     "key": "9c78ecc5dc48b241e41f86f5dd5f48a35dab0d35fff6768ddf5b0c5f816729b1"
+    }
+   }
+  }
+ ],
+ "music": [
+  {
+   "id": "slow-count",
+   "title": "Slow Count",
+   "tempo": 60,
+   "beats": 208,
+   "file": "music/slow-count.11e54a45.mp3",
+   "bytes": 2496828,
+   "ms": 208039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 5003,
+   "key": "86d396051a73c0c1c9873dd98c03a95a9f306c391cc026e1532d2b3653a1d34c",
+   "edited": true,
+   "joins": 3
+  },
+  {
+   "id": "marble",
+   "title": "Marble",
+   "tempo": 84,
+   "beats": 288,
+   "file": "music/marble.1834f2f3.mp3",
+   "bytes": 2469243,
+   "ms": 205740,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 5265,
+   "key": "f977e5c133fa81fd925da2dbc7c7528b86aaa6d89dc10c8214259ea443060a9a",
+   "edited": true,
+   "joins": 0
+  },
+  {
+   "id": "gold-room",
+   "title": "Gold Room",
+   "tempo": 84,
+   "beats": 336,
+   "file": "music/gold-room.ac5e224b.mp3",
+   "bytes": 2880828,
+   "ms": 240039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 5003,
+   "key": "329e37ee2d8d3179bff9036f91b9be62823bfa147f1b52c403a3e96c3c3b986a",
+   "edited": true,
+   "joins": 5
+  }
+ ],
+ "phrases": {
+  "run.ready": "Get ready.",
+  "run.ready.2": "Find your starting place.",
+  "run.ready.3": "Here we go. Nice and easy.",
+  "run.ready.4": "Stand tall. Let's begin.",
+  "run.ready.5": "Settle in. Then we start.",
+  "run.first": "First move.",
+  "run.yours": "Your own routine. Enjoy it.",
+  "run.halfway": "Halfway.",
+  "run.halfway.2": "That's the first half.",
+  "run.halfway.3": "Halfway through. Nice and steady.",
+  "run.last-eight": "Last eight.",
+  "run.last-eight.2": "Eight to go.",
+  "run.last-eight.3": "Final eight.",
+  "run.next": "Next up.",
+  "run.next.2": "Coming up.",
+  "run.next.3": "After this.",
+  "run.last": "Last move.",
+  "run.finish": "Finish slowly.",
+  "run.finish.2": "Take your time with the ending.",
+  "run.resume": "Back to it.",
+  "run.resume.2": "Pick it up from where you stopped.",
+  "run.done": "And that's your routine.",
+  "run.done.2": "That's the whole routine. Well done.",
+  "run.done.3": "And rest. That was all of it.",
+  "run.done.4": "Done. Take a breath.",
+  "run.done.5": "That's the end. Well done.",
+  "run.again": "Dance it again whenever you like.",
+  "run.again.start": "Once more, from the top.",
+  "n.1": "One.",
+  "n.2": "Two.",
+  "n.3": "Three.",
+  "n.4": "Four.",
+  "n.5": "Five.",
+  "n.6": "Six.",
+  "n.7": "Seven.",
+  "n.8": "Eight.",
+  "rep.again": "Same again.",
+  "rep.again.2": "Once more.",
+  "rep.again.3": "And again.",
+  "rep.back": "You know this one.",
+  "rep.softer": "This time, a little softer.",
+  "rep.smaller": "Try it smaller.",
+  "rep.breath": "Same move, more breath.",
+  "side.other": "Other side.",
+  "side.direction": "Now the other direction.",
+  "side.leg": "Other leg.",
+  "side.hand": "Other hand.",
+  "side.even": "Give both sides the same time.",
+  "to.standing": "Back to standing, slowly.",
+  "to.seated": "To the chair. Sit with control.",
+  "to.floor": "Down to the floor. No rush.",
+  "to.kneeling": "Hands first, then down to your knees.",
+  "to.walk": "Let's travel.",
+  "to.behind-chair": "Behind the chair now.",
+  "to.close": "Let's bring it to a close.",
+  "to.link": "Let one move melt into the next.",
+  "to.link.2": "No gap. Keep it flowing.",
+  "to.link.3": "The in-between is part of the dance.",
+  "hold.keep": "Stay there. Keep breathing.",
+  "hold.keep.2": "Let the stillness last.",
+  "hold.end": "And let it go.",
+  "setup.none": "Clear a little space around you.",
+  "setup.chair": "Check your chair is steady. No wheels, no arms.",
+  "setup.heels": "Firm floor for heels. Barefoot is always fine.",
+  "setup.floor": "Lay down a mat, and pad your knees.",
+  "setup.knees": "Put something soft down for your knees.",
+  "setup.layer": "Wear one outer layer you can slip off easily.",
+  "setup.eyes-closed": "If your eyes are closed, stay in the middle of the room.",
+  "coach.breathe": "Breathe.",
+  "coach.slow": "Slow is fine.",
+  "coach.time": "Take your time.",
+  "coach.knees": "Soft knees.",
+  "coach.shoulders": "Shoulders down.",
+  "coach.eyes": "Eyes up.",
+  "coach.small": "Small is enough.",
+  "coach.stop": "Stop if anything hurts.",
+  "coach.stop.2": "If it hurts, stop. That's the rule.",
+  "coach.stop.3": "Keep it comfortable. Stop if it hurts.",
+  "coach.breathe.2": "Let the breath out be long.",
+  "coach.breathe.3": "Don't hold your breath.",
+  "coach.slow.2": "Slower than you think.",
+  "coach.slow.3": "Give it the whole count.",
+  "coach.jaw": "Soft jaw.",
+  "coach.spine": "Long spine.",
+  "coach.hands": "Let your hands finish the move.",
+  "coach.fingers": "Soft fingers.",
+  "coach.weight": "Feel your weight shift.",
+  "coach.floor": "Feel the floor under you.",
+  "coach.listen": "Listen to the music.",
+  "coach.pause": "A pause is a move too.",
+  "coach.finish": "Finish this one before the next.",
+  "coach.lost": "Lost the count? Come back in on one.",
+  "coach.wobble": "A wobble is fine.",
+  "coach.feel": "Notice how it feels, not how it looks.",
+  "coach.arrive": "Arrive, don't drop.",
+  "cheer.1": "Keep going, nice and easy.",
+  "cheer.3": "No one is keeping score.",
+  "cheer.4": "Stay with it.",
+  "cheer.5": "You can always do less.",
+  "cheer.6": "Imperfect is welcome here.",
+  "cheer.7": "You can make this your own.",
+  "cheer.8": "Let it be easy.",
+  "cheer.9": "Every repeat counts.",
+  "cheer.10": "Just this move. Nothing else.",
+  "cheer.12": "Dance it for yourself.",
+  "rest.offer": "Rest if you'd like to. You can pause any time.",
+  "rest.shake": "Shake out your arms and legs.",
+  "rest.water": "A sip of water, if you need one.",
+  "rest.shoes": "Shoes off for a moment, if your feet ask.",
+  "rest.knees": "Give your knees a rest.",
+  "rest.wrists": "Shake out your wrists.",
+  "rest.back": "When you're ready, carry on.",
+  "breath.in": "Breathe in, for four.",
+  "breath.out": "And out, for six.",
+  "breath.ribs": "Hands on your ribs. Feel them widen.",
+  "breath.last": "One more breath.",
+  "breath.three": "Three slow breaths.",
+  "warm.start": "Let's warm up first.",
+  "warm.sway": "Sway gently, side to side.",
+  "warm.weight": "Shift your weight from one foot to the other.",
+  "warm.shoulders": "Roll your shoulders back, slowly.",
+  "warm.arms": "Reach up, and let your arms float down.",
+  "warm.hips": "Small, easy circles with your hips.",
+  "warm.chest": "Now small circles with your chest.",
+  "warm.ankles": "Circle one ankle. Then the other.",
+  "warm.wrists": "Circle your wrists, both ways.",
+  "warm.calves": "Rise onto the balls of your feet, and lower.",
+  "warm.walk": "Walk around the room. Easy steps.",
+  "warm.done": "That's the warm-up. Ready when you are.",
+  "cool.start": "Let's slow it down.",
+  "cool.shoes": "Shoes off, if you're wearing them.",
+  "cool.sway": "A gentle sway, smaller and smaller.",
+  "cool.feet": "Sit down. Stretch your toes, and circle your ankles.",
+  "cool.calves": "Hands on the wall. Stretch one calf, then the other.",
+  "cool.shoulders": "Let your shoulders drop.",
+  "cool.neck": "Let your head tip gently to one side. Then the other.",
+  "cool.stretch": "Reach up long. Then let it all go.",
+  "cool.ease": "Ease off if a stretch feels sharp.",
+  "cool.still": "Stand still for a moment.",
+  "cool.done": "That's the cool-down. Take your time.",
+  "timer.5": "Five minutes.",
+  "timer.10": "Ten minutes.",
+  "timer.15": "Fifteen minutes.",
+  "timer.20": "Twenty minutes.",
+  "timer.30": "Thirty minutes.",
+  "timer.start": "Off you go.",
+  "timer.start.2": "Begin whenever you like.",
+  "timer.start.3": "The time is yours.",
+  "timer.left.15": "Fifteen minutes left.",
+  "timer.left.10": "Ten minutes left.",
+  "timer.left.5": "Five minutes left.",
+  "timer.left.2": "Two minutes left.",
+  "timer.minute": "One minute left.",
+  "timer.ten": "Ten seconds.",
+  "timer.minute.2": "Last minute. Enjoy it.",
+  "timer.done": "Time. Well done.",
+  "timer.done.2": "That's your time. Well done.",
+  "timer.done.3": "And that's it. Take a breath.",
+  "timer.done.4": "Time's up. Finish the move you're in.",
+  "day.1": "Day one.",
+  "day.2": "Day two.",
+  "day.3": "Day three.",
+  "day.4": "Day four.",
+  "day.5": "Day five.",
+  "day.6": "Day six.",
+  "day.7": "Day seven.",
+  "day.settle": "Settle first. Three slow breaths.",
+  "day.settle.long": "Settle first. Take a full two minutes.",
+  "day.repeat": "This day again. A good one to repeat.",
+  "day.done": "That's today's practice.",
+  "day.done.2": "That's the time for today. Well done.",
+  "day.done.3": "Today's timer is done. Finish in your own time.",
+  "day.mark": "Mark the day done when you're ready.",
+  "day.last": "That's day seven's practice.",
+  "mile.day-first": "Your first day is marked done.",
+  "mile.day": "Marked done. The rest is there when you are.",
+  "mile.day-half": "More than halfway through the programme.",
+  "mile.day-six": "One day to go.",
+  "mile.week": "All seven days, done.",
+  "mile.session-first": "That's your first session saved here.",
+  "mile.streak-2": "Two days in a row.",
+  "mile.streak-3": "Three days in a row.",
+  "mile.streak-7": "Seven days in a row.",
+  "mile.streak-14": "Fourteen days in a row.",
+  "mile.streak-30": "Thirty days in a row.",
+  "mile.back": "Good to have you back.",
+  "preview": "This is how I'll sound while you practise.",
+  "preview.music": "And this is how I sound over the music.",
+  "preview.quiet": "Quiet. I'll name the moves, and leave you to it.",
+  "preview.guided": "Guided. I'll count you in, name the moves, and give each safety cue once.",
+  "preview.coach": "Coach. I'll be with you all the way through.",
+  "seq.first-chair-routine": "First Chair Routine. Ten moves around one chair.",
+  "seq.slow-room": "Slow Room. Nine moves, no equipment.",
+  "seq.heels-walk": "Heels Walk. Eight moves, eyes up.",
+  "seq.down-and-up": "Down and Up. Eight moves, to the floor and back.",
+  "seq.layer-routine": "Layer Routine. Nine moves and one outer layer.",
+  "prog.7-days-sensual-movement.name": "Seven Days of Sensual Movement.",
+  "prog.7-days-sensual-movement.day.1.focus": "Becoming comfortable moving.",
+  "prog.7-days-sensual-movement.day.1.exercise": "One song. Eyes closed, hands on your ribs, and just sway.",
+  "prog.7-days-sensual-movement.day.1.cue": "If your mind drifts to how you look, come back to how it feels.",
+  "prog.7-days-sensual-movement.day.2.focus": "Rhythm and the slow count.",
+  "prog.7-days-sensual-movement.day.2.exercise": "Two songs. Clap or step the eight, then move on the one only.",
+  "prog.7-days-sensual-movement.day.2.cue": "Lost the count? Listen, and come back in on one.",
+  "prog.7-days-sensual-movement.day.3.focus": "Posture and weight.",
+  "prog.7-days-sensual-movement.day.3.exercise": "Eight slow walks across the room. Pause at each wall.",
+  "prog.7-days-sensual-movement.day.3.cue": "Feel each foot land before the next one leaves.",
+  "prog.7-days-sensual-movement.day.4.focus": "Hands and arms.",
+  "prog.7-days-sensual-movement.day.4.exercise": "Three pathways: hair, neck, hip. Each one slow, medium, then faster.",
+  "prog.7-days-sensual-movement.day.4.cue": "Keep the whole path, even when it's faster.",
+  "prog.7-days-sensual-movement.day.5.focus": "Body rolls and hips.",
+  "prog.7-days-sensual-movement.day.5.exercise": "Five rolls up, five rolls down. Then eight hip circles each way.",
+  "prog.7-days-sensual-movement.day.5.cue": "Small is correct. One part moves, the rest is quiet.",
+  "prog.7-days-sensual-movement.day.6.focus": "Transitions.",
+  "prog.7-days-sensual-movement.day.6.exercise": "Chain three moves. Four times through, then change the order.",
+  "prog.7-days-sensual-movement.day.6.cue": "Don't rush the joins.",
+  "prog.7-days-sensual-movement.day.7.focus": "Your routine.",
+  "prog.7-days-sensual-movement.day.7.exercise": "Enter, build, hold, exit. Dance it twice.",
+  "prog.7-days-sensual-movement.day.7.cue": "If it sticks somewhere, keep dancing. The second run is for feeling it.",
+  "prog.7-days-sensual-movement.done": "That's Seven Days of Sensual Movement. The routine is yours now.",
+  "prog.dance-with-confidence.name": "Dance With Confidence.",
+  "prog.dance-with-confidence.day.1.focus": "Grounding.",
+  "prog.dance-with-confidence.day.1.exercise": "Three minutes of breath and sway. Nothing more.",
+  "prog.dance-with-confidence.day.1.cue": "Let the sway find its own size.",
+  "prog.dance-with-confidence.day.2.focus": "Eyes closed.",
+  "prog.dance-with-confidence.day.2.exercise": "One song, eyes closed. Let your hands lead.",
+  "prog.dance-with-confidence.day.2.cue": "Want to peek? Come back to the dark.",
+  "prog.dance-with-confidence.day.3.focus": "Taking space.",
+  "prog.dance-with-confidence.day.3.exercise": "Cross the room six ways. Big, small, slow, with a pause, tall, and your own.",
+  "prog.dance-with-confidence.day.3.cue": "Big or small, do it on purpose.",
+  "prog.dance-with-confidence.day.4.focus": "Levels.",
+  "prog.dance-with-confidence.day.4.exercise": "Four level changes in one song. Any order you like.",
+  "prog.dance-with-confidence.day.4.cue": "If a level hurts, skip it today.",
+  "prog.dance-with-confidence.day.5.focus": "Expression.",
+  "prog.dance-with-confidence.day.5.exercise": "Five minutes with your hands and face. The mirror is optional.",
+  "prog.dance-with-confidence.day.5.cue": "Soft jaw. You don't have to perform.",
+  "prog.dance-with-confidence.day.6.focus": "Freestyle with prompts.",
+  "prog.dance-with-confidence.day.6.exercise": "Three prompts. One short freestyle for each.",
+  "prog.dance-with-confidence.day.6.cue": "No restarting. Just keep moving.",
+  "prog.dance-with-confidence.day.7.focus": "Your dance.",
+  "prog.dance-with-confidence.day.7.exercise": "Two songs you love, danced for no one. Then one sentence in your notes.",
+  "prog.dance-with-confidence.day.7.cue": "None of it is required. All of it is yours.",
+  "prog.dance-with-confidence.done": "That's Dance With Confidence. You can come back to any day.",
+  "prog.first-chair-dance.name": "Your First Chair Dance.",
+  "prog.first-chair-dance.day.1.focus": "The chair, safely.",
+  "prog.first-chair-dance.day.1.exercise": "Walk to the chair and sit, six ways. Slow, quicker, and turned.",
+  "prog.first-chair-dance.day.1.cue": "Lower with control. The sit is a move.",
+  "prog.first-chair-dance.day.2.focus": "Seated isolations.",
+  "prog.first-chair-dance.day.2.exercise": "Eight hip circles, eight chest circles, four seated rolls.",
+  "prog.first-chair-dance.day.2.cue": "Front of the seat, feet grounded.",
+  "prog.first-chair-dance.day.3.focus": "Legs.",
+  "prog.first-chair-dance.day.3.exercise": "Four extensions each leg, four crosses, four hooks.",
+  "prog.first-chair-dance.day.3.cue": "A sharp pain means stop, and make it smaller.",
+  "prog.first-chair-dance.day.4.focus": "Standing with the chair.",
+  "prog.first-chair-dance.day.4.exercise": "Circle the chair four times, slowly, with two poses.",
+  "prog.first-chair-dance.day.4.cue": "Your feet stay on the floor the whole time.",
+  "prog.first-chair-dance.day.5.focus": "Transitions.",
+  "prog.first-chair-dance.day.5.exercise": "Six chains. Sit, stand, straddle, sit.",
+  "prog.first-chair-dance.day.5.cue": "One full breath longer than you think you need.",
+  "prog.first-chair-dance.day.6.focus": "The combo.",
+  "prog.first-chair-dance.day.6.exercise": "Four runs at half time. Then four at tempo.",
+  "prog.first-chair-dance.day.6.cue": "If it falls apart, go back to half time once.",
+  "prog.first-chair-dance.day.7.focus": "Your first chair dance.",
+  "prog.first-chair-dance.day.7.exercise": "Enter, seated, standing, exit. Dance the full routine twice.",
+  "prog.first-chair-dance.day.7.cue": "End on purpose. Choose your last shape.",
+  "prog.first-chair-dance.done": "That's Your First Chair Dance. One chair, one whole routine.",
+  "prog.heels-for-beginners.name": "Heels for Beginners.",
+  "prog.heels-for-beginners.day.1.focus": "Standing in heels.",
+  "prog.heels-for-beginners.day.1.exercise": "Three rounds of weight shifts, two minutes each. Calf raises in between.",
+  "prog.heels-for-beginners.day.1.cue": "Pain means shoes off. Barefoot counts too.",
+  "prog.heels-for-beginners.day.2.focus": "Walking.",
+  "prog.heels-for-beginners.day.2.exercise": "Ten walks across the room. Two of them with a pause.",
+  "prog.heels-for-beginners.day.2.cue": "If you wobble, shorten the step.",
+  "prog.heels-for-beginners.day.3.focus": "Turns.",
+  "prog.heels-for-beginners.day.3.exercise": "Eight quarter turns. Then eight half turns.",
+  "prog.heels-for-beginners.day.3.cue": "Rise onto the ball of the foot, then turn.",
+  "prog.heels-for-beginners.day.4.focus": "Poses and accents.",
+  "prog.heels-for-beginners.day.4.exercise": "Six poses. Hold each one for a slow eight.",
+  "prog.heels-for-beginners.day.4.cue": "Hold it all the way to eight.",
+  "prog.heels-for-beginners.day.5.focus": "Down and up.",
+  "prog.heels-for-beginners.day.5.exercise": "Six slow kneels, and six slow rises.",
+  "prog.heels-for-beginners.day.5.cue": "Hands first on the way down. Back leg on the way up.",
+  "prog.heels-for-beginners.day.6.focus": "The combo.",
+  "prog.heels-for-beginners.day.6.exercise": "Six runs. Walk, turn, pose, kneel.",
+  "prog.heels-for-beginners.day.6.cue": "Count it out loud. It helps.",
+  "prog.heels-for-beginners.day.7.focus": "Your heels routine.",
+  "prog.heels-for-beginners.day.7.exercise": "Dance the routine twice. Then shoes off, and stretch your feet.",
+  "prog.heels-for-beginners.day.7.cue": "If it wobbles, dance past it.",
+  "prog.heels-for-beginners.done": "That's Heels for Beginners. Shoes off, and thank your feet.",
+  "card.card-back-to-audience.name": "Back to the audience.",
+  "card.card-back-to-audience.safety": "Turn your head slowly, not the neck alone.",
+  "card.card-back-to-audience.flow": "Let the room wait a moment.",
+  "card.card-body-roll.name": "Body roll.",
+  "card.card-body-roll.safety": "Lead from the chest. Don't crunch the lower back.",
+  "card.card-body-roll.flow": "One part after another, like a wave.",
+  "card.card-chair-back-lean.name": "Chair-back lean.",
+  "card.card-chair-back-lean.safety": "Hands on the back of the chair, not the seat edge.",
+  "card.card-chair-back-lean.flow": "One long line, from foot to shoulder.",
+  "card.card-chair-circle.name": "Circle the chair.",
+  "card.card-chair-circle.safety": "Check the floor around you is clear.",
+  "card.card-chair-circle.flow": "One slow lap. Trail your hand along the back.",
+  "card.card-chair-sit-entry.name": "Sit into the chair.",
+  "card.card-chair-sit-entry.safety": "A stable chair: no wheels, no arms.",
+  "card.card-chair-sit-entry.flow": "Lower slowly. The sit is a move.",
+  "card.card-chair-straddle.name": "Chair straddle.",
+  "card.card-chair-straddle.safety": "Check the chair's width, and lower with control.",
+  "card.card-chair-straddle.flow": "Feet on the floor, either side.",
+  "card.card-chest-circle.name": "Chest circle.",
+  "card.card-chest-circle.safety": "Keep your shoulders down.",
+  "card.card-chest-circle.flow": "Quiet hips. Only the chest moves.",
+  "card.card-closing-pose.name": "Closing pose.",
+  "card.card-closing-pose.safety": "Hold for four counts, and exhale.",
+  "card.card-closing-pose.flow": "Choose your last shape.",
+  "card.card-figure-8.name": "Figure-eight hips.",
+  "card.card-figure-8.safety": "Keep your feet grounded.",
+  "card.card-figure-8.flow": "Let the weight pour from side to side.",
+  "card.card-floor-cat-arch.name": "Cat and arch wave.",
+  "card.card-floor-cat-arch.safety": "Wrists under shoulders, and pad your knees.",
+  "card.card-floor-cat-arch.flow": "Let the breath lead the wave.",
+  "card.card-floor-hip-lift.name": "Floor hip lift.",
+  "card.card-floor-hip-lift.safety": "Keep your neck relaxed. No bridge.",
+  "card.card-floor-hip-lift.flow": "Up slowly, and down slower.",
+  "card.card-floor-leg-line.name": "Floor leg line.",
+  "card.card-floor-leg-line.safety": "Lower the leg with control.",
+  "card.card-floor-leg-line.flow": "Long, all the way to the toes.",
+  "card.card-freeze-pose.name": "Freeze and breathe.",
+  "card.card-freeze-pose.safety": "Unlock your knees.",
+  "card.card-freeze-pose.flow": "Be still. Only the breath moves.",
+  "card.card-glance-hold.name": "The glance, and hold.",
+  "card.card-glance-hold.safety": "Breathe through the hold.",
+  "card.card-glance-hold.flow": "Look, look away, and look back.",
+  "card.card-hair-sweep.name": "Hand through hair and neck.",
+  "card.card-hair-sweep.safety": "No fast hair flips. Mind your neck.",
+  "card.card-hair-sweep.flow": "Slow fingers, all the way through.",
+  "card.card-hands-trace.name": "Hands trace.",
+  "card.card-hands-trace.safety": "Go slowly, and stop at the hips.",
+  "card.card-hands-trace.flow": "Let your eyes follow your hands.",
+  "card.card-hip-circle.name": "Hip circle.",
+  "card.card-hip-circle.safety": "Knees soft. Start with a small range.",
+  "card.card-hip-circle.flow": "Smooth and round, no corners.",
+  "card.card-kneel-to-stand.name": "Kneel to stand.",
+  "card.card-kneel-to-stand.safety": "Push up from the back leg.",
+  "card.card-kneel-to-stand.flow": "Rise slowly. No jerk.",
+  "card.card-layer-remove.name": "Layer removal.",
+  "card.card-layer-remove.safety": "Outerwear only. Watch for jewellery catching.",
+  "card.card-layer-remove.flow": "No hurry. Choose your moment.",
+  "card.card-leg-extension.name": "Leg extension and cross.",
+  "card.card-leg-extension.safety": "Keep the knee tracking over your toes.",
+  "card.card-leg-extension.flow": "Extend, breathe, and return.",
+  "card.card-opening-pose.name": "Opening pose.",
+  "card.card-opening-pose.safety": "Soft knees, weight even.",
+  "card.card-opening-pose.flow": "Arrive, before you move.",
+  "card.card-pivot-turn.name": "Pivot turn.",
+  "card.card-pivot-turn.safety": "Spot as you turn. In heels, turn on the ball of the foot.",
+  "card.card-pivot-turn.flow": "Finish the turn before you move on.",
+  "card.card-seated-hip-roll.name": "Seated hip roll.",
+  "card.card-seated-hip-roll.safety": "Sit bones on the edge of the seat.",
+  "card.card-seated-hip-roll.flow": "Small circles. Let the chest stay quiet.",
+  "card.card-shimmy.name": "Shimmy.",
+  "card.card-shimmy.safety": "Move from relaxed shoulders, not the neck.",
+  "card.card-shimmy.flow": "Loose and light.",
+  "card.card-sit-to-stand.name": "Sit to stand.",
+  "card.card-sit-to-stand.safety": "Bring your weight forward over your feet.",
+  "card.card-sit-to-stand.flow": "Rise like it's part of the dance.",
+  "card.card-slow-entrance.name": "Slow entrance walk.",
+  "card.card-slow-entrance.safety": "Eyes up. Step heel to toe.",
+  "card.card-slow-entrance.flow": "Walk in as if you own the room.",
+  "card.card-slow-walk.name": "Slow walk.",
+  "card.card-slow-walk.safety": "Pause before each step.",
+  "card.card-slow-walk.flow": "Heel, ball, toe.",
+  "card.card-stand-to-kneel.name": "Stand to kneel.",
+  "card.card-stand-to-kneel.safety": "Hands down first, then one knee at a time.",
+  "card.card-stand-to-kneel.flow": "Travel down. Don't drop.",
+  "card.card-walk-off.name": "Walk-off exit.",
+  "card.card-walk-off.safety": "Look back once, slowly.",
+  "card.card-walk-off.flow": "Leave slowly, all the way out.",
+  "card.card-wall-lean-open.name": "Wall-lean opening.",
+  "card.card-wall-lean-open.safety": "Check the wall is clear.",
+  "card.card-wall-lean-open.flow": "Let the wall take some of your weight."
+ }
+}

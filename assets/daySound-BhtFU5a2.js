@@ -1,0 +1,1 @@
+import{k as e,n as t}from"./Listen-DlkdXEZG.js";import{a as n,c as r,o as i,s as a}from"./useSound-CxUyfpFn.js";function o(e){r();let i=t(e);return n(e,i),i.join(` `)}function s(t,n){return i()?o(e(t,n)):``}export{o as listen,s as marked,a as stopVoice};

@@ -1,2 +1,0 @@
-import{W as e,c as t,v as n}from"./index-BK3SlzuI.js";import{n as r,r as i,t as a}from"./contact-aHb3ww5P.js";var o=e();function s(e){return e.filter(([,e])=>e.trim()!==``).map(([e,t])=>`${e}: ${t.trim()}`).join(`
-`)}function c({message:e}){return(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(`p`,{children:(0,o.jsx)(`a`,{className:`btn`,href:a(e),children:t.contact.open})}),(0,o.jsx)(n,{address:i,message:r(e),note:t.contact.fallback.replace(`{address}`,i),copyLabel:t.contact.copyMessage,copiedLabel:t.contact.copied,failedLabel:t.contact.copyFailed})]})}export{s as n,c as t};

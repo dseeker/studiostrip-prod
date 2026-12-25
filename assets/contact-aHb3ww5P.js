@@ -1,2 +1,0 @@
-var e=`contact@studiostrip.com`;function t({subject:t,body:n}){let r=`mailto:${e}?subject=${encodeURIComponent(t)}`;return n?`${r}&body=${encodeURIComponent(n.replace(/\r?\n/g,`\r
-`))}`:r}function n({subject:t,body:n}){let r=`To: ${e}\nSubject: ${t}`;return n?`${r}\n\n${n}`:r}export{n,e as r,t};

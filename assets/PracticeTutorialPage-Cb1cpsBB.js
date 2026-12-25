@@ -1,1 +1,0 @@
-import{$ as e,Y as t}from"./index-C4mD5VUl.js";import{t as n}from"./PracticeSurface-DSHDPtn2.js";var r=t();function i(){let{slug:t}=e();return(0,r.jsx)(n,{tutorialSlug:t},t)}export{i as PracticeTutorialPage};

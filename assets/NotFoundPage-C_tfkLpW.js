@@ -1,1 +1,0 @@
-import{Y as e,u as t}from"./index-C4mD5VUl.js";import{t as n}from"./DeadEnd-BaicUvb1.js";var r=e();function i(){return(0,r.jsx)(n,{className:`page-404`,title:t.errors.notFoundTitle,hint:t.errors.notFoundBody})}export{i as NotFoundPage};

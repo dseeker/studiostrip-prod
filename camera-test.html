@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Temporary device trial page (documentation/product-studio.md, 7.2).
+         Unlinked and unindexed; remove after the trial. connect-src 'none':
+         the page cannot upload anything. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Camera test — StudioStrip</title>
+    <meta name="description" content="A temporary page that checks what this device's camera can record." />
+    <link rel="canonical" href="https://studiostrip.com/camera-test" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="stylesheet" href="/camera-test.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Camera test</h1>
+      <p>This temporary page checks what your phone or computer can record. Your video stays on this device. Nothing is uploaded, and nothing is kept after you close the page, unless you press Save or Share.</p>
+      <noscript><p>This page needs JavaScript.</p></noscript>
+
+      <section id="gate" hidden>
+        <p><strong>For adults only.</strong> Are you 18 or older?</p>
+        <button type="button" id="adult">Yes, I am 18 or older</button>
+      </section>
+
+      <div id="test" hidden>
+        <ol>
+          <li>Leave the box below empty and press <strong>Record</strong>. Allow the camera.</li>
+          <li>Move for about 10 seconds, then press <strong>Stop</strong>.</li>
+          <li>Play the video. Try <strong>Share</strong> and <strong>Save</strong>.</li>
+          <li>Tick the box, and do it once more while talking.</li>
+          <li>Press <strong>Copy report</strong> and send us the text.</li>
+        </ol>
+        <label><input type="checkbox" id="mic" /> Also record sound (microphone)</label>
+        <p id="status" role="status">Ready.</p>
+        <video id="live" playsinline muted hidden aria-label="Live camera"></video>
+        <div class="row">
+          <button type="button" id="record">Record</button>
+          <button type="button" id="stop" disabled>Stop</button>
+        </div>
+
+        <section id="take" hidden>
+          <h2>Your video</h2>
+          <video id="playback" playsinline controls aria-label="Your recorded video"></video>
+          <div class="row">
+            <button type="button" id="share">Share</button>
+            <button type="button" id="save">Save</button>
+          </div>
+        </section>
+
+        <h2>Report</h2>
+        <button type="button" id="copy">Copy report</button>
+        <textarea id="report" readonly rows="24" aria-label="Report"></textarea>
+      </div>
+    </main>
+    <script src="/camera-test.js" defer></script>
+  </body>
+</html>

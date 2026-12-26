@@ -2330,6 +2330,456 @@
    "key": "329e37ee2d8d3179bff9036f91b9be62823bfa147f1b52c403a3e96c3c3b986a",
    "edited": true,
    "joins": 5
+  },
+  {
+   "id": "first-seat",
+   "title": "First Seat",
+   "tempo": 60,
+   "beats": 160,
+   "file": "music/first-seat.bc0df928.mp3",
+   "bytes": 1920671,
+   "ms": 160026,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 20001,
+   "key": "bbbaaabfe299d6aa6e5dc0f607fb503adb32df342f8596c2af017cbd1f09b93a"
+  },
+  {
+   "id": "low-lamp",
+   "title": "Low Lamp",
+   "tempo": 60,
+   "beats": 136,
+   "file": "music/low-lamp.1e77b5d7.mp3",
+   "bytes": 1632907,
+   "ms": 136046,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 21558,
+   "key": "3f02135d36e747793a03ee0f4d9b62d813e77d859bdc6168fff17216eae9ab29"
+  },
+  {
+   "id": "click-and-sway",
+   "title": "Click and Sway",
+   "tempo": 60,
+   "beats": 120,
+   "file": "music/click-and-sway.d2820269.mp3",
+   "bytes": 1440750,
+   "ms": 120033,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 22019,
+   "key": "400436cea08fbcaa387e9b9741d925534a2481b561b0d29e91ebf6cca58491fd"
+  },
+  {
+   "id": "floor-silk",
+   "title": "Floor Silk",
+   "tempo": 60,
+   "beats": 136,
+   "file": "music/floor-silk.e890ef74.mp3",
+   "bytes": 1632907,
+   "ms": 136046,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 23713,
+   "key": "2aca24c2d55cce70861e1f74a770c4046f1921d45be95adb7c3cc567a3529568"
+  },
+  {
+   "id": "one-button",
+   "title": "One Button",
+   "tempo": 60,
+   "beats": 152,
+   "file": "music/one-button.2ab90bad.mp3",
+   "bytes": 1824750,
+   "ms": 152033,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 24037,
+   "key": "7b6bc749b5e724550670ee3fc8a90b724463882524eb2c3c76375400de282d59"
+  },
+  {
+   "id": "first-breath",
+   "title": "First Breath",
+   "tempo": 60,
+   "beats": 320,
+   "file": "music/first-breath.4da89568.mp3",
+   "bytes": 3840671,
+   "ms": 320026,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 25183,
+   "key": "dd2bca68d0639b22444713c1ec2ef7cecf81035dcc22d3d0252272e5add1c940"
+  },
+  {
+   "id": "slow-rise",
+   "title": "Slow Rise",
+   "tempo": 60,
+   "beats": 336,
+   "file": "music/slow-rise.ddaf1e7a.mp3",
+   "bytes": 4032828,
+   "ms": 336039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 26055,
+   "key": "edc7c06826f4f09fc06a457083271c0cce6152df4b55bc29aac3a7bbf62656f1"
+  },
+  {
+   "id": "afterglow-room",
+   "title": "Afterglow Room",
+   "tempo": 60,
+   "beats": 336,
+   "file": "music/afterglow-room.774e04e7.mp3",
+   "bytes": 4032828,
+   "ms": 336039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 27475,
+   "key": "e8b48b543ecbbd98270b7d1abf1a9f2bcb53ea82205f0b41689293af27b17678"
+  },
+  {
+   "id": "sway-and-stay",
+   "title": "Sway and Stay",
+   "tempo": 60,
+   "beats": 312,
+   "file": "music/sway-and-stay.0ab61ed0.mp3",
+   "bytes": 3744750,
+   "ms": 312033,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 28621,
+   "key": "3a705fac1f2da846bf69b36b5b1accb0416688403abeb239fa40a5e028e1338c"
+  },
+  {
+   "id": "on-the-one",
+   "title": "On the One",
+   "tempo": 60,
+   "beats": 312,
+   "file": "music/on-the-one.8141e2c2.mp3",
+   "bytes": 3744750,
+   "ms": 312033,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 29356,
+   "key": "6ddb37adf564319b36c5c12dd2f40ed2f61226b2e047a1470f287ef51281cd52"
+  },
+  {
+   "id": "closed-eyes",
+   "title": "Closed Eyes",
+   "tempo": 60,
+   "beats": 304,
+   "file": "music/closed-eyes.99bfb4de.mp3",
+   "bytes": 3648828,
+   "ms": 304039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 30502,
+   "key": "1ba6c81f573bf1985940a583632c2a9a4d68dc6a3a7dbf08e5716c32b2346ed0"
+  },
+  {
+   "id": "open-floor-strut",
+   "title": "Wide Room Strut",
+   "tempo": 72,
+   "beats": 368,
+   "file": "music/open-floor-strut.88cfcf44.mp3",
+   "bytes": 3680802,
+   "ms": 306704,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 31648,
+   "key": "8de92db15a63f4b62a142b404aa6262e76ba1dac977259ee59b7b95632931520"
+  },
+  {
+   "id": "high-and-low",
+   "title": "High and Low",
+   "tempo": 72,
+   "beats": 376,
+   "file": "music/high-and-low.217f7320.mp3",
+   "bytes": 3760737,
+   "ms": 313365,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 32109,
+   "key": "eb3b9a43dba3b488b17a36d4d7a6a0ce56330a270b885098e34ad36274a177b3"
+  },
+  {
+   "id": "wink",
+   "title": "Wink and Turn",
+   "tempo": 84,
+   "beats": 440,
+   "file": "music/wink.2ce15150.mp3",
+   "bytes": 3772335,
+   "ms": 314331,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 33255,
+   "key": "2b1358a7987e31ccb07a4556cd54b2f71aec6a6833631d3a1d74e0da46eb44f2"
+  },
+  {
+   "id": "chair-side",
+   "title": "Chair Side",
+   "tempo": 72,
+   "beats": 376,
+   "file": "music/chair-side.cdef5a2f.mp3",
+   "bytes": 3760737,
+   "ms": 313365,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 34401,
+   "key": "84f815982e64ad900d1f95b4c96b1e349e543d4276489ac3171cad91c06b1997"
+  },
+  {
+   "id": "tall-line",
+   "title": "Tall Line",
+   "tempo": 72,
+   "beats": 368,
+   "file": "music/tall-line.1f88ba0d.mp3",
+   "bytes": 3680802,
+   "ms": 306704,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 35273,
+   "key": "ceec772f8721f807cdd65d4afd8fa9ec13f3007c26596f31e6429cfa5ac4df9a"
+  },
+  {
+   "id": "house-default",
+   "title": "Evening In",
+   "tempo": 60,
+   "beats": 304,
+   "file": "music/house-default.0d66ae64.mp3",
+   "bytes": 3648828,
+   "ms": 304039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 36693,
+   "key": "901a699fb602e44fe3851aa1c49d5b4e7baded04cafb07872f525988182e6dd5"
+  },
+  {
+   "id": "slow-circle",
+   "title": "Slow Circles",
+   "tempo": 60,
+   "beats": 312,
+   "file": "music/slow-circle.55237734.mp3",
+   "bytes": 3744750,
+   "ms": 312033,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 38163,
+   "key": "6b72ffd8ddd2b6faf0620f5dcb46a105092017bd50d4663d0a7222ba6ac2e857"
+  },
+  {
+   "id": "thread-through",
+   "title": "Thread Through",
+   "tempo": 72,
+   "beats": 376,
+   "file": "music/thread-through.f312f317.mp3",
+   "bytes": 3760737,
+   "ms": 313365,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 39172,
+   "key": "1320de017afe86602e2b1c9d7580986ceaf04a3d1390dcf7e89b2944a7755ae4"
+  },
+  {
+   "id": "pick-a-card",
+   "title": "Three Prompts",
+   "tempo": 84,
+   "beats": 424,
+   "file": "music/pick-a-card.dd292c8b.mp3",
+   "bytes": 3635036,
+   "ms": 302890,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 40866,
+   "key": "09fcee19b8b07bb9a1bc078374f3e73a43ab1b2eee8e0eef1a90df471f862957"
+  },
+  {
+   "id": "your-song",
+   "title": "Two Dances Tonight",
+   "tempo": 84,
+   "beats": 424,
+   "file": "music/your-song.a1a03b73.mp3",
+   "bytes": 3635036,
+   "ms": 302890,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 41601,
+   "key": "1dc952fa15ebd90649b1b6a675dbb7496c840ab6d53f9ed5ac6ee933dbeb7644"
+  },
+  {
+   "id": "slow-descent",
+   "title": "Slow Descent",
+   "tempo": 60,
+   "beats": 304,
+   "file": "music/slow-descent.ed8c771c.mp3",
+   "bytes": 3648828,
+   "ms": 304039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 44902,
+   "key": "6eff6647842e2a21dbf25fdab2eabf4dd29db7cbedb4500828a28a3c33f194f8"
+  },
+  {
+   "id": "long-walk",
+   "title": "Long Way Across",
+   "tempo": 72,
+   "beats": 376,
+   "file": "music/long-walk.3bde105f.mp3",
+   "bytes": 3760737,
+   "ms": 313365,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 37565,
+   "key": "e5dde97decfa104ea3881f62dc6cab8ca4bddcf38e379e2b0edc93977a0e3a27"
+  },
+  {
+   "id": "long-lines",
+   "title": "Lamplight Blues",
+   "tempo": 72,
+   "beats": 368,
+   "file": "music/long-lines.ffefe6ab.mp3",
+   "bytes": 3680802,
+   "ms": 306704,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 42610,
+   "key": "f222664bb6330eae99844f961bfc2f181f25adbc27e64985f11b93d00e6a304c"
+  },
+  {
+   "id": "quarter-turn",
+   "title": "Quarter Turn",
+   "tempo": 84,
+   "beats": 440,
+   "file": "music/quarter-turn.f58f7b71.mp3",
+   "bytes": 3772335,
+   "ms": 314331,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 43893,
+   "key": "a513354fac33be1ae740a752337885152692f4c54c75a624f76ea2a9a749ba75"
+  },
+  {
+   "id": "six-times",
+   "title": "Six Times Through",
+   "tempo": 84,
+   "beats": 432,
+   "file": "music/six-times.31281c65.mp3",
+   "bytes": 3703685,
+   "ms": 308611,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 45363,
+   "key": "1be4ebc92ac8dc760086298648bc799cf880dfa1646a9d50e1a6e705cda6e40d"
+  },
+  {
+   "id": "whole-evening",
+   "title": "Evening's Close",
+   "tempo": 60,
+   "beats": 312,
+   "file": "music/whole-evening.a617484f.mp3",
+   "bytes": 3744750,
+   "ms": 312033,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 46235,
+   "key": "9c5ee0fceec1ee60fb1ebaa9154fdfc07d02c38f59b26dc9033011ca733f1b54"
+  },
+  {
+   "id": "main-number",
+   "title": "Chair Main Number",
+   "tempo": 72,
+   "beats": 368,
+   "file": "music/main-number.35938201.mp3",
+   "bytes": 3680802,
+   "ms": 306704,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 47929,
+   "key": "d4b5f5579c04e325bb43b4ec752728c0391d8c8448386fc09d1e83046f566f1b"
+  },
+  {
+   "id": "heel-finale",
+   "title": "Last Look Back",
+   "tempo": 84,
+   "beats": 424,
+   "file": "music/heel-finale.78adbe2f.mp3",
+   "bytes": 3635036,
+   "ms": 302890,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 48801,
+   "key": "de2fb360587ceb5c3ec9cde7b63507c42b39cc89be07f1ae2d187206cfeb4957"
+  },
+  {
+   "id": "ember-close",
+   "title": "Last Ember",
+   "tempo": 60,
+   "beats": 304,
+   "file": "music/ember-close.c372ef48.mp3",
+   "bytes": 3648828,
+   "ms": 304039,
+   "model": "colab-stable-audio-3",
+   "licence": "Stability-AI-Community",
+   "commercialOk": true,
+   "commercialBasis": "owner-statement",
+   "seed": 49262,
+   "key": "06fe013c8848a61132178581a9b85f5f02bbe5d19ecb995e35e0902f41737577"
   }
  ],
  "phrases": {
@@ -2711,5 +3161,271 @@
   "card.card-wall-lean-open.name": "Wall-lean opening.",
   "card.card-wall-lean-open.safety": "Check the wall is clear.",
   "card.card-wall-lean-open.flow": "Let the wall take some of your weight."
- }
+ },
+ "playlists": [
+  {
+   "id": "7-days-sensual-movement:1",
+   "tracks": [
+    "sway-and-stay",
+    "slow-circle"
+   ]
+  },
+  {
+   "id": "7-days-sensual-movement:2",
+   "tracks": [
+    "on-the-one",
+    "slow-circle"
+   ]
+  },
+  {
+   "id": "7-days-sensual-movement:4",
+   "tracks": [
+    "sway-and-stay",
+    "slow-circle"
+   ]
+  },
+  {
+   "id": "7-days-sensual-movement:5",
+   "tracks": [
+    "closed-eyes",
+    "slow-circle",
+    "whole-evening"
+   ]
+  },
+  {
+   "id": "7-days-sensual-movement:7",
+   "tracks": [
+    "sway-and-stay",
+    "house-default",
+    "slow-descent",
+    "whole-evening"
+   ]
+  },
+  {
+   "id": "dance-with-confidence:2",
+   "tracks": [
+    "on-the-one",
+    "slow-circle"
+   ]
+  },
+  {
+   "id": "first-chair-dance:2",
+   "tracks": [
+    "sway-and-stay",
+    "slow-descent",
+    "whole-evening"
+   ]
+  },
+  {
+   "id": "heels-for-beginners:5",
+   "tracks": [
+    "sway-and-stay",
+    "slow-circle",
+    "ember-close"
+   ]
+  },
+  {
+   "id": "timer-default",
+   "tracks": [
+    "on-the-one",
+    "slow-circle"
+   ]
+  },
+  {
+   "id": "timer-preset-10",
+   "tracks": [
+    "on-the-one",
+    "slow-circle"
+   ]
+  },
+  {
+   "id": "7-days-sensual-movement:3",
+   "tracks": [
+    "chair-side",
+    "high-and-low",
+    "long-lines"
+   ]
+  },
+  {
+   "id": "7-days-sensual-movement:6",
+   "tracks": [
+    "tall-line",
+    "high-and-low",
+    "long-lines"
+   ]
+  },
+  {
+   "id": "dance-with-confidence:3",
+   "tracks": [
+    "chair-side",
+    "high-and-low"
+   ]
+  },
+  {
+   "id": "dance-with-confidence:4",
+   "tracks": [
+    "long-walk",
+    "high-and-low"
+   ]
+  },
+  {
+   "id": "first-chair-dance:1",
+   "tracks": [
+    "long-walk",
+    "high-and-low"
+   ]
+  },
+  {
+   "id": "first-chair-dance:3",
+   "tracks": [
+    "tall-line",
+    "main-number",
+    "thread-through"
+   ]
+  },
+  {
+   "id": "first-chair-dance:4",
+   "tracks": [
+    "chair-side",
+    "main-number",
+    "long-lines"
+   ]
+  },
+  {
+   "id": "first-chair-dance:5",
+   "tracks": [
+    "tall-line",
+    "high-and-low",
+    "thread-through"
+   ]
+  },
+  {
+   "id": "first-chair-dance:6",
+   "tracks": [
+    "chair-side",
+    "open-floor-strut",
+    "main-number",
+    "long-lines"
+   ]
+  },
+  {
+   "id": "first-chair-dance:7",
+   "tracks": [
+    "tall-line",
+    "long-walk",
+    "main-number",
+    "thread-through"
+   ]
+  },
+  {
+   "id": "heels-for-beginners:1",
+   "tracks": [
+    "long-walk",
+    "high-and-low"
+   ]
+  },
+  {
+   "id": "heels-for-beginners:2",
+   "tracks": [
+    "chair-side",
+    "main-number",
+    "thread-through"
+   ]
+  },
+  {
+   "id": "heels-for-beginners:4",
+   "tracks": [
+    "long-walk",
+    "high-and-low"
+   ]
+  },
+  {
+   "id": "dance-with-confidence:5",
+   "tracks": [
+    "quarter-turn",
+    "six-times"
+   ]
+  },
+  {
+   "id": "dance-with-confidence:6",
+   "tracks": [
+    "wink",
+    "six-times",
+    "your-song"
+   ]
+  },
+  {
+   "id": "dance-with-confidence:7",
+   "tracks": [
+    "quarter-turn",
+    "six-times",
+    "your-song"
+   ]
+  },
+  {
+   "id": "heels-for-beginners:3",
+   "tracks": [
+    "wink",
+    "six-times",
+    "your-song"
+   ]
+  },
+  {
+   "id": "heels-for-beginners:6",
+   "tracks": [
+    "wink",
+    "six-times",
+    "your-song"
+   ]
+  },
+  {
+   "id": "heels-for-beginners:7",
+   "tracks": [
+    "quarter-turn",
+    "pick-a-card",
+    "six-times",
+    "your-song"
+   ]
+  },
+  {
+   "id": "timer-preset-15",
+   "tracks": [
+    "quarter-turn",
+    "six-times",
+    "your-song"
+   ]
+  },
+  {
+   "id": "timer-preset-20",
+   "tracks": [
+    "wink",
+    "pick-a-card",
+    "six-times",
+    "your-song"
+   ]
+  },
+  {
+   "id": "timer-preset-30",
+   "tracks": [
+    "wink",
+    "pick-a-card",
+    "quarter-turn",
+    "six-times",
+    "heel-finale",
+    "your-song"
+   ]
+  },
+  {
+   "id": "dance-with-confidence:1",
+   "tracks": [
+    "first-breath"
+   ]
+  },
+  {
+   "id": "timer-preset-5",
+   "tracks": [
+    "first-breath"
+   ]
+  }
+ ]
 }

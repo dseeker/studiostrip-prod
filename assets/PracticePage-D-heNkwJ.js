@@ -1,1 +1,0 @@
-import{t as e}from"./PracticeSurface-DrIVVDrI.js";import{L as t}from"./index-DfzMetDD.js";var n=t();function r(){return(0,n.jsx)(e,{tutorialSlug:void 0})}export{r as PracticePage};

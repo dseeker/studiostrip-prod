@@ -1,0 +1,1 @@
+import{t as e}from"./PracticeSurface-BvioQDH0.js";import{H as t}from"./index-DhSTPNpK.js";var n=t();function r(){return(0,n.jsx)(e,{tutorialSlug:void 0})}export{r as PracticePage};

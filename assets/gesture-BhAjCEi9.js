@@ -1,1 +1,0 @@
-var e=`data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA==`,t=null,n=[],r=()=>t??=new AudioContext,i=()=>n.shift()??new Audio;function a(){try{let i=!t,a=r();if(i)for(let t=0;t<3;t+=1){let t=new Audio;t.src=e,t.play().catch(()=>{}),n.push(t)}a.resume().catch(()=>{})}catch{}}export{a as i,r as n,i as r,e as t};

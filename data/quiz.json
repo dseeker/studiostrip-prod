@@ -407,7 +407,7 @@
       },
       {
         "id": "q9",
-        "prompt": "Floor work (kneeling, lying, rolling) —",
+        "prompt": "How do you feel about floorwork (kneeling, lying, rolling)?",
         "type": "single",
         "options": [
           {
@@ -440,7 +440,7 @@
       },
       {
         "id": "q10",
-        "prompt": "Heels —",
+        "prompt": "Where do you stand on heels?",
         "type": "single",
         "options": [
           {
@@ -605,7 +605,7 @@
           "category": "striptease"
         },
         "headline": "A routine for a night that matters.",
-        "body": "A seven-day routine built for a night that matters — the walk, the glance, the hands, one slow layer — practised in outerwear only. You learn it section by section, then run it whole."
+        "body": "A seven-day routine built for a night that matters — the walk, the glance, the hands, one slow layer — practised in outerwear only. You learn it section by section, then run it whole. The first two days are open now; the rest is coming later."
       },
       {
         "path": "st",
@@ -618,7 +618,7 @@
           "category": "striptease"
         },
         "headline": "Learn the whole routine, not just the moves.",
-        "body": "Seven days that build the routine as one piece — enter, glance, hands, layer, hold, exit. You finish with the whole thing mapped to your song."
+        "body": "Seven days that build the routine as one piece — enter, glance, hands, layer, hold, exit. You finish with the whole thing mapped to your song. The first two days are open now; the rest is coming later."
       },
       {
         "path": "bu",
@@ -631,7 +631,7 @@
           "category": "burlesque"
         },
         "headline": "Theatre, glitter, and your own timing.",
-        "body": "Your first session is the concept tutorial on what burlesque actually is, with the ten-minute timer preset. Your programme builds daily confidence while burlesque discovery holds the shimmies, glove peels and stage presence."
+        "body": "Your programme, Dance With Confidence, builds daily confidence. For burlesque itself, start in the burlesque lessons with a short history, then shimmies, glove peels and stage presence."
       },
       {
         "path": "po",
@@ -641,7 +641,7 @@
           "category": "pole"
         },
         "headline": "Explore pole from your sofa first.",
-        "body": "No programme here yet — pole starts in discovery, with safety, grip and your first spins from your sofa. When you want hands-on teaching, the directory lists pole studios and instructors."
+        "body": "No programme here yet. Pole starts with browsing: watch from your sofa how grip, safety and first spins work. When you want hands-on teaching, the directory lists pole studios and instructors."
       }
     ]
   },
@@ -1019,7 +1019,7 @@
       },
       {
         "id": "q9",
-        "prompt": "How do you feel about floor work (kneeling, lying, rolling)?",
+        "prompt": "How do you feel about floorwork (kneeling, lying, rolling)?",
         "type": "single",
         "options": [
           {
@@ -1149,7 +1149,7 @@
           "category": "striptease"
         },
         "headline": "A routine for a night that matters.",
-        "body": "A seven-day routine built for a night that matters — the walk, the glance, the hands, one slow layer — practised in outerwear only. You learn it section by section, then run it whole."
+        "body": "A seven-day routine built for a night that matters — the walk, the glance, the hands, one slow layer — practised in outerwear only. You learn it section by section, then run it whole. The first two days are open now; the rest is coming later."
       },
       {
         "path": "st",
@@ -1162,7 +1162,7 @@
           "category": "striptease"
         },
         "headline": "Learn the whole routine, not just the moves.",
-        "body": "Seven days that build the routine as one piece — enter, glance, hands, layer, hold, exit. You finish with the whole thing mapped to your song."
+        "body": "Seven days that build the routine as one piece — enter, glance, hands, layer, hold, exit. You finish with the whole thing mapped to your song. The first two days are open now; the rest is coming later."
       },
       {
         "path": "bu",
@@ -1175,7 +1175,7 @@
           "category": "burlesque"
         },
         "headline": "Theatre, glitter, and your own timing.",
-        "body": "Your first session is the concept tutorial on what burlesque actually is, with the ten-minute timer preset. Your programme builds daily confidence while burlesque discovery holds the shimmies, glove peels and stage presence."
+        "body": "Your programme, Dance With Confidence, builds daily confidence. For burlesque itself, start in the burlesque lessons with a short history, then shimmies, glove peels and stage presence."
       },
       {
         "path": "po",
@@ -1185,7 +1185,7 @@
           "category": "pole"
         },
         "headline": "Explore pole from your sofa first.",
-        "body": "No programme here yet — pole starts in discovery, with safety, grip and your first spins from your sofa. When you want hands-on teaching, the directory lists pole studios and instructors."
+        "body": "No programme here yet. Pole starts with browsing: watch from your sofa how grip, safety and first spins work. When you want hands-on teaching, the directory lists pole studios and instructors."
       }
     ]
   }

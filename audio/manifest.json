@@ -1689,10 +1689,10 @@
      "key": "f6a2d63e302ce6dd9767d2d6b62e871d4c03502bad79ae0aad78cc58fe654e7b"
     },
     "prog.heels-for-beginners.day.5.cue": {
-     "file": "voice/warm/prog.heels-for-beginners.day.5.cue.6c42c895.mp3",
-     "bytes": 18381,
-     "ms": 3024,
-     "key": "3bf1e376ebe01e1d18cc80dbbd7f743a814753276e2194586957036a87a0abdc"
+     "file": "voice/warm/prog.heels-for-beginners.day.5.cue.547f0724.mp3",
+     "bytes": 26877,
+     "ms": 4440,
+     "key": "d3e5403a0799f48aa6e6b4323c8559760ee41fb1d0bb31a0d010f849c3e601cd"
     },
     "prog.heels-for-beginners.day.6.focus": {
      "file": "voice/warm/prog.heels-for-beginners.day.6.focus.047cf2dc.mp3",
@@ -2049,10 +2049,10 @@
      "key": "36e2a33d6da4f4601832dd5212888bb476975a50383d83626a0c252309b0388b"
     },
     "card.card-kneel-to-stand.safety": {
-     "file": "voice/warm/card.card-kneel-to-stand.safety.2823f05f.mp3",
-     "bytes": 8157,
-     "ms": 1320,
-     "key": "1b91e7867ab2f4c353ebe2881b3a4c7372fafe8dd6fa5424b069eb72cd61004c"
+     "file": "voice/warm/card.card-kneel-to-stand.safety.1533ed3a.mp3",
+     "bytes": 23853,
+     "ms": 3936,
+     "key": "f78f561397185f005f27ed4c0d35052bc8afda8fe573a249ee67b633c8cc3661"
     },
     "card.card-kneel-to-stand.flow": {
      "file": "voice/warm/card.card-kneel-to-stand.flow.cbc197d7.mp3",
@@ -2613,7 +2613,7 @@
   "prog.heels-for-beginners.day.4.cue": "Hold it all the way to eight.",
   "prog.heels-for-beginners.day.5.focus": "Down and up.",
   "prog.heels-for-beginners.day.5.exercise": "Six slow kneels, and six slow rises.",
-  "prog.heels-for-beginners.day.5.cue": "Hands first on the way down. Back leg on the way up.",
+  "prog.heels-for-beginners.day.5.cue": "Hands first on the way down. Front leg lifts on the way up, back foot helps.",
   "prog.heels-for-beginners.day.6.focus": "The combo.",
   "prog.heels-for-beginners.day.6.exercise": "Six runs. Walk, turn, pose, kneel.",
   "prog.heels-for-beginners.day.6.cue": "Count it out loud. It helps.",
@@ -2673,7 +2673,7 @@
   "card.card-hip-circle.safety": "Knees soft. Start with a small range.",
   "card.card-hip-circle.flow": "Smooth and round, no corners.",
   "card.card-kneel-to-stand.name": "Kneel to stand.",
-  "card.card-kneel-to-stand.safety": "Push up from the back leg.",
+  "card.card-kneel-to-stand.safety": "The front leg does most of the lifting, and the back foot helps you push off.",
   "card.card-kneel-to-stand.flow": "Rise slowly. No jerk.",
   "card.card-layer-remove.name": "Layer removal.",
   "card.card-layer-remove.safety": "Outerwear only. Watch for jewellery catching.",

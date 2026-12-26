@@ -562,9 +562,8 @@
     "sourceUrl": "https://www.youtube.com/watch?v=zLd5AGvxtZI",
     "youtubeId": "zLd5AGvxtZI",
     "styles": [
-      "chair-floor",
-      "chair-dance",
-      "lap-dance"
+      "lap-dance",
+      "chair-dance"
     ],
     "difficulty": "beginner",
     "equipment": [
@@ -589,9 +588,8 @@
     "sourceUrl": "https://www.youtube.com/watch?v=XZsbCyi1UWw",
     "youtubeId": "XZsbCyi1UWw",
     "styles": [
-      "chair-floor",
-      "chair-dance",
-      "lap-dance"
+      "lap-dance",
+      "chair-dance"
     ],
     "difficulty": "beginner",
     "equipment": [

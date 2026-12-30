@@ -3416,6 +3416,36 @@
    ]
   },
   {
+   "id": "sequence:first-chair-routine",
+   "tracks": [
+    "first-seat"
+   ]
+  },
+  {
+   "id": "sequence:slow-room",
+   "tracks": [
+    "low-lamp"
+   ]
+  },
+  {
+   "id": "sequence:heels-walk",
+   "tracks": [
+    "click-and-sway"
+   ]
+  },
+  {
+   "id": "sequence:down-and-up",
+   "tracks": [
+    "floor-silk"
+   ]
+  },
+  {
+   "id": "sequence:layer-routine",
+   "tracks": [
+    "one-button"
+   ]
+  },
+  {
    "id": "dance-with-confidence:1",
    "tracks": [
     "first-breath"
@@ -3425,6 +3455,18 @@
    "id": "timer-preset-5",
    "tracks": [
     "first-breath"
+   ]
+  },
+  {
+   "id": "warm-up",
+   "tracks": [
+    "slow-rise"
+   ]
+  },
+  {
+   "id": "cool-down",
+   "tracks": [
+    "afterglow-room"
    ]
   }
  ]

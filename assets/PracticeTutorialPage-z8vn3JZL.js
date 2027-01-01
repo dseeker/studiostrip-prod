@@ -1,0 +1,1 @@
+import{J as e,U as t}from"./index-C0eRoSw6.js";import{t as n}from"./PracticeSurface-C-tkU5qR.js";var r=t();function i(){let{slug:t}=e();return(0,r.jsx)(n,{tutorialSlug:t},t)}export{i as PracticeTutorialPage};

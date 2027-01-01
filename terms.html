@@ -2,12 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-llR3iHunxNf2TwMGpq7ptTRllMXu2VwB54Yg/sEyOh4=' https://www.youtube.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' data: blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-S6S8pGXA6GaYZ+8BW37/YEa+Vq5DgRKNdYvVsFPdBV4=' https://www.youtube.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' data: blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Terms — StudioStrip</title>
     <meta name="description" content="These terms cover your use of StudioStrip, a private online studio for discovering, learning and practising sensual dance at home. Nothing on StudioStrip is…" />
-    <meta name="theme-color" content="#efe4dc" />
+    <meta name="theme-color" content="#efe4dc" data-night="#0b070d" />
     <meta property="og:title" content="Terms — StudioStrip" />
     <meta property="og:description" content="These terms cover your use of StudioStrip, a private online studio for discovering, learning and practising sensual dance at home. Nothing on StudioStrip is…" />
     <meta property="og:type" content="website" />
@@ -25,7 +25,7 @@
 <link rel="icon" href="/brand/icon-32.png" type="image/png" sizes="32x32" />
 <link rel="apple-touch-icon" href="/brand/apple-touch-180.png" />
 <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
-<link rel="stylesheet" crossorigin href="/assets/index-Bj1snjme.css">
+<link rel="stylesheet" crossorigin href="/assets/index-ChDU3moQ.css">
     <script>
       try {
         if (localStorage.getItem("ss-adult") === "1") {
@@ -34,6 +34,71 @@
       } catch (e) {
         /* storage blocked — the gate shows, as it does today */
       }
+      // Theme (arch-design-bible.md, "Light and dark"): the device's setting
+      // unless Light or Dark was chosen; dark is data-ss-skin="night". Set
+      // here, before first paint, so neither theme flashes the other. The
+      // app's switch calls window.ssSetTheme (src/theme.ts).
+      (function () {
+        var root = document.documentElement;
+        var device = window.matchMedia("(prefers-color-scheme: dark)");
+        function read() {
+          try {
+            var kept = localStorage.getItem("ss-skin");
+            if (kept === "night") return "dark";
+            if (kept === "classic") return "light";
+          } catch (e) {
+            /* storage blocked — the device decides */
+          }
+          return "device";
+        }
+        function keep() {
+          try {
+            if (choice === "device") localStorage.removeItem("ss-skin");
+            else localStorage.setItem("ss-skin", choice === "dark" ? "night" : "classic");
+          } catch (e) {
+            /* storage blocked — the choice lasts for this page */
+          }
+        }
+        function apply() {
+          var dark = choice === "dark" || (choice === "device" && device.matches);
+          root.setAttribute("data-ss-theme", choice);
+          if (dark) root.setAttribute("data-ss-skin", "night");
+          else root.removeAttribute("data-ss-skin");
+          // The browser's chrome, until the app reads it from the tokens.
+          var meta = document.querySelector('meta[name="theme-color"][data-night]');
+          if (meta) {
+            if (!meta.getAttribute("data-day")) meta.setAttribute("data-day", meta.content);
+            meta.content = meta.getAttribute(dark ? "data-night" : "data-day");
+          }
+          window.dispatchEvent(new Event("ss-theme"));
+        }
+        var asked = /[?&]theme=(night|classic|dark|light)(?:&|$)/.exec(location.search);
+        var choice = asked ? (/night|dark/.test(asked[1]) ? "dark" : "light") : read();
+        if (asked) keep();
+        apply();
+        device.addEventListener("change", apply);
+        window.addEventListener("storage", function (event) {
+          if (event.key !== "ss-skin" && event.key !== null) return;
+          choice = read();
+          apply();
+        });
+        window.ssSetTheme = function (next) {
+          choice = next;
+          keep();
+          // An address that asked for a theme would ask again on a reload.
+          var url = new URL(location.href);
+          if (url.searchParams.has("theme")) {
+            url.searchParams.delete("theme");
+            history.replaceState(history.state, "", url);
+          }
+          apply();
+        };
+        // A press on the switch before the app has taken over counts too.
+        document.addEventListener("change", function (event) {
+          var input = event.target;
+          if (input.name && input.name.indexOf("ss-theme-") === 0) window.ssSetTheme(input.value);
+        });
+      })();
       // Buttons in the prerendered page do nothing until the app has taken
       // over. The last press is kept and repeated then (src/earlyClicks.ts).
       (function () {
@@ -68,10 +133,10 @@
         };
       })();
     </script>
-    <script type="module" crossorigin src="/assets/index-DHfQqQYK.js"></script>
+    <script type="module" crossorigin src="/assets/index-C0eRoSw6.js"></script>
   </head>
   <body>
-    <div id="root"><div class="ss-ui ss-app" data-theme="light"><header class="site-header" data-scrolled="false"><a class="site-skip" href="#main">Skip to content</a><nav class="site-nav" aria-label="Main navigation"><a class="site-wordmark" href="/" data-discover="true">StudioStrip</a><div class="site-nav__links"><a class="" href="/tutorials" data-discover="true">Tutorials</a><a class="" href="/programmes" data-discover="true">Programmes</a><a class="" href="/practice" data-discover="true">Practice</a><a class="" href="/create" data-discover="true">Create</a><a class="" href="/instructors" data-discover="true">Instructors</a><div class="site-more"><button type="button" class="site-more__trigger" aria-expanded="false" aria-controls="site-more-list">More<svg class="site-more__caret" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></button><ul id="site-more-list" class="site-more__list" hidden=""><li><a class="" href="/guides" data-discover="true">Guides</a></li><li><a class="" href="/workshops" data-discover="true">Workshops</a></li><li><a class="" href="/quiz" data-discover="true">Quiz</a></li><li><a class="" href="/premium" data-discover="true">Premium</a></li><li><a class="" href="/sound" data-discover="true">Sound</a></li></ul></div></div><a aria-label="Account" title="Account" class="site-nav__account" href="/account" data-discover="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8.5" r="3.5"></circle><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"></path></svg></a><button type="button" class="site-nav__burger" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"></path></svg></button></nav></header><main id="main" tabindex="-1" class="ss-app__main"><!--$--><div class="page page-legal"><header class="legal-head" data-reveal=""><h1 class="ss-display-1 legal-head__title">Terms</h1></header><section class="legal-body"><p>These terms cover your use of StudioStrip, a private online studio for discovering, learning and practising sensual dance at home. Nothing on StudioStrip is for sale at present. By using the studio you accept them. If anything here is unclear, write to contact@studiostrip.com.</p>
+    <div id="root"><div class="ss-ui ss-app" data-theme="light"><header class="site-header" data-scrolled="false"><a class="site-skip" href="#main">Skip to content</a><nav class="site-nav" aria-label="Main navigation"><a class="site-wordmark" href="/" data-discover="true">StudioStrip</a><div class="site-nav__links"><a href="/learn" data-discover="true">Learn</a><a href="/practice" data-discover="true">Practice</a><a href="/create" data-discover="true">Routines</a><a href="/instructors" data-discover="true">Studios</a></div><fieldset class="theme-switch theme-switch--header"><legend class="theme-switch__legend">Theme</legend><label class="theme-switch__option" title="Device"><input type="radio" name="ss-theme-header" checked="" value="device"/><span class="theme-switch__face"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="12" rx="2"></rect><path d="M9 21h6M12 17v4"></path></svg><span class="theme-switch__name">Device</span></span></label><label class="theme-switch__option" title="Light"><input type="radio" name="ss-theme-header" value="light"/><span class="theme-switch__face"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"></path></svg><span class="theme-switch__name">Light</span></span></label><label class="theme-switch__option" title="Dark"><input type="radio" name="ss-theme-header" value="dark"/><span class="theme-switch__face"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg><span class="theme-switch__name">Dark</span></span></label></fieldset><a aria-label="Account" title="Account" class="site-nav__account" href="/account" data-discover="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8.5" r="3.5"></circle><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"></path></svg></a><button type="button" class="site-nav__burger" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"></path></svg></button></nav></header><main id="main" tabindex="-1" class="ss-app__main"><!--$--><div class="page page-legal"><header class="legal-head" data-reveal=""><h1 class="ss-display-1 legal-head__title">Terms</h1></header><section class="legal-body"><p>These terms cover your use of StudioStrip, a private online studio for discovering, learning and practising sensual dance at home. Nothing on StudioStrip is for sale at present. By using the studio you accept them. If anything here is unclear, write to contact@studiostrip.com.</p>
 <h2>This studio is for adults only (18+)</h2>
 <p>StudioStrip teaches sensual dance to adults. Nothing here is explicit — but it isn&#x27;t for under-18s. You may use StudioStrip only if you are 18 or over. If you are under 18, please close this site.</p>
 <h2>The age gate</h2>
@@ -104,7 +169,7 @@
 <p>StudioStrip is a website and app for personal practice. We aim for reliability but do not promise uninterrupted availability, and content may be added, changed or removed — for example when a third-party video is delisted because its source went away.</p>
 <p>We may update these terms as the studio evolves; the current version always lives at this address, and material changes are announced on the site.</p>
 <h2>Governing law</h2>
-<p>These terms are governed by the law of the following jurisdiction: To be confirmed before public launch.</p></section></div><!--/$--></main><footer class="site-footer"><svg class="site-footer__symbol" viewBox="0 0 100 160" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M50 8C90 8 92 62 50 80C8 98 10 152 50 152C90 152 92 98 50 80C8 62 10 8 50 8Z"></path></svg><div class="site-footer__inner"><div class="site-footer__brand"><p class="site-footer__wordmark">StudioStrip</p><p class="site-footer__signoff">Your<!-- --> <!-- -->private<!-- --> <!-- -->dance<!-- --> <span class="wonk">studio.</span></p><p class="site-footer__attribution">Curated from public tutorials by named instructors.</p></div><nav class="site-footer__nav" aria-label="Learn"><ul><li><a class="" href="/tutorials" data-discover="true">Tutorials</a></li><li><a class="" href="/programmes" data-discover="true">Programmes</a></li><li><a class="" href="/practice" data-discover="true">Practice</a></li><li><a class="" href="/create" data-discover="true">Create</a></li><li><a class="" href="/instructors" data-discover="true">Instructors</a></li></ul></nav><nav class="site-footer__nav" aria-label="StudioStrip"><ul><li><a class="" href="/guides" data-discover="true">Guides</a></li><li><a class="" href="/workshops" data-discover="true">Workshops</a></li><li><a class="" href="/quiz" data-discover="true">Quiz</a></li><li><a class="" href="/premium" data-discover="true">Premium</a></li><li><a class="" href="/sound" data-discover="true">Sound</a></li><li><a class="" href="/account" data-discover="true">Account</a></li></ul></nav><div class="site-footer__legal"><nav aria-label="Legal"><ul><li><a class="" href="/privacy" data-discover="true">Privacy</a></li><li><a aria-current="page" class="active" href="/terms" data-discover="true">Terms</a></li><li><a class="" href="/imprint" data-discover="true">Imprint</a></li></ul></nav><span class="site-footer__badge" title="StudioStrip is for adults (18+).">18+</span></div></div></footer></div></div>
+<p>These terms are governed by the law of the following jurisdiction: To be confirmed before public launch.</p></section></div><!--/$--></main><footer class="site-footer"><svg class="site-footer__symbol" viewBox="0 0 100 160" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M50 8C90 8 92 62 50 80C8 98 10 152 50 152C90 152 92 98 50 80C8 62 10 8 50 8Z"></path></svg><div class="site-footer__inner"><div class="site-footer__brand"><p class="site-footer__wordmark">StudioStrip</p><p class="site-footer__signoff">Your<!-- --> <!-- -->private<!-- --> <!-- -->dance<!-- --> <span class="wonk">studio.</span></p><p class="site-footer__attribution">Curated from public tutorials by named instructors.</p></div><nav class="site-footer__nav" aria-label="Learn"><h2 class="site-footer__heading"><a class="" href="/learn" data-discover="true">Learn</a></h2><ul><li><a class="" href="/quiz" data-discover="true">Find your path</a></li><li><a class="" href="/programmes" data-discover="true">Programmes</a></li><li><a class="" href="/tutorials" data-discover="true">Tutorials</a></li><li><a class="" href="/guides" data-discover="true">Guides</a></li></ul></nav><nav class="site-footer__nav" aria-label="Studio"><h2 class="site-footer__heading">Studio</h2><ul><li><a class="" href="/practice" data-discover="true">Practice</a></li><li><a class="" href="/create" data-discover="true">Routines</a></li><li><a class="" href="/instructors" data-discover="true">Studios and instructors</a></li><li><a class="" href="/sound" data-discover="true">Sound settings</a></li><li><a class="" href="/account" data-discover="true">Account</a></li></ul></nav><nav class="site-footer__nav" aria-label="Planned"><h2 class="site-footer__heading">Planned</h2><ul><li><a class="" href="/premium" data-discover="true">Premium</a></li><li><a class="" href="/workshops" data-discover="true">Workshops</a></li></ul></nav><div class="site-footer__legal"><nav aria-label="Legal"><ul><li><a class="" href="/privacy" data-discover="true">Privacy</a></li><li><a aria-current="page" class="active" href="/terms" data-discover="true">Terms</a></li><li><a class="" href="/imprint" data-discover="true">Imprint</a></li></ul></nav><span class="site-footer__badge" title="StudioStrip is for adults (18+).">18+</span></div></div></footer></div></div>
     <script type="application/json" id="ss-data">{"route":"/terms","collections":{"tutorials":[],"listings":[],"programmes":[],"cards":[],"quiz":null,"guides":[],"legal":[{"id":"terms","title":"Terms of use","body":"\nThese terms cover your use of StudioStrip, a private online studio for discovering, learning and practising sensual dance at home. Nothing on StudioStrip is for sale at present. By using the studio you accept them. If anything here is unclear, write to contact@studiostrip.com.\n\n## This studio is for adults only (18+)\n\nStudioStrip teaches sensual dance to adults. Nothing here is explicit — but it isn't for under-18s. You may use StudioStrip only if you are 18 or over. If you are under 18, please close this site.\n\n## The age gate\n\nWhen you first arrive, the studio asks you to confirm you are 18 or over. This is a self-declaration: confirming saves your answer and a random ID on this device, and keeps a copy of the site there for offline use. It needs no account, no document upload, no third-party check. It appears again only if this site's data is cleared from your browser. Confirming you are of age when you are not is a breach of these terms.\n\n## Acceptable use\n\nStudioStrip works because it trusts its members to behave like adults. In return, please:\n\n- Use the studio for its purpose — learning and practising dance, personally.\n- Do not misrepresent your age.\n- Do not attempt to break, scrape, overload or reverse-engineer the studio.\n- Do not use the practice camera or any studio feature to create, store or share anything unlawful, or involving anyone who has not consented to be recorded.\n- Respect instructors and other people: no harassment, no unlawful content, no impersonation.\n- Your recordings are yours. They stay on your device unless you send one yourself, and we never receive them. What you share, and where, is your responsibility.\n\nWe may restrict access that breaks these rules.\n\n## Videos you make here\n\nThe practice page can make a video of your own take. You may use the built-in music tracks inside your own videos, also on accounts that earn money, but not as separate music files. The music is AI-generated, others may use the same tracks, and we cannot promise that a platform will not mute a video. Keep your videos non-explicit and record only people who have consented.\n\nTo make these videos, and to repackage or shrink your recordings, the site uses [Mediabunny](https://github.com/Vanilagy/mediabunny/tree/v1.66.8) 1.66.8, unchanged, by Vanilagy and contributors, under the [Mozilla Public License 2.0](https://www.mozilla.org/en-US/MPL/2.0/). Its source code is at that address.\n\n## Third-party content\n\nStudioStrip's tutorials point to videos made and hosted by other people, mainly on YouTube:\n\n- **Embeds and links only.** We never download, re-host, edit or republish anyone else's video.\n- **Always attributed.** Every tutorial names the instructor it belongs to and the platform it comes from.\n- **Never paywalled.** No embedded third-party video sits behind a paywall.\n- **Honest when things disappear.** When we learn that a video is no longer available from its source, we delist it and say so.\n\nWhen you press Load video, the video plays under YouTube's terms and privacy policy, which are Google's, not ours. What this means for your data is described in the [privacy policy](/privacy). We are not responsible for third-party content or what third-party sites do.\n\nThe instructor directory lists professional information from instructors' own public pages, always with its source shown. A listing is not an endorsement, and instructors who appear there are not StudioStrip's agents or employees.\n\n## Availability and changes\n\nStudioStrip is a website and app for personal practice. We aim for reliability but do not promise uninterrupted availability, and content may be added, changed or removed — for example when a third-party video is delisted because its source went away.\n\nWe may update these terms as the studio evolves; the current version always lives at this address, and material changes are announced on the site.\n\n## Governing law\n\nThese terms are governed by the law of the following jurisdiction: To be confirmed before public launch.\n"}],"paths":[],"sequences":[]},"taxonomy":{"categories":[{"slug":"sensual-movement","label":"Sensual Movement","styles":["sensual-movement","musicality","flexibility"],"equipmentDefault":["none"]},{"slug":"chair-floor","label":"Floorwork & Chair Dance","styles":["chair-dance","floorwork","lap-dance"],"equipmentDefault":["chair","floor-mat"]},{"slug":"striptease","label":"Striptease Essentials / Private Performance","styles":["striptease"],"equipmentDefault":["none"]},{"slug":"heels","label":"Heels Academy","styles":["heels"],"equipmentDefault":["heels"]},{"slug":"burlesque","label":"Modern Burlesque","styles":["burlesque","stage-presence"],"equipmentDefault":["none"]},{"slug":"pole","label":"Pole Studio","styles":["exotic-pole","pole-fitness"],"equipmentDefault":["pole"]}],"vocabularies":{"difficulty":["beginner","intermediate","advanced"],"equipment":["none","chair","heels","pole","floor-mat","wall"],"durationBucket":["≤5","6–10","11–20","21–40","40+"],"aesthetic":["elegant","playful","mysterious","athletic","theatrical","glamorous","confident","provocative"],"kind":["drill","combo","routine","concept","conditioning"],"directory":{"format":["online","in-person","both"],"type":["studio","independent-instructor","online-school"]},"programme":{"tier":["free","paid"]},"language":["en"]},"timerPresets":[{"minutes":5,"countdownSeconds":5},{"minutes":10,"countdownSeconds":5},{"minutes":15,"countdownSeconds":5},{"minutes":20,"countdownSeconds":5},{"minutes":30,"countdownSeconds":5}],"quotas":{"v0.1":{"total":20,"perCategory":2},"v0.2":{"total":44,"equipmentFreePerCategory":8,"burlesque":6,"pole":6,"target":60},"v1.0":{"total":60,"perCategory":8,"perStyle":3}}}}</script>
   </body>
 </html>

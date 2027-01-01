@@ -1,0 +1,1 @@
+import{U as e,W as t,g as n}from"./index-C0eRoSw6.js";var r=e();function i({className:e=``}){return(0,r.jsx)(`p`,{className:`ss-eyebrow learn-back ${e}`.trim(),children:(0,r.jsx)(t,{to:`/learn`,children:n.nav.learn})})}export{i as t};

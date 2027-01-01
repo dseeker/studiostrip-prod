@@ -99,6 +99,8 @@
         "exercise": "Dance the four-part routine twice; recording is optional",
         "timerPreset": 20,
         "doneWhen": "Both runs are done",
+        "routine": "slow-room",
+        "record": true,
         "guidance": "Everything you have practised becomes one thing today, in four parts.\n\nEnter. You walk in and you settle — the slow arrival from day three, the pause at the edge of the space. The entrance tells whoever is watching, even if it is only you, that something has begun.\n\nBuild. Add range gradually: bigger steps, the rolls and hip circles from day five, the hands finishing their pathways from day four, one change of level from day six. Let the routine grow without ever rushing, exactly as you practised.\n\nHold. Near the end, a moment of near-stillness — a shape held, the breath visible in it. A hold is a move; it costs as much control as a roll and it is the part you will remember.\n\nExit. End on purpose: a last slow walk away, or a final shape held until the music lets you go.\n\nChoose your song — the one that makes you want to move when nobody is asking you to; it is allowed to be an odd choice. Dance the four parts twice: the first run teaches you where it sticks, the second is for feeling it.\n\nIf you want a record, record yourself. The camera is off by default and stays that way unless you turn it on; whatever you capture stays on your device unless you send it yourself — nothing is uploaded on its own, and StudioStrip never receives it. You are the audience it was made for, and you are allowed to delete it the moment it has served you.\n\n**Exercise:** Dance the four-part routine twice; recording is optional.\n\n**Done when:** Both runs are done."
       }
     ],
@@ -191,7 +193,8 @@
         "exercise": "Freestyle on 3 prompts",
         "timerPreset": 15,
         "doneWhen": "All three prompts are done",
-        "guidance": "Improvisation is where the week's skills meet a question: *what do I do with no one telling me?* Today the question gets structure: three **prompt cards** from the library, each one a constraint that makes freestyle easier, not harder. A prompt is a friend: it decides the theme so you can decide the movement.\n\n**Settle**, then pick your three cards — from the movement-card library in the Create section, or make up prompts of your own. Good ones sound like: \"travel the room without leaving the floor\" or \"let the hands tell a story about the song.\"\n\nThe session: for each prompt, one short freestyle — a minute or two, eyes open or closed as you prefer, no planning, no restarting. When the mind says *that was bad*, note it and keep moving; a freestyle cannot be bad any more than a conversation can be bad, it can only be over too soon.\n\nWhy prompts build confidence: the fear of freestyle is usually the fear of the blank page. A prompt removes the blank. After three prompts, most people find their improvising had a *style* — that discovery (\"oh, I do have a way of moving\") is the entire point of today.\n\nPlenty of improvisation practice works this way: a constraint, a song, a few minutes. You are not doing a cheap version of something; you are doing the thing.\n\nPrompt selection tip: choose cards from different categories — one opening, one expressive, one closing — for variety, or three from the same category to go deep. Either works; noticing which you preferred is today's small homework.\n\nDone when all three prompts have each had their freestyle."
+        "routine": "cards",
+        "guidance": "Improvisation is where the week's skills meet a question: *what do I do with no one telling me?* Today the question gets structure: three **prompt cards** from the library, each one a constraint that makes freestyle easier, not harder. A prompt is a friend: it decides the theme so you can decide the movement.\n\n**Settle**, then pick your three cards — from the movement-card library in the Routines section, or make up prompts of your own. Good ones sound like: \"travel the room without leaving the floor\" or \"let the hands tell a story about the song.\"\n\nThe session: for each prompt, one short freestyle — a minute or two, eyes open or closed as you prefer, no planning, no restarting. When the mind says *that was bad*, note it and keep moving; a freestyle cannot be bad any more than a conversation can be bad, it can only be over too soon.\n\nWhy prompts build confidence: the fear of freestyle is usually the fear of the blank page. A prompt removes the blank. After three prompts, most people find their improvising had a *style* — that discovery (\"oh, I do have a way of moving\") is the entire point of today.\n\nPlenty of improvisation practice works this way: a constraint, a song, a few minutes. You are not doing a cheap version of something; you are doing the thing.\n\nPrompt selection tip: choose cards from different categories — one opening, one expressive, one closing — for variety, or three from the same category to go deep. Either works; noticing which you preferred is today's small homework.\n\nDone when all three prompts have each had their freestyle."
       },
       {
         "n": 7,
@@ -203,10 +206,11 @@
         "exercise": "Two songs, then one sentence in your notes",
         "timerPreset": 15,
         "doneWhen": "Your note is saved",
+        "record": true,
         "guidance": "The last day asks for almost nothing: two songs, danced for **no one**. Not for the mirror, not for a future audience, not for the camera — unless you want it. Today's dance has exactly one purpose: to be yours.\n\n**Settle** for a full two minutes today — the longest settle of the week. You've earned a slow start.\n\nThen choose **two songs** you love — not songs that are \"good for dance,\" songs that are good for *you*. And dance them with everything the week gave you: the grounded sway from Day 1, the closed-eyes honesty of Day 2, the range of Day 3, the levels of Day 4, the hands and face of Day 5, the prompts of Day 6 turned into preferences. None of it is required. All of it is available.\n\nThe optional extra: record yourself, **locally, for your eyes only**. The camera is off by default; recordings leave your device only when you send them, and the choice is genuinely yours — the programme is complete without it. If you do record, the instruction is the same as the whole week: watch it once, kindly, and delete it if you want. You are the only audience that has to approve.\n\nThen the written part, small and important: **write one sentence in your notes**. Not a review, not a self-assessment — one sentence about how it felt, what you noticed, what you'd like more of. This sentence is the programme's souvenir: seven days from now, it will remind you there was a version of you who danced in her living room on purpose.\n\nDone when the note is saved. See you at the next programme."
       }
     ],
-    "bodyLength": 11056
+    "bodyLength": 11058
   },
   {
     "id": "first-chair-dance",
@@ -295,6 +299,7 @@
         "exercise": "The combo four times at half-time, four times at tempo",
         "timerPreset": 20,
         "doneWhen": "All eight runs are done",
+        "routine": "first-chair-routine",
         "guidance": "Today you put together a 32-count combination — four lots of eight, which sounds like a lot until you give each eight a name. That's the first trick: cue words. Instead of memorising \"counts one through eight, then nine through sixteen\", you remember four words — one per eight — something like *circle, sit, cross, rise*, or whatever words fit the moves you choose. Today's tutorial teaches its own basic moves and a little routine; borrow from it freely. Numbers live in your head; words live in your body, and on the dance floor the body is the only thing that shows up.\n\nThe second trick is half-time. Run the combo at half speed first — one movement stretched across two counts while the music runs at its own pace. At half-time you can be perfect: every shape arrives, every count is findable, nothing is smeared. Speed that arrives too early just cements the smudges. Four runs at half-time, slow and exact.\n\nThen tempo. The same combo, at full speed, four more times. Here's what you'll notice, and it's the real lesson of the day: the combo doesn't actually get faster — you do less per count. The shapes don't shrink, the pauses don't vanish, but the in-between travel tightens up. That economy is what makes experienced dancers look unhurried at speed. If a run falls apart, drop back to half-time for one repetition, then come up again — falling apart at tempo is information about which join needs the work, not a verdict on you.\n\nCount out loud as much as you need. Eight runs total, and by the last one you'll be counting in words.\n\n**Exercise:** The combo four times at half-time, four times at tempo.\n\n**Done when:** All eight runs are done."
       },
       {
@@ -307,6 +312,8 @@
         "exercise": "The full routine twice; recording is optional",
         "timerPreset": 20,
         "doneWhen": "Both runs are done",
+        "routine": "first-chair-routine",
+        "record": true,
         "guidance": "Everything from this week becomes one routine today, and it has a map — four parts, in order:\n\n**Enter.** Your favourite entrance walk from day one: slow, deliberate, the sit as much a move as anything that follows. This is the sentence that says the dance has begun.\n\n**Seated.** The middle of the routine lives in your chair work: hip and chest circles, a leg line, a cross, a hook — the isolations of day two and the legs of day three, chosen in whatever order felt best when you drilled them.\n\n**Standing.** Rise the slow way you practised on day five, take the chair as your partner — lean, circle, lunge — and include the combo you learned yesterday. This is the peak of the dance: the biggest, most travelled-through section.\n\n**Exit.** End on purpose. Sit back down and hold one final shape until the music lets you go, or walk away slowly the way you came in. Either way, the last moment is chosen, not reached by accident.\n\nChoose your song before the first run — the one that makes stillness feel like it's worth watching. Then dance the full routine twice. The first run teaches you where it sticks; the second run is for the feeling.\n\nAnd if you want to keep this one, record it. The camera stays off unless you turn it on, and whatever you record stays on your device unless you send it yourself — nothing uploads on its own, nothing syncs, and StudioStrip never receives it. This dance is yours, and you alone decide whether anyone ever sees it.\n\n**Exercise:** The full routine twice; recording is optional.\n\n**Done when:** Both runs are done."
       }
     ],
@@ -412,6 +419,8 @@
         "exercise": "The routine twice, then a foot stretch",
         "timerPreset": 20,
         "doneWhen": "Both runs and the stretch are done",
+        "routine": "heels-walk",
+        "record": true,
         "guidance": "The week arrives at its point: **your routine**. It's small on purpose — walking, turning, posing, one kneel, one rise — because a short routine danced well teaches more than a long one rushed.\n\n**Settle**, then map it before you dance it — a routine map is a simple four-part shape: **enter, build, hold, exit**. Enter: your walk crosses the space, unhurried, eyes up. Build: the turn, a pose, a pop, the kneel. Hold: the still, breathing pose at the peak — this is the moment an audience (even an audience of one, even just the mirror) remembers. Exit: rise, walk away, finish on a clean line rather than a shrug.\n\nChoose your song — something slow enough that the movements have time, that makes you want to move; your song makes the routine yours. Pick a starting and finishing point in the room. Dance the map twice, full out both times. If a section wobbles, dance past it and fix it on the second run; stopping-and-restarting builds restart-habit, dancing-through builds dancer.\n\nAnd as every day this week: the barefoot alternative is allowed — dance one run in the shoes and one barefoot if the feet ask for it. The routine is yours either way.\n\nAn optional extra, if you want it: record yourself, locally, with the camera toggle — **camera off by default, recordings leave your device only when you send them**. Watching yourself back is the fastest way to see what an audience sees, but it's entirely your choice.\n\nThen the part your feet earned this week: the **shoes-off cool-down**. Sit, take the heels off, stretch the foot — toes, arch, ankle circles both directions, calf stretch against the wall. Thank the muscles.\n\n**Exercise:** two full runs of the routine plus the shoes-off foot stretch. Done when both runs are danced and the shoes are off."
       }
     ],
@@ -515,7 +524,8 @@
         "guidanceTopic": "Enter · glance · hands · layer · hold · exit",
         "exercise": "The full routine, twice",
         "timerPreset": 20,
-        "doneWhen": "Both runs are done"
+        "doneWhen": "Both runs are done",
+        "record": true
       }
     ],
     "bodyLength": 11818

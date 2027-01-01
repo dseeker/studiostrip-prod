@@ -1,1 +1,0 @@
-import{U as e,g as t}from"./index-C0eRoSw6.js";import{t as n}from"./DeadEnd-DVCKI5em.js";var r=e();function i(){return(0,r.jsx)(n,{className:`page-offline`,title:t.errors.offline,hint:t.sound.offlinePage})}export{i as OfflinePage};
